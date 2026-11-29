@@ -2,52 +2,58 @@
 
 **Product marketing that compounds.**
 
-Free AI agent skills that start from your company brain, not a blank chat. Positioning, battlecards, call prep and launch plans that already know your product, your buyer and your voice.
+**[Install ↓](#install-in-60-seconds)** · [Try the example](examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
 
-**Your best work shouldn't live in one person's chat.**
+Free AI agent skills that **start from your company brain, not a blank chat.** Positioning, battlecards, call prep and launch plans for B2B SaaS PMMs and GTM operators. Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
-**Build the brain once. Every skill reads it. Nothing changes without your yes.**
+**Your best work shouldn't live in one person's chat.** Build the brain once. Every skill reads it. Nothing changes without your yes.
 
-Built for PMMs, product marketing leaders and GTM operators in B2B SaaS. Free, MIT licensed.
+Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
 
-**Works with:** Claude Code and Codex (tested), Claude on the web and desktop (upload as zips), and any agent that reads standard `SKILL.md` folders, such as Cursor. More in the [Quick start](QUICK-START.md).
+New to the terminal? [Use the Claude app](#claude-app-no-terminal) or read the [Quick start](QUICK-START.md).
 
-**Want your skills to read your CRM, calls, email and Slack?** Skills work without connectors. Connect your tools and they pull facts for you to confirm. Start with the [connectors guide](docs/connect-your-tools.md).
+Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills ask before writing to any tool.
 
-Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/).
+**Contributions welcome!** Improved a skill or built a new one? [Open a PR](#contributing).
 
-> [!TIP]
-> **Contributions welcome!** Found a way to improve a skill or have a new one to add? [Open a PR](#contributing). Run into a problem or have a question? [Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues).
+Run into a problem or have a question? [Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues).
 
-**Jump to:** [Try it](#see-it-in-2-minutes) · [Install](#install-in-60-seconds) · [Why a brain?](#why-a-brain) · [Find by job](#find-your-skill-by-job) · [Usage](#usage) · [All skills](#available-skills) · [Installation options](#installation) · [Connectors](#connectors-optional) · [About](#about)
-
-## See it in 2 minutes
-
-No brain yet? Use the example one. It is a finished brain for **Ledgerlane**, a fictional accounts payable company, so you see real output before you build your own.
-
-1. Copy `examples/example-brain.md` into your working folder as `/foundation/brain.md`. In Claude.ai, paste it into the chat and say "Use this as my brain."
-2. Say: **"Build our message house."**
-3. You get a Roof and Pillars table filled from the brain, with anything missing listed under "Still needed".
-
-Four more prompts to try, and how to switch to your own brain: [examples/](examples/).
+---
 
 ## Install in 60 seconds
 
-```bash
-# Any supported agent (recommended): pick skills interactively
-npx skills add stefanoskarakasis/Product-Marketing-Skills
+### Terminal: one command
 
-# Claude Code only, no prompts
-npx skills add stefanoskarakasis/Product-Marketing-Skills -a claude-code
+```bash
+npx skills add stefanoskarakasis/Product-Marketing-Skills
 ```
 
+Select all skills when asked.
+
+> [!TIP]
+> Asking your agent to run it for you? Add `-a claude-code`, or the skills may land where Claude Code does not look.
+
+### Claude app: no terminal
+
+You need a paid plan.
+
+1. Open **Customize → Plugins → Add → Add marketplace → Add from a repository**.
+2. Enter:
+
+   ```text
+   stefanoskarakasis/Product-Marketing-Skills
+   ```
+
+3. Add **PMM Brain** and **Product Marketing**.
+
 > [!IMPORTANT]
-> Run **`product-marketing-context`** first. About 15 minutes, starting from your website, pricing page or deck. It writes `/foundation/brain.md`. Everything else builds on it.
+> **Then build your brain.** Say this once, and every skill starts from it:
+>
+> ```text
+> Build my brain from our website and pricing page.
+> ```
 
-> [!NOTE]
-> **Draft only.** Skills ask before writing to any tool, and nothing in your brain changes without your yes. [How connectors stay safe](docs/connect-your-tools.md#start-read-only)
-
-- **Prefer the plugin marketplace?** See [Installation](#installation) below.
+Prefer the Claude Code plugin marketplace? See [other install options](#installation).
 
 ## Why a brain?
 

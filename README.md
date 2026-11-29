@@ -2,133 +2,66 @@
 
 **Product marketing that compounds.**
 
-Free AI agent skills that start from your company brain, not a blank chat. Positioning, battlecards, call prep and launch plans that already know your product, your buyer and your voice.
+Build your company brain once. Positioning, battlecards, call prep and launch plans then start from your product, your buyer and your voice.
 
-**Your best work shouldn't live in one person's chat.**
-
-**Build the brain once. Every skill reads it. Nothing changes without your yes.**
-
-Built for PMMs, product marketing leaders and GTM operators in B2B SaaS. Free, MIT licensed.
-
-**Works with:** Claude Code and Codex (tested), Claude on the web and desktop (upload as zips), and any agent that reads standard `SKILL.md` folders, such as Cursor. More in the [Quick start](QUICK-START.md).
-
-**Want your skills to read your CRM, calls, email and Slack?** Skills work without connectors. Connect your tools and they pull facts for you to confirm. Start with the [connectors guide](docs/connect-your-tools.md).
+Free and MIT licensed, for B2B SaaS product marketers, PMM leaders and GTM operators. Skills ask before writing to any tool, and nothing in your brain changes without your yes. [How connectors stay safe](docs/connect-your-tools.md#start-read-only)
 
 Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/).
 
-> [!TIP]
-> **Contributions welcome!** Found a way to improve a skill or have a new one to add? [Open a PR](#contributing). Run into a problem or have a question? [Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues).
+## Start here
 
-**Jump to:** [Try it](#see-it-in-2-minutes) · [Install](#install-in-60-seconds) · [Why a brain?](#why-a-brain) · [Find by job](#find-your-skill-by-job) · [Usage](#usage) · [All skills](#available-skills) · [Installation options](#installation) · [Connectors](#connectors-optional) · [About](#about)
+### Claude app (no terminal, paid plan)
 
-## See it in 2 minutes
+1. Open **Customize → Plugins → Add → Add marketplace → Add from a repository**.
+2. Enter `stefanoskarakasis/Product-Marketing-Skills`.
+3. Add **PMM Brain** and **Product Marketing**. Then add the plugin for your [first job](#pick-your-first-job).
+4. Work in a Cowork folder, or keep your brain file in a Project, so it carries over.
 
-No brain yet? Use the example one. It is a finished brain for **Ledgerlane**, a fictional accounts payable company, so you see real output before you build your own.
+On a Team or Enterprise plan, your workspace owner may need to allow this first.
 
-1. Copy `examples/example-brain.md` into your working folder as `/foundation/brain.md`. In Claude.ai, paste it into the chat and say "Use this as my brain."
-2. Say: **"Build our message house."**
-3. You get a Roof and Pillars table filled from the brain, with anything missing listed under "Still needed".
-
-Four more prompts to try, and how to switch to your own brain: [examples/](examples/).
-
-## Install in 60 seconds
+### Claude Code or Codex
 
 ```bash
-# Any supported agent (recommended): pick skills interactively
 npx skills add stefanoskarakasis/Product-Marketing-Skills
-
-# Claude Code only, no prompts
-npx skills add stefanoskarakasis/Product-Marketing-Skills -a claude-code
 ```
 
-> [!IMPORTANT]
-> Run **`product-marketing-context`** first. About 15 minutes, starting from your website, pricing page or deck. It writes `/foundation/brain.md`. Everything else builds on it.
+Pick your agent when asked, and select all skills. Asking your agent to run this for you? Add `-a claude-code`, or the skills may land where Claude Code does not look.
 
-> [!NOTE]
-> **Draft only.** Skills ask before writing to any tool, and nothing in your brain changes without your yes. [How connectors stay safe](docs/connect-your-tools.md#start-read-only)
+## See a result first
 
-- **Prefer the plugin marketplace?** See [Installation](#installation) below.
+Open the [example brain](examples/example-brain.md) (Ledgerlane, a fictional company), copy the whole file, paste it into Claude and say:
 
-## Why a brain?
+> Use this as my brain. Build our message house.
 
-Every new chat starts from zero. You paste the ICP. You re-explain the competitors. You fix the tone. Again.
+You get a Roof and Pillars table, with anything missing listed under "Still needed".
 
-`product-marketing-context` ends that. It builds one document, `/foundation/brain.md`, in about 15 minutes, and every other skill reads it before it writes a word.
+## Make it yours (about 15 minutes)
 
-| Without a brain | With the brain |
-|---|---|
-| Every chat starts from zero | Every skill starts from your company |
-| You re-paste the ICP and the competitors | The skill reads them from the brain |
-| Your best prompt lives in one person's chat | Your best work lives in one file the whole stack reads |
-| Output sounds like any B2B SaaS company | Output sounds like yours |
+> Build my brain from our website and pricing page.
 
-| The brain holds | |
-|---|---|
-| **Your company** | Product, ICP, alternatives |
-| **How you sound** | Positioning, voice |
-| **What you can claim** | Market context, proof points |
+This runs `product-marketing-context`, which writes `/foundation/brain.md` only after you confirm. Every other skill reads it first. [Why a brain?](docs/why-a-brain.md)
 
-> [!TIP]
-> **The brain keeps learning, on your terms.** Skills flag what's stale and ask what's missing. You approve every change. Nothing is rewritten behind your back.
+## Pick your first job
 
-> [!NOTE]
-> One brain covers one product. For several product lines, keep one folder and one brain per product. What loads and when, and how to turn the Slack and email prompts off: [docs/agents-map.md](docs/agents-map.md).
+| Your job | Plugin | Say this |
+|---|---|---|
+| Position the product | Product Marketing | "Write positioning for our new product" |
+| Win a competitive deal | PMM Competitive Intelligence | "Build me a battlecard against Acme" |
+| Prep a discovery call | PMM Sales | "Prep my discovery call with the VP Finance at Tidewell Foods" |
+| Plan a launch | PMM Go-to-Market | "What launch tier is this feature, and what is the plan?" |
 
-## Find your skill by job
+- **More jobs:** [pick by job](docs/pick-by-job.md)
+- **Connect your CRM, calls or Slack (optional):** [connectors guide](docs/connect-your-tools.md)
+- **Fit it to your stack:** [make it yours](docs/make-it-yours.md)
 
-> [!TIP]
-> Install `product-marketing-context` first, then add plugins as you need them. The full job-to-skill table is in [docs/pick-by-job.md](docs/pick-by-job.md).
+## Beta: tell me what broke
 
-| I need to… | Plugin |
-|---|---|
-| Stop re-explaining your company | `product-marketing-context` |
-| Define who we sell to, write positioning and messaging | `pmm-positioning` |
-| Pick a first segment and plan a launch | `pmm-go-to-market` |
-| Profile competitors, build battlecards, brief the C-suite weekly | `pmm-competitive-intelligence` |
-| Prep or score a discovery call, review a deal, handle an objection, catch up on a customer, build a one-pager or a win-loss read | `pmm-sales` |
-| Rank what changed around my product against my priorities | `pmm-intelligence` |
-| Run OKRs, retros and pre-mortems | `pmm-execution` |
-| Generate and measure growth ideas, write customer stories | `pmm-growth` |
-| Draft content, briefs and resumes | `pmm-toolkit` |
-| Build or audit skills yourself | `pmm-meta` |
-
-## How it fits together
-
-```
-                  product-marketing-context
-                  /foundation/brain.md  (built once)
-                            |
-        every skill below reads it before it writes
-                            |
-  +--------------+--------------+--------------+--------------+
-  | positioning  | go-to-market | competitive  | execution    |
-  | ICP, message | beachhead,   | profiles,    | OKRs, PRDs,  |
-  | house, voice | launch tier  | battlecards  | retros       |
-  +--------------+--------------+--------------+--------------+
-        growth | intelligence | toolkit | meta  (same pattern)
-```
-
-## Usage
-
-Ask in plain language. The right skill picks itself. Or call one directly, for example `/pmm-positioning:ideal-customer-profile`.
-
-| Say this | Skill that runs |
-|---|---|
-| "Build my brain from our website and pricing page" | `product-marketing-context` |
-| "Build my ICP from these customer interviews" | `ideal-customer-profile` |
-| "Write positioning for our new product" | `positioning-messaging` |
-| "Build me a battlecard against Acme" | `competitive-battlecard` |
-| "Prep my discovery call with the VP Finance at Tidewell Foods" | `discovery-call-prep` |
-| "Score this discovery call and tell me what I missed" | `discovery-call-scoring` |
-| "A buyer says we are too expensive. What do I say?" | `objection-handling` |
-| "What launch tier is this feature, and what is the plan?" | `go-to-market-strategy` |
-| "Give me positioning angles to choose between" | `positioning-ideas` |
-| "Run a pre-mortem on our Q1 launch" | `pre-mortem` |
-| "What changed around us this week?" | `signal-monitor` |
-| "Tighten this Slack message to our VP" | `writing-assistant` |
-| "Review this skill against the spec" | `meta-review` |
+[Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues) and say which app you used and where you stopped. One line is enough. If it saved you an hour, star the repo so the next PMM finds it.
 
 ## Available Skills
+
+<details>
+<summary>Show the full catalog</summary>
 
 | Skill | Plugin | Description |
 |-------|--------|-------------|
@@ -186,11 +119,20 @@ Ask in plain language. The right skill picks itself. Or call one directly, for e
 | [meta-review](pmm-meta/skills/meta-review/) | pmm-meta | Audits skills against `SKILL-SPEC.md` |
 | [meta-verify](pmm-meta/skills/meta-verify/) | pmm-meta | Quality gate on skill output |
 
+</details>
+
 ## Installation
 
-The one-line `npx skills add` install is at the top of this page. These are the alternatives.
+<details>
+<summary>Other ways to install, and per-agent folders</summary>
 
-### Option 1: Plugin marketplace (Claude Code / Claude)
+Claude Code and Codex are tested. The one-line `npx skills add` install is under [Start here](#start-here). These are the alternatives.
+
+### Option 1: Plugin marketplace (Claude Code)
+
+Plugin installs call a skill as `/plugin-name:skill-name`, for example `/pmm-positioning:ideal-customer-profile`. `npx` and copy installs use `/skill-name`.
+
+On Claude Code 2.1.275 or later, one line adds the marketplace and one plugin: `/plugin install product-marketing-context --marketplace stefanoskarakasis/Product-Marketing-Skills`
 
 ```bash
 /plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
@@ -234,7 +176,7 @@ cp -r Product-Marketing-Skills/product-marketing-context .claude/skills/
 cp -r Product-Marketing-Skills/pmm-positioning/skills/* .claude/skills/
 ```
 
-Repeat the last line for each plugin you want (`pmm-execution`, `pmm-competitive-intelligence`, and so on). The brain is copied whole because its helper scripts live inside it. Folders are as documented by [Claude Code](https://code.claude.com/docs/en/skills) and Codex at the time of writing; `npx skills add` at the top of this page picks the right folder for you.
+Repeat the last line for each plugin you want (`pmm-execution`, `pmm-competitive-intelligence`, and so on). The brain is copied whole because its helper scripts live inside it. Folders are as documented by [Claude Code](https://code.claude.com/docs/en/skills) and Codex at the time of writing; `npx skills add` under [Start here](#start-here) picks the right folder for you.
 
 > [!NOTE]
 > **Cursor:** the skills are plain `SKILL.md` folders, so the copy method above works there too (Cursor documents `.cursor/skills/` and `.agents/skills/`, and also reads `.claude/skills/`). The repo also ships Cursor plugin manifests (`.cursor-plugin/`); they pass the JSON schemas in Cursor's public `cursor/plugins` repo, but they have not been tested inside Cursor itself. Connectors: Cursor reads `mcp.json`, not the `.mcp.json` files shipped here, so add your connector in Cursor's own MCP settings. Tell us what you see.
@@ -245,22 +187,7 @@ Repeat the last line for each plugin you want (`pmm-execution`, `pmm-competitive
 2. Customize skills for your specific PMM needs
 3. Clone your fork into your projects
 
-## Connectors (optional)
-
-Skills work without connectors. Connect tools and they pull candidate facts for you to confirm instead of asking you to type them.
-
-| I want to… | Read |
-|---|---|
-| See which plugin wires which tool, and how to sign in | [docs/connect-your-tools.md](docs/connect-your-tools.md) |
-| Add or change a connector | [docs/add-a-connector.md](docs/add-a-connector.md) |
-| Answer competitor questions in a Slack thread | [docs/slack-setup.md](docs/slack-setup.md) |
-
-## Make them yours
-
-The skills use `~~category` placeholders (like `~~CRM`) instead of vendor names, so you can swap in your own stack.
-
-- **Guide:** [docs/make-it-yours.md](docs/make-it-yours.md)
-- **Chain several skills into one program:** use `workflow-orchestrator` in `pmm-go-to-market`
+</details>
 
 ## Contributing
 

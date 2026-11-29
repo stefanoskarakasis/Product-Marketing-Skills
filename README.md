@@ -2,7 +2,7 @@
 
 **Product marketing that compounds.**
 
-**[Install ↓](#install-in-60-seconds)** · [Try the example](examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
+**[Install ↓](#installation)** · [Try the example](examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
 
 Free AI agent skills that **start from your company brain, not a blank chat.** Positioning, battlecards, call prep and launch plans for B2B SaaS PMMs and GTM operators. Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
@@ -10,7 +10,7 @@ Free AI agent skills that **start from your company brain, not a blank chat.** P
 
 Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
 
-New to the terminal? [Use the Claude app](#claude-app-no-terminal) or read the [Quick start](QUICK-START.md).
+New to the terminal? Read the [Quick start](QUICK-START.md).
 
 Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills ask before writing to any tool.
 
@@ -20,40 +20,145 @@ Run into a problem or have a question? [Open an issue](https://github.com/stefan
 
 ---
 
-## Install in 60 seconds
+## Installation
 
-### Terminal: one command
+**Pick one:** [**1. CLI (recommended)**](#option-1-cli-install-recommended) · [2. Claude Code plugin](#option-2-claude-code-plugin) · [3. Codex plugin](#option-3-openai-codex-plugin) · [4. Clone and copy](#option-4-clone-and-copy) · [5. Git submodule](#option-5-git-submodule) · [6. Fork](#option-6-fork-and-customize)
+
+### Option 1: CLI Install (Recommended)
+
+Use [npx skills](https://github.com/vercel-labs/skills) to install the skills directly:
 
 ```bash
 npx skills add stefanoskarakasis/Product-Marketing-Skills
 ```
 
-Select all skills when asked.
+Pick your agent when asked, and select all skills for the full set.
 
-> [!TIP]
-> Asking your agent to run it for you? Add `-a claude-code`, or the skills may land where Claude Code does not look.
+Only some skills:
 
-### Claude app: no terminal
+```bash
+npx skills add stefanoskarakasis/Product-Marketing-Skills --skill product-marketing-context message-house
+```
 
-You need a paid plan.
+See what is available:
 
-1. Open **Customize → Plugins → Add → Add marketplace → Add from a repository**.
-2. Enter:
+```bash
+npx skills add stefanoskarakasis/Product-Marketing-Skills --list
+```
 
-   ```text
-   stefanoskarakasis/Product-Marketing-Skills
-   ```
+Asking your agent to run this for you? Add `-a claude-code`, or the skills may land where Claude Code does not look.
 
-3. Add **PMM Brain** and **Product Marketing**.
+### Option 2: Claude Code Plugin
+
+Run these inside Claude Code, **one line at a time**.
+
+**1. Add the marketplace**
+
+```bash
+/plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
+```
+
+**2. Install the brain first**
+
+```bash
+/plugin install product-marketing-context@pmm-skills
+```
+
+**3. Add only the plugins you need**
+
+```bash
+/plugin install pmm-positioning@pmm-skills
+/plugin install pmm-toolkit@pmm-skills
+/plugin install pmm-execution@pmm-skills
+/plugin install pmm-go-to-market@pmm-skills
+/plugin install pmm-growth@pmm-skills
+/plugin install pmm-intelligence@pmm-skills
+/plugin install pmm-competitive-intelligence@pmm-skills
+/plugin install pmm-sales@pmm-skills
+/plugin install pmm-meta@pmm-skills
+```
+
+From a regular terminal, use `claude plugin marketplace add stefanoskarakasis/Product-Marketing-Skills`, then `claude plugin install product-marketing-context@pmm-skills`.
+
+Plugin installs call a skill as `/plugin-name:skill-name`.
+
+**Connectors load per plugin.**
+
+- `product-marketing-context` (the brain) wires the whole catalog, so installing it alone gives you every connector.
+- Each other plugin wires only what its skills read.
+- If you instead load the repo root as one plugin, the root `.mcp.json` carries the same catalog. Pick one path: using both declares the same servers twice.
+
+### Option 3: OpenAI Codex Plugin
+
+**1. Add the marketplace**
+
+```bash
+codex plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
+```
+
+**2. Install the brain first**
+
+```bash
+codex plugin add product-marketing-context@pmm-skills
+```
+
+**3. Add any plugin named in Option 2**, for example:
+
+```bash
+codex plugin add pmm-positioning@pmm-skills
+```
+
+To pick up new releases later, run `codex plugin marketplace upgrade`.
+
+### Option 4: Clone and Copy
+
+Each agent reads skills from its own folder. Copy the skill folders there.
+
+| Agent | Project folder | Personal folder |
+|---|---|---|
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| Codex | `.agents/skills/` | `~/.agents/skills/` |
+
+```bash
+git clone https://github.com/stefanoskarakasis/Product-Marketing-Skills.git
+mkdir -p .claude/skills
+cp -r Product-Marketing-Skills/product-marketing-context .claude/skills/
+cp -r Product-Marketing-Skills/pmm-*/skills/* .claude/skills/
+```
+
+For Codex, replace `.claude/skills` with `.agents/skills`. The brain is copied whole because its helper scripts live inside it. Folders are as documented by [Claude Code](https://code.claude.com/docs/en/skills) and Codex at the time of writing.
+
+**Cursor:** the skills are plain `SKILL.md` folders, so the copy method works there too (Cursor documents `.cursor/skills/` and `.agents/skills/`, and also reads `.claude/skills/`). The repo also ships Cursor plugin manifests (`.cursor-plugin/`); they pass the JSON schemas in Cursor's public `cursor/plugins` repo, but they have not been tested inside Cursor itself. Connectors: Cursor reads `mcp.json`, not the `.mcp.json` files shipped here, so add your connector in Cursor's own MCP settings.
+
+### Option 5: Git Submodule
+
+Run these inside your own git project:
+
+```bash
+git submodule add https://github.com/stefanoskarakasis/Product-Marketing-Skills.git .agents/pmm-skills
+mkdir -p .claude/skills
+cp -r .agents/pmm-skills/product-marketing-context .claude/skills/
+cp -r .agents/pmm-skills/pmm-*/skills/* .claude/skills/
+```
+
+For Codex, replace `.claude/skills` with `.agents/skills`. To update, run `git submodule update --remote`, then run the two copy lines again.
+
+### Option 6: Fork and Customize
+
+1. Fork this repository
+2. Customize skills for your specific PMM needs
+3. Clone your fork into your projects
 
 > [!IMPORTANT]
-> **Then build your brain.** Say this once, and every skill starts from it:
+> **Installed? Build your brain next.** Say this:
 >
 > ```text
 > Build my brain from our website and pricing page.
 > ```
+>
+> It takes about 15 minutes and writes `/foundation/brain.md`. Every skill reads it first, and nothing in it changes without your yes. One brain covers one product ([how it loads](docs/agents-map.md)).
 
-Prefer the Claude Code plugin marketplace? See [other install options](#installation).
+---
 
 ## Why a brain?
 
@@ -73,30 +178,6 @@ Every new chat starts from zero. You paste the ICP. You re-explain the competito
 | **Your company** | Product, ICP, alternatives |
 | **How you sound** | Positioning, voice |
 | **What you can claim** | Market context, proof points |
-
-> [!TIP]
-> **The brain keeps learning, on your terms.** Skills flag what's stale and ask what's missing. You approve every change. Nothing is rewritten behind your back.
-
-> [!NOTE]
-> One brain covers one product. For several product lines, keep one folder and one brain per product. What loads and when, and how to turn the Slack and email prompts off: [docs/agents-map.md](docs/agents-map.md).
-
-## Find your skill by job
-
-> [!TIP]
-> Install `product-marketing-context` first, then add plugins as you need them. The full job-to-skill table is in [docs/pick-by-job.md](docs/pick-by-job.md).
-
-| I need to… | Plugin |
-|---|---|
-| Stop re-explaining your company | `product-marketing-context` |
-| Define who we sell to, write positioning and messaging | `pmm-positioning` |
-| Pick a first segment and plan a launch | `pmm-go-to-market` |
-| Profile competitors, build battlecards, brief the C-suite weekly | `pmm-competitive-intelligence` |
-| Prep or score a discovery call, review a deal, handle an objection, catch up on a customer, build a one-pager or a win-loss read | `pmm-sales` |
-| Rank what changed around my product against my priorities | `pmm-intelligence` |
-| Run OKRs, retros and pre-mortems | `pmm-execution` |
-| Generate and measure growth ideas, write customer stories | `pmm-growth` |
-| Draft content, briefs and resumes | `pmm-toolkit` |
-| Build or audit skills yourself | `pmm-meta` |
 
 ## How it fits together
 
@@ -191,65 +272,6 @@ Ask in plain language. The right skill picks itself. Or call one directly, for e
 | [meta-learn](pmm-meta/skills/meta-learn/) | pmm-meta | Captures post-session learnings |
 | [meta-review](pmm-meta/skills/meta-review/) | pmm-meta | Audits skills against `SKILL-SPEC.md` |
 | [meta-verify](pmm-meta/skills/meta-verify/) | pmm-meta | Quality gate on skill output |
-
-## Installation
-
-The one-line `npx skills add` install is at the top of this page. These are the alternatives.
-
-### Option 1: Plugin marketplace (Claude Code / Claude)
-
-```bash
-/plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
-/plugin install product-marketing-context   # install first: everything reads its brain
-/plugin install pmm-positioning
-/plugin install pmm-toolkit
-/plugin install pmm-execution
-/plugin install pmm-go-to-market
-/plugin install pmm-growth
-/plugin install pmm-intelligence
-/plugin install pmm-competitive-intelligence
-/plugin install pmm-sales
-/plugin install pmm-meta
-```
-
-> [!IMPORTANT]
-> Install `product-marketing-context` first: every other plugin reads the brain it builds. `pmm-meta` can be installed alongside any combination of the others; it doesn't depend on which ones you have.
-
-**Connectors load per plugin.**
-
-- `product-marketing-context` (the brain) wires the whole catalog, so installing it alone gives you every connector.
-- Each other plugin wires only what its skills read.
-- If you instead load the repo root as one plugin, the root `.mcp.json` carries the same catalog. Pick one path: using both declares the same servers twice.
-
-> [!TIP]
-> **Want to see output before you build a brain?** Open [`examples/`](examples/): a finished brain for a fictional company and five prompts to try.
-
-### Option 2: Clone and Copy
-
-Each agent reads skills from its own folder. Copy the skill folders there.
-
-| Agent | Project folder | Personal folder |
-|---|---|---|
-| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
-| Codex | `.agents/skills/` | `~/.agents/skills/` |
-
-```bash
-git clone https://github.com/stefanoskarakasis/Product-Marketing-Skills.git
-mkdir -p .claude/skills                                   # Codex: .agents/skills
-cp -r Product-Marketing-Skills/product-marketing-context .claude/skills/
-cp -r Product-Marketing-Skills/pmm-positioning/skills/* .claude/skills/
-```
-
-Repeat the last line for each plugin you want (`pmm-execution`, `pmm-competitive-intelligence`, and so on). The brain is copied whole because its helper scripts live inside it. Folders are as documented by [Claude Code](https://code.claude.com/docs/en/skills) and Codex at the time of writing; `npx skills add` at the top of this page picks the right folder for you.
-
-> [!NOTE]
-> **Cursor:** the skills are plain `SKILL.md` folders, so the copy method above works there too (Cursor documents `.cursor/skills/` and `.agents/skills/`, and also reads `.claude/skills/`). The repo also ships Cursor plugin manifests (`.cursor-plugin/`); they pass the JSON schemas in Cursor's public `cursor/plugins` repo, but they have not been tested inside Cursor itself. Connectors: Cursor reads `mcp.json`, not the `.mcp.json` files shipped here, so add your connector in Cursor's own MCP settings. Tell us what you see.
-
-### Option 3: Fork and Customize
-
-1. Fork this repository
-2. Customize skills for your specific PMM needs
-3. Clone your fork into your projects
 
 ## Connectors (optional)
 

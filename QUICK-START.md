@@ -74,8 +74,8 @@ named buyer and three alternatives, including doing nothing.
 **"Can I use this with Claude Code, Cursor, Codex or Claude on the web?"**
 Claude Code and Codex: yes, tested (`npx skills add` installs for both). Cursor: the skills are
 standard `SKILL.md` folders and the manifests pass Cursor's schemas, but nothing here has been
-run inside Cursor itself. Claude on the web or desktop: upload skills as zips from Settings.
-Details and the folder for each agent are in the README ("Option 2").
+run inside Cursor itself. Claude on the web or desktop: not yet tested.
+The folder for each agent is in the README ("Option 4").
 
 ## Questions?
 

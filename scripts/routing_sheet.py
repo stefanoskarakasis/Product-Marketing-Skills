@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the routing run sheet from evals/triggers/prompts.json and heldout.json.
+"""Build the routing run sheet from tests/evals/triggers/prompts.json and heldout.json.
 
-  python3 scripts/routing_sheet.py --write    writes evals/triggers/run-sheet.md
+  python3 scripts/routing_sheet.py --write    writes tests/evals/triggers/run-sheet.md
   python3 scripts/routing_sheet.py --stdout   prints it (used by the sync test)
 
 One row per prompt, in a fixed order. The sheet is a checklist: paste each prompt into a fresh
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TRIG = ROOT / "evals" / "triggers"
+TRIG = ROOT / "tests" / "evals" / "triggers"
 
 
 def build():

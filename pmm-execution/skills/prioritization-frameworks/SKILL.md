@@ -1,6 +1,6 @@
 ---
 name: prioritization-frameworks
-version: 3.1.1
+version: 3.2.0
 description: >
   Selects and applies one of 9 prioritization frameworks (Opportunity Score, ICE, RICE,
   Eisenhower, Impact vs Effort, Risk vs Reward, Kano, Weighted Decision Matrix, MoSCoW)
@@ -11,10 +11,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-09-25
+last_updated: 2026-11-30
 ---
 
 # Prioritization-Frameworks — Skill
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

@@ -1,6 +1,6 @@
 ---
 name: pre-mortem
-version: 3.1.0
+version: 3.2.0
 description: >
   Runs a cross-functional pre-mortem on a strategic initiative (product launch, pricing
   change, GTM pivot, new market entry, feature rollout) and surfaces the Tigers, the
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-09-25
+last_updated: 2026-11-30
 ---
 
 # Pre-Mortem — Skill
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

@@ -15,7 +15,7 @@ Each test case:
 3. Runs prospect-research on the given input
 4. Validates the brief, any saved file, any proposal and the session log
 
-Fixtures use the fictional company "Ledgerlane" from `examples/example-brain.md` and fictional prospects (Tidewell Foods, Halvorsen Foods GmbH, Pennant Works, Northwind). Replace with real material when available.
+Fixtures use the fictional company "Ledgerlane" from `docs/examples/example-brain.md` and fictional prospects (Tidewell Foods, Halvorsen Foods GmbH, Pennant Works, Northwind). Replace with real material when available.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: gaccs-brief
-version: 3.6.1
+version: 3.7.0
 description: >
   Builds, pressure-tests and outputs a GACCS Brief (Goals, Audience, Creative, Channels,
   Stakeholders) for any marketing, GTM or enablement project. Trigger on: "GACCS brief", "campaign
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # gaccs-brief
@@ -20,6 +20,8 @@ documents. Produces a focused GACCS Brief only when the thinking behind it is st
 enough to act on.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

@@ -1,24 +1,26 @@
 ---
 name: competitive-profile
-version: 1.5.2
+version: 1.6.0
 description: >
-  Keeps a roster of your five key competitors with a dated, sourced profile each, refreshes only
-  stale lines, and answers a team's competitor questions in Slack or chat from your CI records.
-  Trigger on: "who are my key competitors", "set up my competitive profiles", "refresh my
-  competitor profiles", "what's stale in my competitor profiles", "what do we say against
-  [competitor] on pricing", "is [competitor] cheaper than us", "[competitor] just launched". Not
-  for competitive-briefing, competitive-battlecard, competitor-deep-dive, signal-monitor,
-  industry-newsletter, media-monitoring, weekly-competitive-updates or comparison-page-brief.
+  Keeps dated, sourced profiles of your five key competitors, refreshes stale lines and answers
+  team competitor questions from your CI records. Trigger on: "who are my key competitors", "set
+  up my competitive profiles", "refresh my competitor profiles", "what's stale in my competitor
+  profiles", "what do we say against [competitor] on pricing", "is [competitor] cheaper than
+  us", "[competitor] just launched". Not for competitive-briefing, competitive-battlecard,
+  competitor-deep-dive, signal-monitor, industry-newsletter, media-monitoring,
+  weekly-competitive-updates or comparison-page-brief.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-13
+last_updated: 2026-11-30
 ---
 
 # Competitive Profile
 
 Competitor facts decay: pricing pages change in weeks, a launch changes the story overnight. This skill keeps five competitors current. It takes the competitors your brain already names, holds a dated, sourced profile for each, refreshes only stale lines, and proposes what it learned back to brain Section 3 for you to confirm. Other competitive skills then read one fresh source instead of re-researching. The same records answer a team's questions in Slack: a seller tags Claude, gets a short sourced answer, and can tag Claude to log intel for the PMM to approve (`references/slack-mode.md`).
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 
@@ -57,7 +59,7 @@ Competitor facts decay: pricing pages change in weeks, a launch changes the stor
 
 ## Connectors (Optional)
 
-The `~~` connectors this skill can read, and what each adds, are in `references/connectors.md`.
+Connectors and what each adds: `references/connectors.md`.
 
 > **No connectors?** Paste the material and I'll work from that. The output has the same shape.
 > Pulled facts are drafts: each is tagged with category, tool and date, and nothing is written to your brain until you confirm.
@@ -172,8 +174,6 @@ Schedule: [proposed / accepted / declined]
 - **External side effects:** None, except a scheduled task you approve and, in Slack, replies and board posts in the thread or channel you were tagged in. Connectors are read-only; nothing is written to a CRM or a CI platform.
 
 ## Operating Rules
-
-Source, constraint and delta rules live in Steps 4 to 8 and the Quality Gate.
 
 - **Section 3 is the competitive source of truth.** The profile records are dated outputs; never create a second competitor file other skills read as truth.
 - **Five at most.** A sixth competitor replaces one.

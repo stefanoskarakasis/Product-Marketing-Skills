@@ -1,17 +1,15 @@
 ---
 name: pmm-resume
-version: 3.1.0
+version: 3.2.0
 description: >
-  Reviews and tailors a PMM resume (IC to VP, including AI PMM roles): dissects the job
-  description, ranks bullets by impact fit and rebuilds the complete resume in one pass.
-  Trigger on: resume + JD paste, "tailor this", "which bullets for this role", "rebuild
-  for [company]", "review my PMM resume", "reframe for Director level", or any
-  resume/LinkedIn content from GTM professionals.
+  Tailors a PMM resume to a job description and rebuilds it in one pass. Trigger on: resume + JD
+  paste, "tailor this", "which bullets for this role", "rebuild for [company]", "review my PMM
+  resume", "reframe for Director level", or any resume/LinkedIn content from GTM professionals.
 metadata:
   author: Stefanos Karakasis
   context: context-agnostic
   quality_gate: false
-last_updated: 2026-11-01
+last_updated: 2026-11-30
 ---
 
 # PMM Resume Review
@@ -26,6 +24,8 @@ last_updated: 2026-11-01
 This skill is standalone — it doesn't depend on the brain or any other skill in this stack, since it serves the individual, not the company's GTM system. If `/foundation/brain.md` exists, Section 3 (Alternatives & Positioning) can add brand-context calibration, but it's optional — the skill is fully useful without it.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

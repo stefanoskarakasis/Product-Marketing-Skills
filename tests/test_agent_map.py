@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "product-marketing-context" / "scripts"
-BRAIN = ROOT / "examples" / "example-brain.md"
+BRAIN = ROOT / "docs" / "examples" / "example-brain.md"
 
 
 def py(script, *args, cwd=None):
@@ -97,7 +97,7 @@ class TestDocCounts(unittest.TestCase):
 
     def test_quick_start_count_matches_disk(self):
         plugins, skills, _ = self.disk_counts()
-        text = (ROOT / "QUICK-START.md").read_text(encoding="utf-8")
+        text = (ROOT / "docs" / "QUICK-START.md").read_text(encoding="utf-8")
         self.assertIn(f"{skills} skills across {plugins} plugins", text)
 
     def test_claude_md_is_only_the_import(self):

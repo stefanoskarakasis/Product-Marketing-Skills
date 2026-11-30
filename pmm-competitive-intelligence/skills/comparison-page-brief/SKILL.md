@@ -1,24 +1,25 @@
 ---
 name: comparison-page-brief
-version: 1.1.0
+version: 1.2.0
 description: >
-  Builds a you-vs-a-named-rival comparison page or a best-alternatives-to-X page from your brain,
-  competitor records and fresh public sources, with a sourced claims ledger; one dataset renders
-  the SEO page and the sales-sent version. Trigger on: "comparison page brief", "build a
-  comparison page", "X vs Y page", "alternatives to [competitor] page", "migration or switch page
-  from [competitor]". Not for competitive-briefing, competitive-profile, competitive-battlecard,
-  competitor-deep-dive, signal-monitor, industry-newsletter, media-monitoring or
-  weekly-competitive-updates.
+  Builds a you-vs-rival or best-alternatives page from your brain, competitor records and public
+  sources, with a sourced claims ledger. Trigger on: "comparison page brief", "build a
+  comparison page", "X vs Y page", "alternatives to [competitor] page", "migration or switch
+  page from [competitor]". Not for competitive-briefing, competitive-profile,
+  competitive-battlecard, competitor-deep-dive, signal-monitor, industry-newsletter,
+  media-monitoring or weekly-competitive-updates.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Comparison Page Brief
 
 A buyer who searches "you vs rival" or "alternatives to rival" is already choosing. The page they land on is judged on whether every row is true, current and honest about where you lose. This skill builds that page from what you already know: your brain, all your competitor records, and public sources read this run. It first works out how you really stack up against the named rival and where the field sits, then writes only what the evidence supports. Every claim goes in a ledger with a source, a date and an expiry, so the page can be refreshed instead of rewritten. It does not publish anything, does not write the brain, and does not invent a feature, price or rating.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

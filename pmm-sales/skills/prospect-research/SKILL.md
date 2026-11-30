@@ -1,24 +1,25 @@
 ---
 name: prospect-research
-version: 1.0.1
+version: 1.1.0
 description: >
-  Builds a dated brief on one company you do not sell to yet, from web search, your CRM and any
-  enrichment you connect, ending in a pain hypothesis, an angle, a first question and a fallback;
-  EMEA data rules stay on for European accounts. Trigger on: "research [company] before I reach
-  out", "is there a reason to contact [company] now", "prospect brief for [company]", "what's the
-  angle for [company]", "log: meeting booked at [company]". Not for a customer (customer-context),
-  a live deal (deal-review), a competitor (competitive-profile), a competitor in a live deal
-  (competitive-battlecard) or a plain company profile.
+  Dated brief on one company you do not sell to yet: pain hypothesis, angle and first question
+  from web, CRM and enrichment; EMEA-aware. Trigger on: "research [company] before I reach out",
+  "is there a reason to contact [company] now", "prospect brief for [company]", "what's the
+  angle for [company]", "log: meeting booked at [company]". Not for a customer
+  (customer-context), a live deal (deal-review), a competitor (competitive-profile), a
+  competitor in a live deal (competitive-battlecard) or a plain company profile.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Prospect Research
 
 A seller needs a reason to write, a first question that tests it, and a verdict on whether to bother. This skill keeps only the signals that map to a pain your brain says you solve and turns them into one hypothesis. It never drafts or sends outreach. What it learns goes back to the PMM as proposals, never silent writes.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

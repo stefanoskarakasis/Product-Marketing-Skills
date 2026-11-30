@@ -309,6 +309,6 @@ When populating the template in the skill:
 
 ## Example: Populated Brain (Reference)
 
-A complete, filled-in brain for a fictional company lives at [`examples/example-brain.md`](../../examples/example-brain.md). It shows the level of detail each field needs: a specific ICP (not "small/medium/large"), named alternatives, a tone example written as a paragraph, and proof points with a source and an approval status.
+A complete, filled-in brain for a fictional company lives at [`docs/examples/example-brain.md`](../../docs/examples/example-brain.md). It shows the level of detail each field needs: a specific ICP (not "small/medium/large"), named alternatives, a tone example written as a paragraph, and proof points with a source and an approval status.
 
 Every name, number and quote in that file is invented. Use it to see the shape, not to copy claims.

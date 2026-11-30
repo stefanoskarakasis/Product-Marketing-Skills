@@ -7,6 +7,9 @@ description: >
   message house," or wants positioning laid out as one scannable page.
 ---
 
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## Trigger
 
 Use when the user asks to "build a message house," "put our messaging in a message house," "give me the roof and pillars," references messagehouse.org, or wants their positioning and value pillars laid out as a single scannable table for sales, leadership, or a new hire.

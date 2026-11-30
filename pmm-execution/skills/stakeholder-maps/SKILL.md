@@ -1,6 +1,6 @@
 ---
 name: stakeholder-maps
-version: 3.2.0
+version: 3.3.0
 description: >
   Builds a political map, not an org chart, showing who can kill your launch, who
   champions it and what to say to each stakeholder, with a Power × Interest grid, conflict
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-09-25
+last_updated: 2026-11-30
 ---
 
 # Stakeholder-Maps — Skill
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

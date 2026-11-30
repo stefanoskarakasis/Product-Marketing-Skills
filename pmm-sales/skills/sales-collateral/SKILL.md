@@ -1,18 +1,26 @@
 ---
 name: sales-collateral
-version: 1.0.0
+version: 1.1.0
 description: >
-  Builds the sales assets a rep sends or uses in a deal, from your brain and only claims you can defend: a one-pager or leave-behind, demo script, proposal, ROI calculator, deck outline, and win-loss analysis. Any other sales-asset ask goes to the skill that owns it. Trigger on: "build a one-pager for [persona]", "leave-behind for [account]", "write a demo script for [persona]", "proposal for [deal]", "ROI calculator for [use case]", "why do we win and lose". Not for an objection (objection-handling), a battlecard (competitive-battlecard), persona cards (buyer-personas), a sales playbook (product-messaging-playbook), a case study (customer-stories), a call plan (discovery-call-prep) or outreach (writing-assistant).
+  Builds the sales assets a rep sends or uses in a deal, claims sourced from your brain:
+  one-pager, leave-behind, demo script, proposal, ROI calculator, deck outline, win-loss.
+  Trigger on: "build a one-pager for [persona]", "leave-behind for [account]", "write a demo
+  script for [persona]", "proposal for [deal]", "ROI calculator for [use case]", "why do we win
+  and lose". Not for an objection (objection-handling), a battlecard (competitive-battlecard),
+  persona cards (buyer-personas), a sales playbook (product-messaging-playbook), a case study
+  (customer-stories), a call plan (discovery-call-prep) or outreach (writing-assistant).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-20
+last_updated: 2026-11-30
 ---
 
 # Sales Collateral
 
 A rep repeats what you write to a buyer who can check it. Build the asset from claims the brain can prove, or send the ask to the skill that already owns it. Never build a second copy of what a sibling does. It reads your brain, never writes it; what it learns goes to the PMM as proposals.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 
@@ -37,22 +45,22 @@ Reads `~~CRM`, `~~call recordings`, `~~win/loss`, `~~calendar`, `~~team chat`, `
 
 | The ask | Owner and command |
 |---|---|
-| A buyer objection, an objection library or reply | `objection-handling` · `/pmm-sales:objection-handling` |
-| A battlecard, "how do we beat X", a rival in a live deal | `competitive-battlecard` · `/pmm-competitive-intelligence:competitive-battlecard` |
-| A rival's price, features or current profile | `competitive-profile` · `/pmm-competitive-intelligence:competitive-profile` |
-| A public you-vs-X or alternatives page | `comparison-page-brief` · `/pmm-competitive-intelligence:comparison-page-brief` |
-| Persona cards, the buying committee | `buyer-personas` · `/pmm-positioning:buyer-personas` |
-| A sales or CS playbook, a launch handoff, an "enablement kit" | `product-messaging-playbook` · `/pmm-positioning:product-messaging-playbook` |
-| Positioning, pillars, value-prop copy | `positioning-messaging`, `message-house`, `value-prop-statements` · `/pmm-positioning:positioning-messaging`, `/pmm-positioning:message-house`, `/pmm-growth:value-prop-statements` |
-| A customer story or case study | `customer-stories` · `/pmm-growth:customer-stories` |
-| The proof behind a claim | `proof-points` · `/pmm-positioning:proof-points` |
-| A call plan, or scoring a call | `discovery-call-prep`, `discovery-call-scoring` · `/pmm-sales:discovery-call-prep`, `/pmm-sales:discovery-call-scoring` |
-| A deal verdict, which deals need attention | `deal-review` · `/pmm-sales:deal-review` |
-| A prospect brief, an existing customer | `prospect-research`, `customer-context` · `/pmm-sales:prospect-research`, `/pmm-sales:customer-context` |
-| A cold email, follow-up, LinkedIn message or call script | `writing-assistant` · `/pmm-toolkit:write` |
-| Stakeholders who can block | `stakeholder-maps` · `/pmm-execution:stakeholder-map` |
-| Summarising customer or lost-deal interviews | `interview-summary` · `/pmm-execution:interview-summary` |
-| Who to sell to | `ideal-customer-profile` · `/pmm-positioning:ideal-customer-profile` |
+| A buyer objection, an objection library or reply | `objection-handling` · `/pmm-sales:handle-objection` |
+| A battlecard, "how do we beat X", a rival in a live deal | `competitive-battlecard` · `/pmm-competitive-intelligence:build-battlecard` |
+| A rival's price, features or current profile | `competitive-profile` · `/pmm-competitive-intelligence:set-up-competitor-tracking` |
+| A public you-vs-X or alternatives page | `comparison-page-brief` · `/pmm-competitive-intelligence:build-comparison-page` |
+| Persona cards, the buying committee | `buyer-personas` · `/pmm-positioning:build-buyer-personas` |
+| A sales or CS playbook, a launch handoff, an "enablement kit" | `product-messaging-playbook` · `/pmm-positioning:build-messaging-playbook` |
+| Positioning, pillars, value-prop copy | `positioning-messaging`, `message-house`, `value-prop-statements` · `/pmm-positioning:write-positioning`, `/pmm-positioning:build-message-house`, `/pmm-growth:write-value-props` |
+| A customer story or case study | `customer-stories` · `/pmm-growth:write-customer-story` |
+| The proof behind a claim | `proof-points` · `/pmm-positioning:verify-proof-points` |
+| A call plan, or scoring a call | `discovery-call-prep`, `discovery-call-scoring` · `/pmm-sales:prep-discovery-call`, `/pmm-sales:score-discovery-call` |
+| A deal verdict, which deals need attention | `deal-review` · `/pmm-sales:review-deal` |
+| A prospect brief, an existing customer | `prospect-research`, `customer-context` · `/pmm-sales:research-prospect`, `/pmm-sales:catch-up-on-account` |
+| A cold email, follow-up, LinkedIn message or call script | `writing-assistant` · `/pmm-toolkit:sharpen-writing` |
+| Stakeholders who can block | `stakeholder-maps` · `/pmm-execution:map-stakeholders` |
+| Summarising customer or lost-deal interviews | `interview-summary` · `/pmm-execution:summarize-interview` |
+| Who to sell to | `ideal-customer-profile` · `/pmm-positioning:define-icp` |
 
 - **Two assets in one ask.** Build the one you own, route the rest in one line each.
 - **Visual deck.** Write the outline here (`demo-script.md`); the visual build is a design or Slides job, handed off with the design brief in `one-pager.md`.

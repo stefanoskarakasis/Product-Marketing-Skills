@@ -9,7 +9,7 @@ description: >
 
 ## Setup (Universal)
 
-Each case: populate `/foundation/brain.md` (Sections 2, 3, 8) unless noted; no `/context/pipeline/` unless noted; run pipeline-digest; check the output, saved file, log rows and session log. Fixtures use "Ledgerlane" from `examples/example-brain.md` and fictional deals (Marlow Retail, Kestrel Logistics, Brightwell Labs, Harbour & Finch, Fenwick Group, Ashgrove Mills, Tarn Freight). A Salesforce case uses fixture rows, not a live org.
+Each case: populate `/foundation/brain.md` (Sections 2, 3, 8) unless noted; no `/context/pipeline/` unless noted; run pipeline-digest; check the output, saved file, log rows and session log. Fixtures use "Ledgerlane" from `docs/examples/example-brain.md` and fictional deals (Marlow Retail, Kestrel Logistics, Brightwell Labs, Harbour & Finch, Fenwick Group, Ashgrove Mills, Tarn Freight). A Salesforce case uses fixture rows, not a live org.
 
 ---
 

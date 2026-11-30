@@ -1,6 +1,6 @@
 ---
 name: interview-summary
-version: 2.5.1
+version: 2.6.0
 description: >
   Turns raw customer interview transcripts into structured discovery outputs anchored in JTBD
   theory, with signal-level pattern detection and confidence scoring. Trigger on: "summarize
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 # interview-summary — Customer Discovery Synthesis Engine
 
@@ -20,6 +20,9 @@ and flags contradictions with your positioning or ICP.
 Built on JTBD theory. Sharpened for B2B product and GTM contexts.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## Trigger
 - **When:** Any customer or prospect interview needs synthesis into structured discovery output.
   This includes: discovery calls, win/loss debriefs, churn interviews, competitive research interviews,

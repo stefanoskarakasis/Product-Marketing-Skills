@@ -15,7 +15,7 @@ Each test case:
 3. Runs industry-newsletter on the given input
 4. Validates the issue, the saved record, the loop-file rows, the gate output, the chat summary (held items) and the session log
 
-Fixtures use a fictional company ("Ledgerlane", from `examples/example-brain.md`), a fictional category ("AP automation", EMEA) and fictional competitors (Northgate AP at `roster_position` 1, Paystream at 2, Brightfold at 3, Tallyset at 4). Replace with real material when available.
+Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brain.md`), a fictional category ("AP automation", EMEA) and fictional competitors (Northgate AP at `roster_position` 1, Paystream at 2, Brightfold at 3, Tallyset at 4). Replace with real material when available.
 
 ---
 

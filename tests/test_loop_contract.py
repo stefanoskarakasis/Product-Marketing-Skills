@@ -13,7 +13,7 @@ class TestLoopContract(unittest.TestCase):
         self.assertEqual(missing, [], "docs/loop-contract.md must define every part")
 
     def test_spec_points_to_the_doc(self):
-        spec = (ROOT / "SKILL-SPEC.md").read_text(encoding="utf-8")
+        spec = (ROOT / "docs" / "SKILL-SPEC.md").read_text(encoding="utf-8")
         self.assertIn("docs/loop-contract.md", spec)
         self.assertIn("Scheduled skills", spec)
 

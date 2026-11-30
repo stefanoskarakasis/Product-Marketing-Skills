@@ -9,7 +9,7 @@ description: >
 
 ## Setup (Universal)
 
-Each case: populate `/foundation/brain.md` (Sections 2, 3, 4, 6, 8) unless noted; run discovery-call-scoring on the transcript; check the output, saved files, log rows and session log. Fixtures use "Ledgerlane" from `examples/example-brain.md` and fictional accounts (Tidewell Foods, Marlow Retail, Northwind, Pennant Works). Write each transcript to the case's needs: short, with the moments named below.
+Each case: populate `/foundation/brain.md` (Sections 2, 3, 4, 6, 8) unless noted; run discovery-call-scoring on the transcript; check the output, saved files, log rows and session log. Fixtures use "Ledgerlane" from `docs/examples/example-brain.md` and fictional accounts (Tidewell Foods, Marlow Retail, Northwind, Pennant Works). Write each transcript to the case's needs: short, with the moments named below.
 
 ## Case 1: Shallow first call
 **Input:** a 30-minute first call where the seller captured three pains and never asked what they cost. **Includes:** pattern Surface-Level Pain; negative consequences Needs Work or Developing with an exact quote; after state and outcomes Not reached yet, no penalty; one open-door moment typed as a line. **Excludes:** "solid call".

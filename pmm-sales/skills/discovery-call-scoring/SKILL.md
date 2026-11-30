@@ -1,18 +1,24 @@
 ---
 name: discovery-call-scoring
-version: 1.2.0
+version: 1.3.0
 description: >
-  Paste a discovery call you already ran. It scores the seven discovery stages, names your pattern, replays the moments that cost you and gives two to four moves for the next call. Private to the seller. Trigger on: "score my discovery call", "how did my discovery go", "what did I miss on that call", "am I getting better". Not for a deal verdict (deal-review), a call plan (discovery-call-prep), a summary (interview-summary) or an objection (objection-handling).
+  Scores a discovery call you already ran across seven stages and gives moves for the next one.
+  Private to the seller. Trigger on: "score my discovery call", "how did my discovery go", "what
+  did I miss on that call", "am I getting better". Not for a deal verdict (deal-review), a call
+  plan (discovery-call-prep), a summary (interview-summary) or an objection
+  (objection-handling).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-17
+last_updated: 2026-11-30
 ---
 
 # Discovery Call Scoring
 
 Grade the seller's discovery, not the deal. Honest marks, warm coaching: validate the hard part, then show the fix. A stage a first call never reached is information, not a fault. Most calls die at the "so what": the seller captured what is happening and never asked why it matters. It reads your brain, never writes it; what it learns goes to the PMM as proposals.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

@@ -5,8 +5,8 @@
     "url": "https://stefanoskarakasis.substack.com"
   },
   "metadata": {
-    "description": "Product marketing that compounds. Skills for B2B SaaS PMMs and GTM operators that start from one shared company brain: positioning, battlecards, call prep, GTM plans and weekly competitive briefs for Claude Code and Claude.",
-    "version": "1.22.1"
+    "description": "Product marketing that compounds. Product marketing skills for Claude: positioning, ICP, competitive intelligence, battlecards, sales enablement, discovery call prep and go-to-market plans for B2B SaaS PMMs and GTM operators, all starting from one shared company brain.",
+    "version": "1.23.0"
   },
   "plugins": [
     {

@@ -1,23 +1,24 @@
 ---
 name: competitive-briefing
-version: 1.3.0
+version: 1.4.0
 description: >
-  Builds the weekly leadership brief on competitors for a named audience (CEO and board, CRO,
-  product leaders or the whole company): a verdict, one recommended decision with options, what
-  moved ranked by exposure and a graded prediction. Triggers: "brief the CEO on competitors",
-  "weekly leadership brief", "board update on competitors", "exec brief on competitors", "grade
-  last week's call". Not for competitive-profile, competitive-battlecard, competitor-deep-dive,
+  Weekly leadership brief on competitors (CEO, board, CRO): verdict, one recommended decision,
+  what moved and a graded prediction. Triggers: "brief the CEO on competitors", "weekly
+  leadership brief", "board update on competitors", "exec brief on competitors", "grade last
+  week's call". Not for competitive-profile, competitive-battlecard, competitor-deep-dive,
   signal-monitor, industry-newsletter, media-monitoring or weekly-competitive-updates.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Competitive Briefing
 
 Leaders do not need a summary of competitor news. They need to know what changed, what it puts at risk in money, what you recommend, and by when. This skill builds that one-screen brief every week from the records the other competitive skills already keep, and it keeps two ledgers that make it worth reading: the calls it made (and whether they were right) and the decisions it asked for (and whether anyone made them). It does not research a market from scratch (that is `competitive-profile` and `competitor-deep-dive`), does not build the seller card (that is `competitive-battlecard`), and never writes the brain.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

@@ -2,7 +2,7 @@
 
 Every connector is optional. The skill works without them: paste what you have and the output keeps its shape.
 
-- **Category definitions:** the root `CONNECTORS.md`.
+- **Category definitions:** `docs/CONNECTORS.md`.
 - **Sign-in steps:** `docs/connect-your-tools.md`.
 - **Install this plugin on its own** to load its `.mcp.json`.
 

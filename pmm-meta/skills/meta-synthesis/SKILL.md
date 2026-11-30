@@ -1,21 +1,22 @@
 ---
 name: meta-synthesis
-version: 3.4.0
+version: 3.5.0
 description: >
-  Reads /context/skill-sessions.md and the other skills' ledgers to find patterns repeating across
-  2+ sessions, proposes guardrails for /context/meta-patterns.md and brain updates for confirmed
-  learnings; weekly mode shows adoption per skill. Trigger on: "run meta-synthesis", "what
-  patterns are emerging", "detect cross-skill signals", "update guardrails", "compound our
-  learnings", "what should we remember", "run the weekly learning sweep". Not for a sales-only
-  weekly report (sales-research-digest).
+  Finds patterns across skill sessions and proposes guardrails and brain updates; weekly mode
+  shows adoption. Trigger on: "run meta-synthesis", "what patterns are emerging", "detect
+  cross-skill signals", "update guardrails", "compound our learnings", "what should we
+  remember", "run the weekly learning sweep". Not for a sales-only weekly report
+  (sales-research-digest).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # meta-synthesis — Skill
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

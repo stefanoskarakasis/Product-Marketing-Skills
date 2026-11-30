@@ -1,6 +1,6 @@
 ---
 name: gtm-motions
-version: 1.2.0
+version: 1.3.0
 description: >
   Scores your GTM motion stack (Inbound, Outbound, Paid, Community, Partner, ABM, PLG)
   against ICP deal economics with blocking gates, then selects one primary and at most one
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-10-10
+last_updated: 2026-11-30
 ---
 
 # GTM Motions
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Overview
 

@@ -2,7 +2,7 @@
 
 Claude chooses a skill from its name and description. This page is how you check, by hand, that the right competitive skill answers the right request. Run it after installing or updating the plugin, and whenever you add a skill that shares words with another.
 
-`evals/triggers/prompts.json` holds three prompts for every skill, to run the same way. `tests/test_triggers.py` catches the collisions a script can catch (duplicate or hidden phrases, a missing "Not for" clause). It cannot tell you how Claude actually routes. This battery can.
+`tests/evals/triggers/prompts.json` holds three prompts for every skill, to run the same way. `tests/test_triggers.py` catches the collisions a script can catch (duplicate or hidden phrases, a missing "Not for" clause). It cannot tell you how Claude actually routes. This battery can.
 
 ## How to run it
 
@@ -97,12 +97,12 @@ If you also run another set of competitive skills in the same project (for examp
 
 | You want | Use |
 |---|---|
-| The weekly leadership brief | `/pmm-competitive-intelligence:competitive-briefing` |
-| The weekly C-suite update from public sources | `/pmm-competitive-intelligence:weekly-competitive-updates` |
-| The weekly industry newsletter | `/pmm-competitive-intelligence:industry-newsletter` |
-| A battlecard for a live deal | `/pmm-competitive-intelligence:competitive-battlecard` |
-| A deep-dive on one competitor | `/pmm-competitive-intelligence:competitor-deep-dive` |
-| Profiles, roster, a competitor question | `/pmm-competitive-intelligence:competitive-profile` |
+| The weekly leadership brief | `/pmm-competitive-intelligence:write-leadership-brief` |
+| The weekly C-suite update from public sources | `/pmm-competitive-intelligence:write-weekly-competitor-update` |
+| The weekly industry newsletter | `/pmm-competitive-intelligence:write-industry-newsletter` |
+| A battlecard for a live deal | `/pmm-competitive-intelligence:build-battlecard` |
+| A deep-dive on one competitor | `/pmm-competitive-intelligence:deep-dive-competitor` |
+| Profiles, roster, a competitor question | `/pmm-competitive-intelligence:set-up-competitor-tracking` |
 
 Better still, keep one set of competitive skills per project.
 
@@ -111,4 +111,4 @@ Better still, keep one set of competitive skills per project.
 Add one row per run to [`docs/eval-results.md`](eval-results.md): date, plugin version, prompts passed out of 74, and each failure with its exact prompt. A failure is a trigger-wording bug: report it as an issue and the description is changed, not the prompt.
 
 
-The full run sheet for this battery and the held-out set is [`evals/triggers/run-sheet.md`](../evals/triggers/run-sheet.md). How to record a run: [`routing-runs.md`](routing-runs.md).
+The full run sheet for this battery and the held-out set is [`tests/evals/triggers/run-sheet.md`](../tests/evals/triggers/run-sheet.md). How to record a run: [`routing-runs.md`](routing-runs.md).

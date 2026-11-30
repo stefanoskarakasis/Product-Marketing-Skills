@@ -1,17 +1,16 @@
 ---
 name: meta-learn
-version: 3.1.0
+version: 3.2.0
 description: >
-  Captures a completed skill session in depth: three extraction questions (what surprised
-  you, what was wrong, what was missing) become falsifiable pattern statements, logged to
-  /context/skill-sessions.md for meta-synthesis. Trigger on: "capture what we learned",
-  "log this session", "save the learnings", "what did we learn", or any request to encode
-  deeper insights from a completed skill session.
+  Captures what a finished skill session taught as testable patterns in
+  /context/skill-sessions.md. Trigger on: "capture what we learned", "log this session", "save
+  the learnings", "what did we learn", or any request to encode deeper insights from a completed
+  skill session.
 metadata:
   author: Stefanos Karakasis
   context: context-agnostic
   quality_gate: true
-last_updated: 2026-08-22
+last_updated: 2026-11-30
 ---
 
 # meta-learn
@@ -24,6 +23,8 @@ what was missing. Turns real answers into a specific, falsifiable statement
 and logs it to the same file, in the same format, every T1/T2 skill's own
 Learning Close writes to — so `meta-synthesis` reads one consistent log
 regardless of which produced any given row.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

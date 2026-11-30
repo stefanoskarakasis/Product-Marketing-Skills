@@ -1,18 +1,17 @@
 ---
 name: product-marketing-context
-version: 3.6.2
+version: 3.7.0
 description: >
-  Builds and maintains the shared GTM brain (product context, ICP, positioning, voice, market,
-  proof points, strategy, execution and deal-reality fields) that every other skill reads first.
-  Works from your own answers, stronger with docs or a CRM connected. Trigger with "build my
-  brain", "set up my GTM foundation", "audit my brain", "update my ICP", "add my objections",
-  "capture what customers say", "refresh my brain", "what's stale in my brain", "my brain gaps",
-  "build my brain from my website and docs", or "my context".
+  Builds and maintains the shared GTM brain that every other skill reads first, from your
+  answers, docs or CRM. Trigger with "build my brain", "set up my GTM foundation", "audit my
+  brain", "update my ICP", "add my objections", "capture what customers say", "refresh my
+  brain", "what's stale in my brain", "my brain gaps", "build my brain from my website and
+  docs", or "my context".
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-13
+last_updated: 2026-11-30
 ---
 
 # Product Marketing Context (The Brain)
@@ -20,6 +19,8 @@ last_updated: 2026-11-13
 Stop re-explaining your company, your buyer, and your competitors to every tool you use. Answer these questions once and every other skill in this stack reads the answers automatically instead of asking again.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 
@@ -148,7 +149,7 @@ Procedure in `references/ingest.md` (read it now): (1) start with the website an
 
 ### Step 9: My Context (how you like to work)
 
-Run when the user picks [My context], says "set up my context", or runs `/product-marketing-context:my-context`. It does not need a brain and does not touch one. It ends with Step 5 when a brain exists.
+Run when the user picks [My context], says "set up my context", or runs `/product-marketing-context:set-my-preferences`. It does not need a brain and does not touch one. It ends with Step 5 when a brain exists.
 
 1. Read `/foundation/me.md` if it exists, and `references/me-format.md`. If it exists, show it and ask what to change. Otherwise start fresh.
 2. Ask at most six short questions, one at a time, only for empty keys: role and level; output length; headline first or full reasoning; bullets, tables or prose; how blunt; phrases you dislike. Offer a default for each.
@@ -158,7 +159,7 @@ Run when the user picks [My context], says "set up my context", or runs `/produc
 
 ### Step 10: Write the Agent Map (automatic)
 
-Runs on its own at the start of Step 5 once Sections 1 to 6 are confirmed (no `🟡 Cold start` line), and when the user runs `/product-marketing-context:agents-map`. It asks no question: it only adds one marked block and never changes the brain.
+Runs on its own at the start of Step 5 once Sections 1 to 6 are confirmed (no `🟡 Cold start` line), and when the user runs `/product-marketing-context:connect-brain-to-agent`. It asks no question: it only adds one marked block and never changes the brain.
 
 1. Run `python3 scripts/write_agents_map.py --project <the user's project root>` (the script sits next to this skill). It writes one map block into the project's `AGENTS.md`, adds a marked `@AGENTS.md` line to `CLAUDE.md` so Claude Code reads it, and copies `brain_section.py` and `lint_draft.py` into `foundation/tools/`.
 2. It never touches text outside its markers. A second run with nothing new changes nothing. `--dry-run` shows the changes without writing.

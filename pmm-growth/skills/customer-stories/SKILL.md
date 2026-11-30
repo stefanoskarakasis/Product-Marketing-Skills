@@ -1,22 +1,23 @@
 ---
 name: customer-stories
-version: 1.0.2
+version: 1.1.0
 description: >
-  Runs a B2B customer story from kickoff to customer approval: kickoff questions, internal brief,
-  interview questions, a draft in one fixed structure, the customer review pack and an audit, with
-  every stat and quote checked. Trigger on: "write a customer story", "kick off a case study",
-  "turn this customer win into a case study", "customer interview questions", "prepare the
-  customer review", "audit this customer story".
+  Runs a B2B customer story from kickoff to customer approval, with every stat and quote
+  checked. Trigger on: "write a customer story", "kick off a case study", "turn this customer
+  win into a case study", "customer interview questions", "prepare the customer review", "audit
+  this customer story".
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-13
+last_updated: 2026-11-30
 ---
 
 # Customer Stories
 
 Takes a customer story from first idea to customer approval in a fixed seven-block structure. You choose the depth and the angle. The skill never invents evidence, never assumes who does what, and checks its own draft before handing it over.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

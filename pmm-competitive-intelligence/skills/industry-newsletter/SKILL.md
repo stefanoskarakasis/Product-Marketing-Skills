@@ -1,24 +1,26 @@
 ---
 name: industry-newsletter
-version: 1.2.0
+version: 1.3.0
 description: >
-  Builds the weekly industry newsletter for GTM leaders: competitor and industry changes in one
-  locked layout with numbered competitor tables, a pricing watch and role-owned actions, published
-  only where a public page confirms. Triggers: "write this week's industry newsletter", "weekly
-  competitor and industry newsletter", "grade the last industry newsletter call", "forwardable
-  industry newsletter for the exec team". Not for competitive-briefing, competitive-profile,
-  competitive-battlecard, competitor-deep-dive, signal-monitor, media-monitoring or
-  weekly-competitive-updates (writing-assistant for a public newsletter).
+  Builds the weekly industry newsletter for GTM leaders: competitor and industry changes,
+  pricing watch and role-owned actions, confirmed by public pages. Triggers: "write this week's
+  industry newsletter", "weekly competitor and industry newsletter", "grade the last industry
+  newsletter call", "forwardable industry newsletter for the exec team". Not for
+  competitive-briefing, competitive-profile, competitive-battlecard, competitor-deep-dive,
+  signal-monitor, media-monitoring or weekly-competitive-updates (writing-assistant for a public
+  newsletter).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Industry Newsletter
 
 A C-suite reader will not read a feed. They read one forwardable page that says what changed with your competitors and in your industry, what it means for deals, and who owns the next step. This skill builds that page weekly in a locked layout, formatted for where it will be read (Google Doc, email or Slack, asked once). The loop makes it worth reading: each issue grades its last call, carries unresolved signals forward and, once readers have told it enough, proposes how to change itself. It uses public sources only, never writes the brain, and does not replace the roster brief with a euro decision (`competitive-briefing`).
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

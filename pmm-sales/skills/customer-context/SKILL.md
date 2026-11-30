@@ -1,24 +1,25 @@
 ---
 name: customer-context
-version: 1.0.1
+version: 1.1.0
 description: >
-  Builds a dated 360-degree brief on one existing customer from CRM, email, calls, docs, support
-  and usage, checks it against your brain and shows what changed since the last brief; works in a
-  Slack thread for sellers. Trigger on: "customer context for [customer]", "catch me up on
-  [customer]", "what's going on with [customer]", "brief me on [customer] before the renewal", "is
-  [customer] at risk". Not for a company that is not yet a customer (prospect-research), a live
-  deal (deal-review), a competitor (competitive-profile), a competitor in a live deal
-  (competitive-battlecard) or a customer story (customer-stories).
+  Dated 360-degree brief on one existing customer from CRM, email, calls, support and usage,
+  showing what changed; works in Slack. Trigger on: "customer context for [customer]", "catch me
+  up on [customer]", "what's going on with [customer]", "brief me on [customer] before the
+  renewal", "is [customer] at risk". Not for a company that is not yet a customer
+  (prospect-research), a live deal (deal-review), a competitor (competitive-profile), a
+  competitor in a live deal (competitive-battlecard) or a customer story (customer-stories).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Customer Context
 
 A seller or CSM walks into a customer call with five tabs open and none of them says what matters. This skill reads the tools you connect, puts the current state of one customer first, flags what is missing or at risk, and shows only what changed since the last brief. Because it reads your brain, it also says whether the customer fits your ICP, which competitors and objections are in play, and which claims you may repeat. What it learns across many customers goes back to the PMM as proposals, never as silent writes.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

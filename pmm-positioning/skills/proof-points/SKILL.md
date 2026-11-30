@@ -1,14 +1,15 @@
 ---
 name: proof-points
 description: >
-  Builds and maintains a sourced, gated registry of the proof points your messaging relies
-  on (metrics, customer quotes, case study results, analyst citations), then deepens brain
-  Section 6. Use when pulling proof points out of a deck or battlecard, checking whether a
-  stat is safe to use, sourcing a new claim before it ships, or auditing claims for
-  anything unsourced, stale or unapproved.
+  Maintains a sourced registry of the metrics, quotes and results your messaging relies on. Use
+  when pulling proof points out of a deck or battlecard, checking whether a stat is safe to use,
+  sourcing a new claim before it ships, or auditing claims for anything unsourced, stale or
+  unapproved.
 ---
 
 # Proof Points
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

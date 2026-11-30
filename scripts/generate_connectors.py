@@ -4,9 +4,9 @@
 You edit ONE file: connectors.json (in the repo root).
 This script copies what is in it into:
   - each plugin's .mcp.json, and the root .mcp.json (every server, for people who install the whole repo)
-  - the "Wired today" column in each plugin's CONNECTORS.md and README.md and in the root CONNECTORS.md
+  - the "Wired today" column in each plugin's CONNECTORS.md and README.md and in docs/CONNECTORS.md
   - the "Servers in this plugin's .mcp.json" line in each plugin's CONNECTORS.md
-  - the Google table in the root CONNECTORS.md
+  - the Google table in docs/CONNECTORS.md
   - the plugin table in the root README.md
   - the Tools table and the "Connect your own" table in docs/connect-your-tools.md
 
@@ -56,7 +56,7 @@ def validate(cat):
     if foundation not in plugins:
         problems.append(f"foundation '{foundation}' must be listed in plugins")
     known = {s.get("name") for s in cat["servers"]}
-    root_conn = (ROOT / "CONNECTORS.md").read_text(encoding="utf-8")
+    root_conn = (ROOT / "docs" / "CONNECTORS.md").read_text(encoding="utf-8")
     root_cats = set(re.findall(r"`~~([^`]+)`", root_conn))
     names = set()
     for s in cat["servers"]:
@@ -78,7 +78,7 @@ def validate(cat):
             problems.append(f"server '{n}': url has a placeholder in it. Per-customer addresses go in connect_your_own, not servers")
         for c in cats_of(s):
             if c not in root_cats:
-                problems.append(f"server '{n}': category '{c}' is not in the root CONNECTORS.md table. Add the category row there first")
+                problems.append(f"server '{n}': category '{c}' is not in docs/CONNECTORS.md table. Add the category row there first")
         for p in s.get("plugins", []):
             if p not in plugins or p == foundation:
                 problems.append(f"server '{n}': '{p}' is not a valid plugin here (the brain plugin always gets every server, so do not list it)")
@@ -87,7 +87,7 @@ def validate(cat):
         if extra or not all(o.get(f) for f in OWN_FIELDS):
             problems.append(f"connect_your_own '{o.get('tool', '?')}': needs exactly tool, category, documents, todo")
         elif o["category"].split(",")[0].strip() not in root_cats:
-            problems.append(f"connect_your_own '{o['tool']}': category '{o['category']}' is not in the root CONNECTORS.md")
+            problems.append(f"connect_your_own '{o['tool']}': category '{o['category']}' is not in docs/CONNECTORS.md")
     return problems
 
 
@@ -199,7 +199,7 @@ def desired(cat):
         rrel = f"{p}/README.md"
         out[rrel] = fix_wired_column((ROOT / rrel).read_text(encoding="utf-8"), wired(cat, p), 3, False)
     out[".mcp.json"] = json.dumps({"mcpServers": {s["name"]: {"type": s["type"], "url": s["url"]} for s in cat["servers"]}}, indent=2) + "\n"
-    rel = "CONNECTORS.md"
+    rel = "docs/CONNECTORS.md"
     txt = replace_region((ROOT / rel).read_text(encoding="utf-8"), "google-table", google_table(cat), rel)
     out[rel] = fix_wired_column(txt, cat["servers"], 4, True)
     rel = "docs/connect-your-tools.md"

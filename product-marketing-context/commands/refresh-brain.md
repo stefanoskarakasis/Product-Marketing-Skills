@@ -1,6 +1,7 @@
 ---
 description: Find the brain fields that have gone stale and re-confirm only those
 argument-hint: "[optional: section number, e.g. 3]"
+disable-model-invocation: true
 ---
 
 # /refresh-brain — Refresh Your Brain

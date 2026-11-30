@@ -33,7 +33,7 @@ If you maintain your own copy (a fork), edit the plugin's `.mcp.json` and
 2. Name the server in that plugin's `CONNECTORS.md`.
 3. Push. The structure check tells you if the two disagree.
 
-The root `CONNECTORS.md` lists other tools that work per category.
+The `docs/CONNECTORS.md` lists other tools that work per category.
 
 ## 4. Rules that keep it safe
 

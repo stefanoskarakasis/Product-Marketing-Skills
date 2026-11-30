@@ -10,13 +10,13 @@ Product marketing skills for B2B SaaS PMMs and GTM operators: 53 skills in 10 pl
 
 | If the task is | Read |
 |---|---|
-| Writing or changing a skill | `SKILL-SPEC.md` (the canonical standard) |
+| Writing or changing a skill | `docs/SKILL-SPEC.md` (the canonical standard) |
 | Brain sections, field keys, who may write what | `product-marketing-context/references/brain-schema.md` (the brain has 8 sections) |
 | Adding or changing a connector | `docs/add-a-connector.md`, then edit `connectors.json` |
 | Skill routing and trigger collisions | `docs/routing-checks.md`, `tests/test_triggers.py` |
 | The agent map, helper scripts and send guard | `docs/agents-map.md` |
-| Installing and using the repo | `README.md`, `QUICK-START.md` |
-| Contributing | `CONTRIBUTING.md` |
+| Installing and using the repo | `README.md`, `docs/QUICK-START.md` |
+| Contributing | `.github/CONTRIBUTING.md` |
 
 ## Layout
 
@@ -32,8 +32,10 @@ pmm-execution/             OKRs, PRDs, retros, pre-mortems
 pmm-growth/                metrics, ideas, value props, customer stories
 pmm-toolkit/               writing, briefs, resume, privacy policy
 pmm-meta/                  skill quality, learning, verification
-context/                   guardrails read by every skill's pre-flight
-docs/  examples/  scripts/  tests/  hooks/  .github/
+docs/                      guides, SKILL-SPEC.md, CONNECTORS.md, QUICK-START.md and examples/
+tests/                     checks, plus evals/ with the routing prompts
+scripts/  hooks/  .github/
+connectors.json            the one connector list you edit
 ```
 
 ## Commands
@@ -48,15 +50,17 @@ Skills are content, so there is no build. These checks run on every push:
 ## Skill rules
 
 - `name` matches the folder exactly: lowercase letters, digits and single hyphens, 1 to 64 characters.
-- `description` keeps the trigger phrases and stays within the repo budget: 800 characters each and 23,150 in total (`tests/test_description_budget.py`).
+- `description` keeps the trigger phrases and stays within the repo budget: 800 characters each and 20,100 in total (`tests/test_description_budget.py`).
 - `SKILL.md` stays under 500 lines and 3,000 words (`tests/test_skill_size.py`). Heavy content goes to `references/`, loaded only when needed.
 - `.cursor-plugin/` manifests mirror the Claude ones and carry no version. Add a plugin to both marketplaces. Their keys must fit Cursor's plugin schema (`author` takes only `name` and `email`); a test checks it.
 - Name another skill or file only after checking that it exists in this repo.
 - A skill cites only brain sections that exist in `brain-schema.md`. Sections 1 to 6 are required, 7 and 8 are recommended. Never invent a section and never renumber.
 - A skill writes to the brain only where the schema allows, and only after the user confirms the exact before and after.
-- Skills are nouns: frameworks Claude loads when a topic matches. Commands are verbs: `/plugin:command`, run by the user.
+- Skills are nouns: frameworks Claude loads when a topic matches. Commands are verb phrases (`/plugin:verb-object`), run by the user, and never share a name with a skill: a shared name stops the skill loading (`tests/test_command_names.py`).
+- Commands carry `disable-model-invocation: true` so the skill list shows each job once.
+- Every skill carries the **Never invent** line above its first section (`tests/test_never_invent.py`).
 - Commands need `description`, plus `argument-hint` when they take arguments (`tests/test_command_frontmatter.py`). A command with no arguments goes on that test's `NO_ARGS` list.
-- `pmm-positioning` is the exception: its skills and commands carry `name` and `description` only, because the plugin directory refuses other frontmatter keys. Its metadata lives in `pmm-positioning/skills.meta.json` (`tests/test_directory_frontmatter.py`).
+- `pmm-positioning` is the exception to the frontmatter rules above: its skills and commands carry `name` and `description` only, because the plugin directory refuses other frontmatter keys. Its metadata lives in `pmm-positioning/skills.meta.json` (`tests/test_directory_frontmatter.py`).
 - No cross-plugin references in commands. Suggest follow-ups in natural language only, because plugins install independently.
 
 ## What shows where
@@ -74,7 +78,7 @@ Edit the right text, and keep the ones that must match in sync.
 ## Connectors
 
 - Skills name tools by category with two tildes in backticks, never by vendor.
-- Every category used in a skill is listed in that plugin's `CONNECTORS.md`, and every category there exists in the root `CONNECTORS.md`.
+- Every category used in a skill is listed in that plugin's `CONNECTORS.md`, and every category there exists in `docs/CONNECTORS.md`.
 - A plugin that ships a `.mcp.json` names each server in its `CONNECTORS.md`. Each server needs `type` and `url`.
 - Never commit credentials: no keys, tokens, passwords, `headers`, `env` or authorization values. Each user signs in with their own account.
 - Never hand-edit a `.mcp.json` or text between `<!-- generated:... -->` markers. Edit `connectors.json` and run the generator.
@@ -102,9 +106,9 @@ Edit the right text, and keep the ones that must match in sync.
 
 1. Ask: does this change mention a skill, command, file or number that actually exists? Check the folder, not memory of what was planned. This repo's biggest source of past errors was documentation describing things that were never built, and this file was one of them. The tests now check its counts.
 2. Run `python3 .github/scripts/check_structure.py` and `python3 -m unittest discover -s tests`.
-3. If you added or removed a skill, command or plugin, update the counts: `README.md` (layer table, "Ten plugins" line, `Available Skills` table (one row per skill)), `QUICK-START.md`, the first paragraph of this file, and each plugin's own `## Skills (N)` and `## Commands (N)` headers. `tests/test_prose_counts.py` fails on a mismatch.
+3. If you added or removed a skill, command or plugin, update the counts: `README.md` (layer table, "Ten plugins" line, `Available Skills` table (one row per skill)), `docs/QUICK-START.md`, the first paragraph of this file, and each plugin's own `## Skills (N)` and `## Commands (N)` headers. `tests/test_prose_counts.py` fails on a mismatch.
 4. If you changed a plugin description, sync its `plugin.json` and `README.md`.
-5. If you added or changed a skill: keep the total description budget (`tests/test_description_budget.py`), add its three prompts to `evals/triggers/prompts.json`, and give a skill that reads outside material `references/evidence-rules.md`. A scheduled skill follows `docs/loop-contract.md`.
+5. If you added or changed a skill: keep the total description budget (`tests/test_description_budget.py`), add its three prompts to `tests/evals/triggers/prompts.json`, and give a skill that reads outside material `references/evidence-rules.md`. A scheduled skill follows `docs/loop-contract.md`.
 6. Add a bullet under `## Unreleased` in `CHANGELOG.md`.
 7. Bump versions only when you release.
 

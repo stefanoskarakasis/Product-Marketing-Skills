@@ -1,6 +1,9 @@
+import hashlib
+import json
 import sys
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,6 +44,52 @@ class ApplyStaged(unittest.TestCase):
     def test_no_staged_folder_is_fine(self):
         with tempfile.TemporaryDirectory() as t:
             self.assertEqual(apply_staged.apply(Path(t)), [])
+
+
+def _sha(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def _release(root, write, delete):
+    (root / "staged").mkdir(exist_ok=True)
+    with zipfile.ZipFile(root / "staged" / "release.zip", "w") as z:
+        manifest = {"write": {r: {"old": o, "new": _sha(n)} for r, (o, n) in write.items()}, "delete": delete}
+        z.writestr("manifest.json", json.dumps(manifest))
+        for rel, (_, new) in write.items():
+            z.writestr("files/" + rel, new)
+
+
+class ApplyRelease(unittest.TestCase):
+    def test_writes_and_deletes(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            (root / "old.md").write_text("old")
+            _release(root, {"docs/new.md": (None, "new")}, {"old.md": _sha("old")})
+            self.assertEqual(apply_staged.apply_release(root), (1, 1))
+            self.assertEqual((root / "docs" / "new.md").read_text(), "new")
+            self.assertFalse((root / "old.md").exists())
+            self.assertFalse((root / "staged" / "release.zip").exists())
+
+    def test_changes_nothing_when_a_file_moved_on(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            (root / "a.md").write_text("edited since")
+            _release(root, {"a.md": (_sha("old"), "new"), "b.md": (None, "b")}, {})
+            with self.assertRaises(SystemExit):
+                apply_staged.apply_release(root)
+            self.assertEqual((root / "a.md").read_text(), "edited since")
+            self.assertFalse((root / "b.md").exists())
+
+    def test_refuses_workflow_files(self):
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            _release(root, {".github/workflows/x.yml": (None, "x")}, {})
+            with self.assertRaises(SystemExit):
+                apply_staged.apply_release(root)
+
+    def test_no_zip_is_fine(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.assertIsNone(apply_staged.apply_release(Path(t)))
 
 
 if __name__ == "__main__":

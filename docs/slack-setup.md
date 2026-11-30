@@ -47,7 +47,7 @@ You need a Slack workspace where Claude in Slack is enabled. Ask your Claude adm
 1. **Install the plugin.** Add `pmm-competitive-intelligence` to the channel's plugins. Add `product-marketing-context` if you keep a brain.
 2. **Connect the tools.** Slack, Exa and any of Gong, your CRM and your CI platform. Sign-in steps: [connect-your-tools.md](connect-your-tools.md). Skip any you do not have; the answer says which source it could not reach.
 3. **Add Claude to the channels.** One for questions, one for field intel, one for the weekly board. They can be the same channel.
-4. **Run setup once, in Claude.** `/pmm-competitive-intelligence:competitive-profile Set up my competitive profiles`. When it asks, name the people who may approve (their Slack handle and role), the field channel and the board channel. It shows the exact settings text and saves it only on your yes.
+4. **Run setup once, in Claude.** `/pmm-competitive-intelligence:set-up-competitor-tracking Set up my competitive profiles`. When it asks, name the people who may approve (their Slack handle and role), the field channel and the board channel. It shows the exact settings text and saves it only on your yes.
 5. **Schedule the weekly run.** Use the prompt in section 11 of [profile-format.md](../pmm-competitive-intelligence/skills/competitive-profile/references/profile-format.md). It refreshes stale lines, saves new field intel as drafts, expires old drafts, asks sellers in the field channel how recent battlecards ended (at most three prompts a week, each card at most twice), logs their replies and posts the board. It changes no profile and no brain.
 
 ## First-run checks (10 minutes)

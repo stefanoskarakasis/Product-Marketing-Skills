@@ -2,15 +2,21 @@
 
 **Product marketing that compounds.**
 
-**[Install ↓](#installation)** · [Try the example](examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
+### Product marketing your sales team can defend.
 
-Free AI agent skills that **start from your company brain, not a blank chat.** Positioning, battlecards, call prep and launch plans for B2B SaaS PMMs and GTM operators. Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
+One company brain; unproven claims get flagged.
+
+**Brief it once. Check the source. Hand it to sales.**
+
+**[Install ↓](#installation)** · [Try the example](docs/examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
+
+Free **product marketing skills for Claude** and other AI agents, built for B2B SaaS PMMs and GTM operators: positioning, **competitive intelligence**, battlecards from your CRM, calls or notes, **sales enablement**, discovery call prep and **go-to-market** launch plans. Every skill **starts from your company brain, not a blank chat.** Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
 **Your best work shouldn't live in one person's chat.** Build the brain once. Every skill reads it. Nothing changes without your yes.
 
 Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
 
-New to the terminal? Read the [Quick start](QUICK-START.md).
+New to the terminal? Read the [Quick start](docs/QUICK-START.md).
 
 Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills ask before writing to any tool.
 
@@ -22,17 +28,29 @@ Run into a problem or have a question? [Open an issue](https://github.com/stefan
 
 ## Installation
 
-**Pick one:** [**1. CLI (recommended)**](#option-1-cli-install-recommended) · [2. Claude Code plugin](#option-2-claude-code-plugin) · [3. Codex plugin](#option-3-openai-codex-plugin) · [4. Clone and copy](#option-4-clone-and-copy) · [5. Git submodule](#option-5-git-submodule) · [6. Fork](#option-6-fork-and-customize)
+| Pick your path | Best for | What you get |
+|---|---|---|
+| **[1. CLI](#option-1-cli-install-recommended)** (recommended) | The fastest start, with any agent | **Skills** |
+| **[2. Claude Code plugin](#option-2-claude-code-plugin)** | Slash commands and your tools | **Skills + commands + connectors** |
+| **[3. Codex plugin](#option-3-openai-codex-plugin)** | Codex users | **Skills + connectors** |
+| **[4. Clone and copy](#option-4-clone-and-copy)** | Choosing files by hand | **Skills** |
+| **[5. Git submodule](#option-5-git-submodule)** | A team repo with one pinned version | **Skills** |
+| **[6. Fork](#option-6-fork-and-customize)** | Making your own version | **Everything** |
 
 ### Option 1: CLI Install (Recommended)
 
-Use [npx skills](https://github.com/vercel-labs/skills) to install the skills directly:
+**One command.** Uses [npx skills](https://github.com/vercel-labs/skills).
 
 ```bash
 npx skills add stefanoskarakasis/Product-Marketing-Skills
 ```
 
 Pick your agent when asked, and select all skills for the full set.
+
+> **Asking your agent to run it for you?** Add `-a claude-code`, or the skills may land where Claude Code does not look.
+
+<details>
+<summary><b>Install only some skills, or see the list first</b></summary>
 
 Only some skills:
 
@@ -46,71 +64,132 @@ See what is available:
 npx skills add stefanoskarakasis/Product-Marketing-Skills --list
 ```
 
-Asking your agent to run this for you? Add `-a claude-code`, or the skills may land where Claude Code does not look.
+</details>
 
 ### Option 2: Claude Code Plugin
 
-Run these inside Claude Code, **one line at a time**.
+Paste these into your **terminal**, not into the Claude chat.
 
-**1. Add the marketplace**
+#### Step 1: Add the marketplace
+
+```bash
+claude plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
+```
+
+#### Step 2: Install the brain
+
+```bash
+claude plugin install product-marketing-context@pmm-skills
+```
+
+#### Step 3: Add what your job needs
+
+**Competitive intelligence** (battlecards, competitor tracking, leadership briefs)
+
+```bash
+claude plugin install pmm-competitive-intelligence@pmm-skills
+```
+
+**Sales enablement** (discovery calls, objections, deal reviews, sales assets)
+
+```bash
+claude plugin install pmm-sales@pmm-skills
+```
+
+**Positioning and messaging** (ICP, alternatives, personas, proof points)
+
+```bash
+claude plugin install pmm-positioning@pmm-skills
+```
+
+**Go-to-market** (first segment, launch plan, GTM motion)
+
+```bash
+claude plugin install pmm-go-to-market@pmm-skills
+```
+
+<details>
+<summary><b>More to add:</b> planning, growth, writing, weekly signals, skill building</summary>
+
+```bash
+claude plugin install pmm-execution@pmm-skills
+claude plugin install pmm-growth@pmm-skills
+claude plugin install pmm-toolkit@pmm-skills
+claude plugin install pmm-intelligence@pmm-skills
+claude plugin install pmm-meta@pmm-skills
+```
+
+</details>
+
+**What you get:** skills that run when you ask in plain words, slash commands such as `/pmm-sales:prep-discovery-call`, and the connectors each plugin uses. The competitive plugin also asks you before a connector sends or posts a message.
+
+<details>
+<summary><b>Already inside Claude Code?</b> Use the slash commands, one line at a time</summary>
 
 ```bash
 /plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
 ```
 
-**2. Install the brain first**
-
 ```bash
 /plugin install product-marketing-context@pmm-skills
 ```
 
-**3. Add only the plugins you need**
+For any other plugin, change the name before `@pmm-skills`.
 
-```bash
-/plugin install pmm-positioning@pmm-skills
-/plugin install pmm-toolkit@pmm-skills
-/plugin install pmm-execution@pmm-skills
-/plugin install pmm-go-to-market@pmm-skills
-/plugin install pmm-growth@pmm-skills
-/plugin install pmm-intelligence@pmm-skills
-/plugin install pmm-competitive-intelligence@pmm-skills
-/plugin install pmm-sales@pmm-skills
-/plugin install pmm-meta@pmm-skills
-```
+</details>
 
-From a regular terminal, use `claude plugin marketplace add stefanoskarakasis/Product-Marketing-Skills`, then `claude plugin install product-marketing-context@pmm-skills`.
-
-Plugin installs call a skill as `/plugin-name:skill-name`.
-
-**Connectors load per plugin.**
+<details>
+<summary><b>How connectors load</b></summary>
 
 - `product-marketing-context` (the brain) wires the whole catalog, so installing it alone gives you every connector.
 - Each other plugin wires only what its skills read.
 - If you instead load the repo root as one plugin, the root `.mcp.json` carries the same catalog. Pick one path: using both declares the same servers twice.
 
+</details>
+
+<details>
+<summary><b>A skill stopped running when you ask in plain words?</b></summary>
+
+Claude Code gives the skill list a limited share of memory. With many plugins, or a model with a smaller memory, it drops descriptions. Install fewer plugins, or add this to `~/.claude/settings.json`. It uses more memory on every message.
+
+```json
+{ "skillListingBudgetFraction": 0.05 }
+```
+
+</details>
+
 ### Option 3: OpenAI Codex Plugin
 
-**1. Add the marketplace**
+Paste these into your **terminal**.
+
+#### Step 1: Add the marketplace
 
 ```bash
 codex plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
 ```
 
-**2. Install the brain first**
+#### Step 2: Install the brain
 
 ```bash
 codex plugin add product-marketing-context@pmm-skills
 ```
 
-**3. Add any plugin named in Option 2**, for example:
+#### Step 3: Add what your job needs
+
+Use any plugin name from Option 2. For example:
 
 ```bash
-codex plugin add pmm-positioning@pmm-skills
+codex plugin add pmm-sales@pmm-skills
 ```
+
+**What you get:** the skills of each plugin you add, plus its connectors (sign in before first use). Ask in plain words.
 
 To pick up new releases later, run `codex plugin marketplace upgrade`.
 
 ### Option 4: Clone and Copy
+
+<details>
+<summary><b>Show the copy commands</b></summary>
 
 Each agent reads skills from its own folder. Copy the skill folders there.
 
@@ -130,7 +209,12 @@ For Codex, replace `.claude/skills` with `.agents/skills`. The brain is copied w
 
 **Cursor:** the skills are plain `SKILL.md` folders, so the copy method works there too (Cursor documents `.cursor/skills/` and `.agents/skills/`, and also reads `.claude/skills/`). The repo also ships Cursor plugin manifests (`.cursor-plugin/`); they pass the JSON schemas in Cursor's public `cursor/plugins` repo, but they have not been tested inside Cursor itself. Connectors: Cursor reads `mcp.json`, not the `.mcp.json` files shipped here, so add your connector in Cursor's own MCP settings.
 
+</details>
+
 ### Option 5: Git Submodule
+
+<details>
+<summary><b>Show the submodule commands</b></summary>
 
 Run these inside your own git project:
 
@@ -142,6 +226,8 @@ cp -r .agents/pmm-skills/pmm-*/skills/* .claude/skills/
 ```
 
 For Codex, replace `.claude/skills` with `.agents/skills`. To update, run `git submodule update --remote`, then run the two copy lines again.
+
+</details>
 
 ### Option 6: Fork and Customize
 
@@ -157,6 +243,8 @@ For Codex, replace `.claude/skills` with `.agents/skills`. To update, run `git s
 > ```
 >
 > It takes about 15 minutes and writes `/foundation/brain.md`. Every skill reads it first, and nothing in it changes without your yes. One brain covers one product ([how it loads](docs/agents-map.md)).
+>
+> **Then try a battlecard or a call plan:** "Build me a battlecard against Acme" or "Prep my discovery call with the VP Finance at Tidewell Foods".
 
 ---
 
@@ -197,23 +285,29 @@ Every new chat starts from zero. You paste the ICP. You re-explain the competito
 
 ## Usage
 
-Ask in plain language. The right skill picks itself. Or call one directly, for example `/pmm-positioning:ideal-customer-profile`.
+Ask in plain words. The right skill picks itself. With a Claude Code plugin install you can also type the command.
 
-| Say this | Skill that runs |
-|---|---|
-| "Build my brain from our website and pricing page" | `product-marketing-context` |
-| "Build my ICP from these customer interviews" | `ideal-customer-profile` |
-| "Write positioning for our new product" | `positioning-messaging` |
-| "Build me a battlecard against Acme" | `competitive-battlecard` |
-| "Prep my discovery call with the VP Finance at Tidewell Foods" | `discovery-call-prep` |
-| "Score this discovery call and tell me what I missed" | `discovery-call-scoring` |
-| "A buyer says we are too expensive. What do I say?" | `objection-handling` |
-| "What launch tier is this feature, and what is the plan?" | `go-to-market-strategy` |
-| "Give me positioning angles to choose between" | `positioning-ideas` |
-| "Run a pre-mortem on our Q1 launch" | `pre-mortem` |
-| "What changed around us this week?" | `signal-monitor` |
-| "Tighten this Slack message to our VP" | `writing-assistant` |
-| "Review this skill against the spec" | `meta-review` |
+| Say this | Or type | Skill that runs |
+|---|---|---|
+| "Build my brain from our website and pricing page" | `/product-marketing-context:build-brain` | `product-marketing-context` |
+| "Build my ICP from these customer interviews" | `/pmm-positioning:define-icp` | `ideal-customer-profile` |
+| "Write positioning for our new product" | `/pmm-positioning:write-positioning` | `positioning-messaging` |
+| "Build me a battlecard against Acme" | `/pmm-competitive-intelligence:build-battlecard` | `competitive-battlecard` |
+| "Prep my discovery call with the VP Finance at Tidewell Foods" | `/pmm-sales:prep-discovery-call` | `discovery-call-prep` |
+| "Score this discovery call and tell me what I missed" | `/pmm-sales:score-discovery-call` | `discovery-call-scoring` |
+| "A buyer says we are too expensive. What do I say?" | `/pmm-sales:handle-objection` | `objection-handling` |
+| "What launch tier is this feature, and what is the plan?" | `/pmm-go-to-market:plan-launch` | `go-to-market-strategy` |
+| "Give me positioning angles to choose between" | `/pmm-growth:explore-positioning-angles` | `positioning-ideas` |
+| "Run a pre-mortem on our Q1 launch" | `/pmm-execution:run-pre-mortem` | `pre-mortem` |
+| "What changed around us this week?" | `/pmm-intelligence:find-weekly-opportunities` | `signal-monitor` |
+| "Tighten this Slack message to our VP" | `/pmm-toolkit:sharpen-writing` | `writing-assistant` |
+| "Review this skill against the spec" | `/pmm-meta:audit-skill` | `meta-review` |
+
+### On a sales call
+
+- **Discovery call prep:** a point of view and a 7-stage plan before the call ([how it works](docs/discovery-call-prep.md)).
+- **Discovery call scoring:** paste a call you ran and get the moves for the next one ([how it works](docs/discovery-call-scoring.md)).
+- **Objection handling:** paste the buyer's words and get the next line ([how it works](docs/objection-handling.md)).
 
 ## Available Skills
 
@@ -231,7 +325,7 @@ Ask in plain language. The right skill picks itself. Or call one directly, for e
 | [product-messaging-playbook](pmm-positioning/skills/product-messaging-playbook/) | pmm-positioning | Sales/CS-ready messaging playbook: problem, story, one named competitive comparison, discovery/objection script |
 | [signal-monitor](pmm-intelligence/skills/signal-monitor/) | pmm-intelligence | Weekly read: at most five opportunities from signals you name |
 | [competitive-profile](pmm-competitive-intelligence/skills/competitive-profile/) | pmm-competitive-intelligence | Roster of five key competitors with dated, sourced profiles, refreshed only where stale; answers team questions in Slack |
-| [competitive-battlecard](pmm-competitive-intelligence/skills/competitive-battlecard/) | pmm-competitive-intelligence | One-page competitor battlecard for a live deal, tailored to role, motion, persona and stage |
+| [competitive-battlecard](pmm-competitive-intelligence/skills/competitive-battlecard/) | pmm-competitive-intelligence | One-page competitor battlecard for a live deal from your CRM, calls or notes, tailored to role, motion, persona and stage |
 | [competitor-deep-dive](pmm-competitive-intelligence/skills/competitor-deep-dive/) | pmm-competitive-intelligence | Long-form, sourced deep-dive on one competitor for a named decision |
 | [competitive-briefing](pmm-competitive-intelligence/skills/competitive-briefing/) | pmm-competitive-intelligence | Weekly leadership brief: verdict with the risk in euro, one recommended decision, what moved, the last call graded and the decisions still open |
 | [media-monitoring](pmm-competitive-intelligence/skills/media-monitoring/) | pmm-competitive-intelligence | Scheduled sweep of your core competitors' public pages: a one-screen brief, the fix for each item drafted, and a line on what it could not see |
@@ -270,7 +364,7 @@ Ask in plain language. The right skill picks itself. Or call one directly, for e
 | [workflow-orchestrator](pmm-go-to-market/skills/workflow-orchestrator/) | pmm-go-to-market | Chains multiple skills into full GTM programs |
 | [meta-synthesis](pmm-meta/skills/meta-synthesis/) | pmm-meta | Pattern detection across skill sessions |
 | [meta-learn](pmm-meta/skills/meta-learn/) | pmm-meta | Captures post-session learnings |
-| [meta-review](pmm-meta/skills/meta-review/) | pmm-meta | Audits skills against `SKILL-SPEC.md` |
+| [meta-review](pmm-meta/skills/meta-review/) | pmm-meta | Audits skills against [the skill spec](docs/SKILL-SPEC.md) |
 | [meta-verify](pmm-meta/skills/meta-verify/) | pmm-meta | Quality gate on skill output |
 
 ## Connectors (optional)
@@ -280,7 +374,8 @@ Skills work without connectors. Connect tools and they pull candidate facts for 
 | I want to… | Read |
 |---|---|
 | See which plugin wires which tool, and how to sign in | [docs/connect-your-tools.md](docs/connect-your-tools.md) |
-| Add or change a connector | [docs/add-a-connector.md](docs/add-a-connector.md) |
+| Add or change a connector (edit `connectors.json` only) | [docs/add-a-connector.md](docs/add-a-connector.md) |
+| See every connector category the skills use | [docs/CONNECTORS.md](docs/CONNECTORS.md) |
 | Answer competitor questions in a Slack thread | [docs/slack-setup.md](docs/slack-setup.md) |
 
 ## Make them yours
@@ -294,7 +389,7 @@ The skills use `~~category` placeholders (like `~~CRM`) instead of vendor names,
 
 Contributions are welcome: new skills, better frameworks, fixes and connector ideas.
 
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SKILL-SPEC.md](SKILL-SPEC.md) first.
+1. Read [the contributing guide](.github/CONTRIBUTING.md) and [the skill spec](docs/SKILL-SPEC.md) first.
 2. Connector rules are in [AGENTS.md](AGENTS.md).
 3. A structure check runs on every change. Locally: `python3 .github/scripts/check_structure.py`.
 

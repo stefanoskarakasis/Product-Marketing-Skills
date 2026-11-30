@@ -6,9 +6,15 @@ Start from the job, not the catalog. Ten plugins, grouped by the work you do. In
 |---|---|---|
 | Build my brain | `product-marketing-context` | `product-marketing-context` |
 | Define who we sell to and why we win | `ideal-customer-profile`, `alternatives-map` | `pmm-positioning` |
+| Map the buying committee and write personas | `buyer-personas` | `pmm-positioning` |
+| Set how we sound | `brand-voice` | `pmm-positioning` |
+| Explain why now | `market-context` | `pmm-positioning` |
+| Check a claim before we use it | `proof-points` | `pmm-positioning` |
 | Write positioning and messaging | `positioning-messaging`, `message-house` | `pmm-positioning` |
 | Hand Sales a messaging playbook | `product-messaging-playbook` | `pmm-positioning` |
 | Pick a first segment and plan a launch | `beachhead-segment`, `go-to-market-strategy` | `pmm-go-to-market` |
+| Choose our GTM motion | `gtm-motions` | `pmm-go-to-market` |
+| Run a multi-step program from one request | `workflow-orchestrator` | `pmm-go-to-market` |
 | Beat a competitor in a live deal | `competitive-battlecard` | `pmm-competitive-intelligence` |
 | Profile a competitor | `competitive-profile`, `competitor-deep-dive` | `pmm-competitive-intelligence` |
 | Answer competitor questions in Slack | `competitive-profile` | `pmm-competitive-intelligence` |
@@ -28,10 +34,19 @@ Start from the job, not the catalog. Ten plugins, grouped by the work you do. In
 | See how your sales team used the research skills this week, in plain words | `sales-research-digest` | `pmm-sales` |
 | Rank what changed around my product against my priorities | `signal-monitor` | `pmm-intelligence` |
 | Run the PMM job: OKRs, retros, pre-mortems | `pmm-okrs`, `retro`, `pre-mortem` | `pmm-execution` |
+| Write a PRD with a solution story | `prd` | `pmm-execution` |
+| Rank initiatives and set a launch tier | `prioritization-frameworks` | `pmm-execution` |
+| See who can block or champion a launch | `stakeholder-maps` | `pmm-execution` |
+| Write or pressure-test an experiment doc | `experiment-doc` | `pmm-execution` |
+| Turn interview transcripts into findings | `interview-summary` | `pmm-execution` |
 | Generate and measure growth ideas | `experiment-ideas`, `pmm-metrics` | `pmm-growth` |
+| Get positioning angles before choosing one | `positioning-ideas` | `pmm-growth` |
+| Adapt positioning into value props by segment | `value-prop-statements` | `pmm-growth` |
 | Write customer stories | `customer-stories` | `pmm-growth` |
-| Draft content, briefs, resumes | `writing-assistant`, `gaccs-brief` | `pmm-toolkit` |
+| Sharpen writing and brief a campaign | `writing-assistant`, `gaccs-brief` | `pmm-toolkit` |
+| Tailor a PMM resume | `pmm-resume` | `pmm-toolkit` |
+| Draft a privacy policy | `privacy-policy` | `pmm-toolkit` |
 
-**Building or auditing skills yourself?** `pmm-meta` (`meta-review`, `meta-learn`, `meta-synthesis`, `meta-verify`) is mostly for skill builders: `meta-review` audits skills against `SKILL-SPEC.md`. You do not need it to use the rest, except `meta-synthesis`, which runs the weekly learning sweep ([QUICK-START step 5](../QUICK-START.md#5-keep-it-learning-2-minutes-a-week)).
+**Building or auditing skills yourself?** `pmm-meta` (`meta-review`, `meta-learn`, `meta-synthesis`, `meta-verify`) is mostly for skill builders: `meta-review` audits skills against `SKILL-SPEC.md`. You do not need it to use the rest, except `meta-synthesis`, which runs the weekly learning sweep ([QUICK-START step 5](QUICK-START.md#5-keep-it-learning-2-minutes-a-week)).
 
 **Skills** are single guided workflows; **plugins** bundle related skills into one install. The full catalogue is under [Available Skills](../README.md#available-skills).

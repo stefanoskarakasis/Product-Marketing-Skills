@@ -15,7 +15,7 @@ Each test case:
 3. Runs weekly-competitive-updates on the given input, with web search and fetch available unless noted
 4. Validates the update, the saved edition, the ledger rows, the gate output and the session log
 
-Fixtures use a fictional company ("Ledgerlane", from `examples/example-brain.md`) and fictional competitors (Northgate AP, Paystream, Brightfold). Replace with real material when available.
+Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brain.md`) and fictional competitors (Northgate AP, Paystream, Brightfold). Replace with real material when available.
 
 ---
 

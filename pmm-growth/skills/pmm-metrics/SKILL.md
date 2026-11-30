@@ -1,6 +1,6 @@
 ---
 name: pmm-metrics
-version: 1.0.0
+version: 1.1.0
 description: >
   Defines a North Star Metric and 3-5 Input Metrics, then builds a capped 8-16 metric
   scorecard across Financial, Customer, Product & GTM, and Process & Growth, flagging
@@ -11,10 +11,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-09-14
+last_updated: 2026-11-30
 ---
 
 # PMM Metrics
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

@@ -226,10 +226,10 @@ def read_text(rel):
 
 
 root_cats = set()
-if not os.path.isfile(os.path.join(ROOT, "CONNECTORS.md")):
-    problems.append("CONNECTORS.md: root connector registry is missing")
+if not os.path.isfile(os.path.join(ROOT, "docs", "CONNECTORS.md")):
+    problems.append("docs/CONNECTORS.md: connector registry is missing")
 else:
-    root_cats = set(placeholder_pattern.findall(read_text("CONNECTORS.md")))
+    root_cats = set(placeholder_pattern.findall(read_text("docs/CONNECTORS.md")))
 
 for plugin_dir in sorted(on_disk_plugin_dirs):
     used = set()
@@ -256,7 +256,7 @@ for plugin_dir in sorted(on_disk_plugin_dirs):
     for ph in sorted(used - listed):
         problems.append(f"{conn_rel}: placeholder `{ph}` is used in a SKILL.md but not listed here")
     for ph in sorted(listed - root_cats):
-        problems.append(f"{conn_rel}: placeholder `{ph}` is not in the root CONNECTORS.md registry")
+        problems.append(f"{conn_rel}: placeholder `{ph}` is not in the docs/CONNECTORS.md registry")
     if mcp_data is not None:
         for name, cfg in (mcp_data.get("mcpServers") or {}).items():
             if not isinstance(cfg, dict) or "type" not in cfg or "url" not in cfg:

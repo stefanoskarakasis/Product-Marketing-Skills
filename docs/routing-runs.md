@@ -8,8 +8,8 @@ This page records **which skill answered**, prompt by prompt. It is separate fro
 
 | Set | File | Rows | Blind? |
 |---|---|---|---|
-| A | `evals/triggers/prompts.json` | 144 + 12 non-PMM | No: written alongside the descriptions |
-| B | `evals/triggers/heldout.json` | 96 + 12 non-PMM | **No.** Written by an assistant that had read every description. Treat results as an upper bound |
+| A | `tests/evals/triggers/prompts.json` | 144 + 12 non-PMM | No: written alongside the descriptions |
+| B | `tests/evals/triggers/heldout.json` | 96 + 12 non-PMM | **No.** Written by an assistant that had read every description. Treat results as an upper bound |
 | Battery | `docs/routing-checks.md` | 46 | No |
 
 A truly blind set must be written by someone who has not read the descriptions. Until one exists, do not quote any score here as proof of routing quality.

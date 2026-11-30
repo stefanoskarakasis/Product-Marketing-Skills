@@ -15,7 +15,7 @@ Each eval:
 3. Runs signal-monitor on the given input
 4. Validates the list, the saved file, the gate output and the session log
 
-Fixtures use a fictional company ("Ledgerlane", from `examples/ingest-demo/`) and fictional competitors. Replace with the writer's own real material when available.
+Fixtures use a fictional company ("Ledgerlane", from `docs/examples/ingest-demo/`) and fictional competitors. Replace with the writer's own real material when available.
 
 ---
 

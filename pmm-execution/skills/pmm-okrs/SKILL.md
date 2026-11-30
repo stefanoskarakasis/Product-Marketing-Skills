@@ -1,17 +1,15 @@
 ---
 name: pmm-okrs
-version: 2.6.1
+version: 2.7.0
 description: >
-  Builds a complete, export-ready quarterly OKR set for PMM leaders and individual PMMs:
-  Objective, Key Results, Projects, Scorecard metrics and Exec Summary language, paste-ready for
-  the PMM OKR Builder spreadsheet. Trigger on: "help me set our OKRs", "are my KRs measurable",
-  "build a scorecard", "stress-test this KR", "write OKRs for my team", "present goals to exec
-  team".
+  Builds an export-ready quarterly OKR set for PMM leaders and individual PMMs. Trigger on:
+  "help me set our OKRs", "are my KRs measurable", "build a scorecard", "stress-test this KR",
+  "write OKRs for my team", "present goals to exec team".
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # pmm-okrs
@@ -19,6 +17,9 @@ A guided OKR builder for Product Marketing teams. Run it at the start of every q
 Outputs a complete, review-ready OKR set you can paste directly into the PMM OKR Builder sheet.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## Trigger
 - **When:** Start of any quarter when setting PMM OKRs. When reviewing or stress-testing
   existing KRs before committing. When building a measurement plan or leadership-ready

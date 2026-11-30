@@ -1,4 +1,4 @@
-"""Shape checks for evals/triggers/prompts.json: every skill has its three prompts.
+"""Shape checks for tests/evals/triggers/prompts.json: every skill has its three prompts.
 
 The prompts are for checking, by hand or with a runner, that the right skill answers. This test
 cannot tell you how Claude routes. It only guarantees the set stays complete as skills are added.
@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = json.loads((ROOT / "evals" / "triggers" / "prompts.json").read_text(encoding="utf-8"))
+DATA = json.loads((ROOT / "tests" / "evals" / "triggers" / "prompts.json").read_text(encoding="utf-8"))
 KINDS = {"direct", "indirect", "near-miss"}
 
 

@@ -15,7 +15,7 @@ Each test case:
 3. Runs competitor-deep-dive on the given input
 4. Validates the document, the saved record, the gate output, any proposed brain note and the session log
 
-Fixtures use a fictional company ("Ledgerlane", from `examples/example-brain.md`) and fictional competitors. Replace with real material when available.
+Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brain.md`) and fictional competitors. Replace with real material when available.
 
 ---
 

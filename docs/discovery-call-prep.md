@@ -13,7 +13,7 @@ Do not use it to decide whether to contact an account (`prospect-research`), to 
 ## Set it up, in this order
 
 1. Install `pmm-sales`, then build the brain with `product-marketing-context`.
-2. Run `/pmm-sales:discovery-call-prep setup`. It checks the brain fields it reads (offerings, pains, persona, sales cycle, alternatives, objections, approved proof, approvals) and names the thinnest one and the skill that fills it.
+2. Run `/pmm-sales:prep-discovery-call setup`. It checks the brain fields it reads (offerings, pains, persona, sales cycle, alternatives, objections, approved proof, approvals) and names the thinnest one and the skill that fills it.
 3. Name the owner of discovery knowledge.
 4. The owner decides, per source, whether Claude may read calls and CRM outcomes. The decision is recorded with role and date and asked again after 90 days.
 5. Pick the recorder path: a recorder connector, a transcript saved in a folder, a drop folder, or a paste. Any recorder works. See [Connect your tools](connect-your-tools.md).

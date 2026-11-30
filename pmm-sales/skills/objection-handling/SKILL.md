@@ -1,23 +1,25 @@
 ---
 name: objection-handling
-version: 1.0.0
+version: 1.1.0
 description: >
-  Gives the next line for a buyer objection, a call digest or a paste-ready email reply, naming the
-  type behind the words and logging it so a shared objection library improves. Trigger on: "they
-  said it's too expensive", "how do I handle this objection", "the buyer pushed back on [deal]",
-  "build the objection library", "review the objection library". Not for a whole deal
-  (deal-review), a customer (customer-context), a prospect (prospect-research), a rival's claims
-  (competitive-battlecard) or writing from scratch (writing-assistant).
+  Gives the next line for a buyer objection, a call digest or an email reply, and logs it to a
+  shared objection library. Trigger on: "they said it's too expensive", "how do I handle this
+  objection", "the buyer pushed back on [deal]", "build the objection library", "review the
+  objection library". Not for a whole deal (deal-review), a customer (customer-context), a
+  prospect (prospect-research), a rival's claims (competitive-battlecard) or writing from
+  scratch (writing-assistant).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-10
+last_updated: 2026-11-30
 ---
 
 # Objection Handling
 
 An objection is information, not an attack. This skill finds out what the buyer really means, gives the seller the next move, and keeps a library that learns from every deal. It diagnoses before it answers, never concedes in a first reply, and never invents a number, a claim or a rival's price. It reads your brain and never writes it.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

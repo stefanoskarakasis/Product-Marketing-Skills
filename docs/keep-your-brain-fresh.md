@@ -10,7 +10,7 @@ Nothing here changes your brain by itself. The skills **find** what is old or mi
 
 1. **Each section has a freshness limit.** The limits live in `product-marketing-context/references/brain-schema.md`: Strategy and Market Context 90 days, ICP, Alternatives, Product and Execution 180 days, Voice 365 days, proof points per claim 12 months.
 2. **Refresh.** Run `/product-marketing-context:refresh-brain`. It lists only the fields past their limit and asks, one at a time: still true, changed, or drop. "Still true" answers are bumped together after one confirmation.
-3. **Gaps.** When another skill needs a fact the brain does not have, it asks you one question in the moment. If you skip it, the question is saved to `/foundation/gaps.md`. Run `/product-marketing-context:brain-gaps` to answer the saved ones, one at a time. A skipped question stays quiet for 30 days.
+3. **Gaps.** When another skill needs a fact the brain does not have, it asks you one question in the moment. If you skip it, the question is saved to `/foundation/gaps.md`. Run `/product-marketing-context:fill-brain-gaps` to answer the saved ones, one at a time. A skipped question stays quiet for 30 days.
 
 ## A weekly check (optional)
 

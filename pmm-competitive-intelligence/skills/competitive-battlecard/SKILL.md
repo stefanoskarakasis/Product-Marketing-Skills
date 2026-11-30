@@ -1,24 +1,25 @@
 ---
 name: competitive-battlecard
-version: 1.5.0
+version: 1.6.0
 description: >
-  Builds a one-page competitor battlecard a seller can skim in 60 seconds before a call, tailored
-  to role, buyer, deal stage and the competitor's status in the deal; posts in a Slack thread,
-  lists saved cards by roster tier and logs deal outcomes. Trigger on: "battlecard for
-  [competitor]", "how do we beat [competitor]", "[competitor] is in my deal", "counter this
-  objection", "we won against [competitor]". Not for competitive-briefing, competitive-profile,
-  competitor-deep-dive, signal-monitor, industry-newsletter, media-monitoring,
-  weekly-competitive-updates or comparison-page-brief.
+  One-page competitor battlecard a seller can skim before a call, tailored to role, buyer and
+  deal stage; logs deal outcomes. Trigger on: "battlecard for [competitor]", "how do we beat
+  [competitor]", "[competitor] is in my deal", "counter this objection", "we won against
+  [competitor]". Not for competitive-briefing, competitive-profile, competitor-deep-dive,
+  signal-monitor, industry-newsletter, media-monitoring, weekly-competitive-updates or
+  comparison-page-brief.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Competitive Battlecard
 
 A battlecard is read once, five minutes before a call, and quoted from memory in the call. This skill builds that one page for one competitor in one deal: what to say first, what to ask, what to say when the buyer pushes back, when to lean in and when to walk away. It does not map alternatives; it takes the alternatives map and proof registry in your brain, adds fresh evidence about the named competitor, tailors to who sells to whom at what stage, and proposes what it learned back into brain Section 3 for you to confirm.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

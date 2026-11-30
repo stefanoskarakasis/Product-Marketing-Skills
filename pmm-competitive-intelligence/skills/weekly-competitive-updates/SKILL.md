@@ -1,23 +1,24 @@
 ---
 name: weekly-competitive-updates
-version: 1.1.0
+version: 1.2.0
 description: >
-  Builds the weekly C-suite competitor update from public sources only: the trailing 7 days, every
-  item dated and linked, in one fixed order from summary and decisions to a threat board and
-  30-day watchlist. Triggers: "run the weekly competitive updates", "weekly competitor update for
-  the C-suite", "executive competitor news this week", "public-source competitor update". Not for
-  competitive-briefing, competitive-profile, competitive-battlecard, competitor-deep-dive,
-  signal-monitor, industry-newsletter or media-monitoring.
+  Weekly C-suite competitor update from public sources only: last 7 days, dated and linked,
+  threat board and 30-day watchlist. Triggers: "run the weekly competitive updates", "weekly
+  competitor update for the C-suite", "executive competitor news this week", "public-source
+  competitor update". Not for competitive-briefing, competitive-profile, competitive-battlecard,
+  competitor-deep-dive, signal-monitor, industry-newsletter or media-monitoring.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Weekly Competitive Updates
 
 The C-suite reads this in two minutes, so every line must earn its place. This skill sweeps the public sources for your competitors over the trailing 7 days and writes one update in a fixed order: what changed, what to decide, what the data says, who is a threat, what to watch and the dated detail behind it. It remembers every edition, so the threat board shows what moved since last week and the watchlist closes its own items. It uses public sources only, never invents a figure and says what it could not see. It does not quantify pipeline at risk (that is `competitive-briefing`), does not draft fixes for your assets (that is `media-monitoring`) and never writes the brain.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

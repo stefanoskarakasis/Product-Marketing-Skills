@@ -1,19 +1,26 @@
 ---
 name: discovery-call-prep
-version: 1.0.0
+version: 1.1.0
 description: >
-  Give it the prospect company and the title of who you are meeting (your company comes from the brain). It researches the account and returns a point of view plus a full 7-stage discovery call plan: a lead hypothesis, opener, questions and what good looks like per stage, where you differ in their words and a fast-disqualify line. Also preps follow-up and open-deal calls; learns from outcomes.
-  Trigger on: "prep my discovery call", "prep my call with [account]", "first call with [title] at [company]", "what should I ask [role]", "next discovery call", "log: confirmed". Not for research before first touch (prospect-research), a verdict (deal-review), a customer (customer-context), a rival (competitive-battlecard), an objection (objection-handling) or the follow-up email (writing-assistant).
+  Researches a prospect and returns a point of view and a 7-stage discovery call plan from the
+  company and the buyer title; also preps follow-up calls and learns from outcomes. Trigger on:
+  "prep my discovery call", "prep my call with [account]", "first call with [title] at
+  [company]", "what should I ask [role]", "next discovery call", "log: confirmed". Not for
+  research before first touch (prospect-research), a verdict (deal-review), a customer
+  (customer-context), a rival (competitive-battlecard), an objection (objection-handling) or the
+  follow-up email (writing-assistant).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-16
+last_updated: 2026-11-30
 ---
 
 # Discovery Call Prep
 
 Walk in with a point of view to validate, not a script. Name the one priority this buyer would pay to fix and spend the time there; a wrong hypothesis disqualified in ten minutes is a win. It reads your brain, never writes it; what it learns goes to the PMM as proposals.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

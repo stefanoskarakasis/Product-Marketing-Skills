@@ -4,7 +4,7 @@ Know what changed this week. At most five opportunities from signals you name, e
 
 ## Start here
 
-- Want to know what changed this week? → `/pmm-intelligence:signal-monitor`
+- Want to know what changed this week? → `/pmm-intelligence:find-weekly-opportunities`
 
 > [!NOTE]
 > 💬 **Try it:** "Here is what changed on two competitor pricing pages this week: [paste]. What matters for us?"
@@ -17,7 +17,7 @@ Know what changed this week. At most five opportunities from signals you name, e
 
 ## Commands (1)
 
-- `/pmm-intelligence:signal-monitor` — Run this week's read.
+- `/pmm-intelligence:find-weekly-opportunities` — Run this week's read.
 
 ## How it fits with the other plugins
 

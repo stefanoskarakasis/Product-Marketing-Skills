@@ -1,6 +1,6 @@
 ---
 name: privacy-policy
-version: 3.0.1
+version: 3.1.0
 description: >
   Drafts a jurisdiction-aware privacy policy for any digital product. Use for data protection
   documentation and GDPR, CCPA or UK GDPR obligations, or when someone mentions "privacy policy",
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: context-agnostic
   quality_gate: false
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # privacy-policy
@@ -23,6 +23,8 @@ Every output is a structured first draft requiring qualified legal review before
 High-risk clauses are marked `[⚠️ LEGAL REVIEW REQUIRED]` throughout — always.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

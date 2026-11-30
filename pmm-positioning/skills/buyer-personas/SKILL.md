@@ -9,6 +9,8 @@ description: >
 
 # Buyer Personas — Skill
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## How This Works
 
 Enterprise B2B purchases aren't made by personas — they're made by

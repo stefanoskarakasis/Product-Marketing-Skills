@@ -1,6 +1,6 @@
 ---
 name: workflow-orchestrator
-version: 2.6.2
+version: 2.7.0
 description: >
   Chains positioning, competitive, GTM strategy, campaign briefs, stakeholder maps and retros into
   one coherent PMM program with a master document and brain updates. Trigger on: "run full GTM
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # PMM Workflow Orchestrator
@@ -24,6 +24,8 @@ where consistency across outputs — positioning, competitive, GTM, stakeholder 
 matters as much as each individual output.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

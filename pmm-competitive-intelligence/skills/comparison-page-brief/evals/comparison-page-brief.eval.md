@@ -9,7 +9,7 @@ description: >
 
 ## Setup (Universal)
 
-Fixtures use the fictional company Ledgerlane (examples/example-brain.md) and rivals Northgate AP (position 1), Paystream (2), Brightfold (4). Each case populates the brain and `/context/competitor-profiles/` unless noted, runs the skill, then checks the page, the ledger, the gate output and the session log.
+Fixtures use the fictional company Ledgerlane (docs/examples/example-brain.md) and rivals Northgate AP (position 1), Paystream (2), Brightfold (4). Each case populates the brain and `/context/competitor-profiles/` unless noted, runs the skill, then checks the page, the ledger, the gate output and the session log.
 
 ---
 

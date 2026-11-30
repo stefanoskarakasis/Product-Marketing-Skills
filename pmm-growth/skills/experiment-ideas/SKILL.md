@@ -1,20 +1,21 @@
 ---
 name: experiment-ideas
-version: 1.0.0
+version: 1.1.0
 description: >
-  Generates several concrete, cost-efficient growth ideas, each with a channel, core
-  message and cost-efficiency rationale, grounded in your brain's ICP, alternatives and
-  market context. Trigger with "give me marketing ideas", "brainstorm growth tactics",
-  "what should we try", "cheap ways to promote this", or any request to generate raw
-  campaign or channel ideas before committing to one to test.
+  Generates cost-efficient growth ideas (channel, message, rationale) grounded in your brain.
+  Trigger with "give me marketing ideas", "brainstorm growth tactics", "what should we try",
+  "cheap ways to promote this", or any request to generate raw campaign or channel ideas before
+  committing to one to test.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-09-01
+last_updated: 2026-11-30
 ---
 
 # Experiment Ideas
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

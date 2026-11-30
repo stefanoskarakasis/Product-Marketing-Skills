@@ -1,24 +1,25 @@
 ---
 name: competitor-deep-dive
-version: 1.4.0
+version: 1.5.0
 description: >
-  Builds a long-form, fully sourced deep-dive on one competitor for a named decision (strategy
-  call, RFP, pricing change, roadmap bet), with dated reviews, deal evidence and a head-to-head
-  per offering; in Slack it posts a short summary and builds the full document. Triggers:
-  "deep-dive on [competitor]", "full competitor write-up", "what do users really say about
-  [competitor]", "teardown of [competitor]". Not for competitive-briefing, competitive-profile,
-  competitive-battlecard, signal-monitor, industry-newsletter, media-monitoring,
-  weekly-competitive-updates or comparison-page-brief.
+  Long-form sourced deep-dive on one competitor for a named decision (strategy, RFP, pricing,
+  roadmap), with reviews and deal evidence. Triggers: "deep-dive on [competitor]", "full
+  competitor write-up", "what do users really say about [competitor]", "teardown of
+  [competitor]". Not for competitive-briefing, competitive-profile, competitive-battlecard,
+  signal-monitor, industry-newsletter, media-monitoring, weekly-competitive-updates or
+  comparison-page-brief.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Competitor Deep-Dive
 
 A deep-dive is read before a decision and checked when a claim is challenged. This skill builds that document for one competitor and one decision: what they sell, what changed, what buyers and customers actually say, where we beat them, where they beat us, and what each audience should do about it. It does not keep profiles current (that is `competitive-profile`), does not build the one-page sales card (that is `competitive-battlecard`), and does not map alternatives (that is `alternatives-map`). It takes what those hold, adds fresh dated evidence, and proposes what it learned back into brain Section 3 for you to confirm.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

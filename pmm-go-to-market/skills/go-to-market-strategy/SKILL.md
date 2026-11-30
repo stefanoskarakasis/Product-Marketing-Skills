@@ -1,6 +1,6 @@
 ---
 name: go-to-market-strategy
-version: 3.2.0
+version: 3.3.0
 description: >
   Assigns a launch tier (T1–T4) using a four-signal framework and generates a complete GTM
   brief with positioning angles, channel strategy, success metrics and competitive
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-10-11
+last_updated: 2026-11-30
 ---
 
 # Go-to-Market-Strategy
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

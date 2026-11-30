@@ -38,7 +38,7 @@ Every run ends with a layout your team can open and build on. The skill asks onc
 
 ## Keep it fresh
 
-Pricing rows expire after 30 days, features after 90. Run `/pmm-competitive-intelligence:comparison-page-brief Refresh the [rival] vs page` and it re-reads only the expired rows and saves a new dated file. Pair it with `media-monitoring` so a rival's pricing change tells you the page is stale.
+Pricing rows expire after 30 days, features after 90. Run `/pmm-competitive-intelligence:build-comparison-page Refresh the [rival] vs page` and it re-reads only the expired rows and saves a new dated file. Pair it with `media-monitoring` so a rival's pricing change tells you the page is stale.
 
 ## What it will not do
 

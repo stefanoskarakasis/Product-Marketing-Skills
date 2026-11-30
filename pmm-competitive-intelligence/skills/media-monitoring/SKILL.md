@@ -1,24 +1,25 @@
 ---
 name: media-monitoring
-version: 1.2.0
+version: 1.3.0
 description: >
-  Sweeps the public pages of your 3 to 5 core competitors on a schedule and returns a one-screen
-  brief: what needs you this week with the fix drafted, what needs no action, and what the sweep
-  could not see. One person runs it with a named backup; nothing is sent without your go. Trigger
-  on: "run the media monitoring", "weekly competitor sweep", "monitor my competitors' public
-  pages", "what did the monitoring catch", "set up media monitoring". Not for
-  competitive-briefing, competitive-profile, competitive-battlecard, competitor-deep-dive,
-  signal-monitor, industry-newsletter or weekly-competitive-updates.
+  Scheduled sweep of your 3 to 5 core competitors' public pages: what needs you this week with
+  the fix drafted, and what the sweep could not see. Trigger on: "run the media monitoring",
+  "weekly competitor sweep", "monitor my competitors' public pages", "what did the monitoring
+  catch", "set up media monitoring". Not for competitive-briefing, competitive-profile,
+  competitive-battlecard, competitor-deep-dive, signal-monitor, industry-newsletter or
+  weekly-competitive-updates.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Media Monitoring
 
 Competitor news is only useful if it ends in a changed asset or a sent message. This skill is the collection layer of the competitive plugin: it reads the public pages of your core competitors on a schedule, triages what it finds into at most three items that need you, and drafts the fix for each (a battlecard patch, a note for the CRO, a re-test list) so the week starts with approve-or-edit, not a blank page. It says plainly what it could not see, so a quiet week can be trusted. It is run by one person with a named backup; the team only reads. It does not rank opportunities against your priorities (that is `signal-monitor`), does not write the leadership brief (that is `competitive-briefing`), never writes the brain, and never changes an asset or sends a message without a go from the executor or the backup.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

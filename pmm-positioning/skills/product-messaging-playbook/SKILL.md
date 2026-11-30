@@ -22,6 +22,8 @@ assembles the rest into one document a rep can open cold.
 
 ---
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## Trigger
 
 - **When:** A PMM needs a single Sales/CS-facing document for a specific

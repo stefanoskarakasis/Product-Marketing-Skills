@@ -23,26 +23,26 @@ Which skill answers a prompt is recorded separately, in [routing-runs.md](routin
 
 | Skill | Version | Eval | Date | Result | What failed or changed |
 |---|---|---|---|---|---|
-| customer-stories | 1.0.0 | Eval 1: Full notes to a standard story | | Not run | |
-| customer-stories | 1.0.0 | Eval 2: Thin notes, no invention | | Not run | |
-| customer-stories | 1.0.0 | Eval 7: Kickoff asks for roles | | Not run | |
-| alternatives-map | 2.1.0 | Eval 10: Cold start (no brain) | | Not run | |
-| alternatives-map | 2.1.0 | Eval 1 | | Not run | |
-| alternatives-map | 2.1.0 | Eval 7: Confirmation-gated write | | Not run | |
-| ideal-customer-profile | 1.1.0 | Eval 9: Cold start (no brain) | | Not run | |
-| ideal-customer-profile | 1.1.0 | Eval 1 | | Not run | |
-| ideal-customer-profile | 1.1.0 | Eval 6: Confirmation-gated write | | Not run | |
-| proof-points | 1.1.0 | Eval 11: Cold start (no brain) | | Not run | |
-| proof-points | 1.1.0 | Eval 1: Extract mode | | Not run | |
-| proof-points | 1.1.0 | Eval 13: Learning Close | | Not run | |
-| product-messaging-playbook | 1.1.0 | Eval 1: Quick-Brain (no brain) | | Not run | |
-| product-messaging-playbook | 1.1.0 | Eval 2: Full run | | Not run | |
-| product-messaging-playbook | 1.1.0 | Eval 9: Learning Close | | Not run | |
-| gtm-motions | 1.2.0 | Eval 1: No brain, Quick-Brain | | Not run | |
-| gtm-motions | 1.2.0 | Eval 9: Keep the Quick-Brain answers | | Not run | |
-| positioning-ideas | 1.2.0 | Eval 1: Fewer than 3 alternatives, Quick-Brain | | Not run | |
-| positioning-ideas | 1.2.0 | Eval 7: Keep the alternatives | | Not run | |
-| value-prop-statements | 1.1.0 | Eval 1: No positioning, user supplies one | | Not run | |
-| product-marketing-context | 2.1.0 | Eval 3: Cold-start brain recognised | | Not run | |
-| meta-review | 3.1.0 | Test 1: Skill that passes (18/18) | | Not run | |
-| workflow-orchestrator | 2.4.1 | Test Case 2: Brain missing, routes to beachhead-segment | | Not run | |
+| customer-stories | 1.1.0 | Eval 1: Full notes to a standard story | | Not run | |
+| customer-stories | 1.1.0 | Eval 2: Thin notes, no invention | | Not run | |
+| customer-stories | 1.1.0 | Eval 7: Kickoff asks for roles | | Not run | |
+| alternatives-map | 2.2.0 | Eval 10: Cold start (no brain) | | Not run | |
+| alternatives-map | 2.2.0 | Eval 1 | | Not run | |
+| alternatives-map | 2.2.0 | Eval 7: Confirmation-gated write | | Not run | |
+| ideal-customer-profile | 1.2.0 | Eval 9: Cold start (no brain) | | Not run | |
+| ideal-customer-profile | 1.2.0 | Eval 1 | | Not run | |
+| ideal-customer-profile | 1.2.0 | Eval 6: Confirmation-gated write | | Not run | |
+| proof-points | 1.4.0 | Eval 11: Cold start (no brain) | | Not run | |
+| proof-points | 1.4.0 | Eval 1: Extract mode | | Not run | |
+| proof-points | 1.4.0 | Eval 13: Learning Close | | Not run | |
+| product-messaging-playbook | 1.5.0 | Eval 1: Quick-Brain (no brain) | | Not run | |
+| product-messaging-playbook | 1.5.0 | Eval 2: Full run | | Not run | |
+| product-messaging-playbook | 1.5.0 | Eval 9: Learning Close | | Not run | |
+| gtm-motions | 1.3.0 | Eval 1: No brain, Quick-Brain | | Not run | |
+| gtm-motions | 1.3.0 | Eval 9: Keep the Quick-Brain answers | | Not run | |
+| positioning-ideas | 1.3.0 | Eval 1: Fewer than 3 alternatives, Quick-Brain | | Not run | |
+| positioning-ideas | 1.3.0 | Eval 7: Keep the alternatives | | Not run | |
+| value-prop-statements | 1.2.0 | Eval 1: No positioning, user supplies one | | Not run | |
+| product-marketing-context | 3.7.0 | Eval 3: Cold-start brain recognised | | Not run | |
+| meta-review | 4.1.0 | Test 1: Skill that passes (18/18) | | Not run | |
+| workflow-orchestrator | 2.7.0 | Test Case 2: Brain missing, routes to beachhead-segment | | Not run | |

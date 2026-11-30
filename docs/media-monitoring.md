@@ -14,7 +14,7 @@ Only the executor and backup can say `go` or `post`. A reply from anyone else in
 
 ## Set it up
 
-1. Run `/pmm-competitive-intelligence:media-monitoring Set up media monitoring`.
+1. Run `/pmm-competitive-intelligence:monitor-competitor-pages Set up media monitoring`.
 2. Answer five questions (they are pre-filled from your brain's Section 3), and name an executor and a backup.
 3. Read the channel preflight. Fix or paste what is blocked.
 4. Run the first sweep. It is a baseline: it alerts only on the last 30 days and saves snapshots for next week's diff.

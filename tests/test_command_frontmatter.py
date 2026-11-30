@@ -12,9 +12,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY_PLUGINS = {"pmm-positioning"}
 NO_ARGS = {
-    "product-marketing-context/commands/agents-map.md",
-    "product-marketing-context/commands/brain-gaps.md",
-    "product-marketing-context/commands/my-context.md",
+    "product-marketing-context/commands/connect-brain-to-agent.md",
+    "product-marketing-context/commands/fill-brain-gaps.md",
+    "product-marketing-context/commands/set-my-preferences.md",
 }
 
 

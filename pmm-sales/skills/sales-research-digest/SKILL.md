@@ -1,23 +1,24 @@
 ---
 name: sales-research-digest
-version: 1.0.1
+version: 1.1.0
 description: >
-  Turns what your sales team's research skills logged this week into one plain-language report for
-  the PMM: who used them, whether the advice held up and up to three things to do; reads outcomes
-  from your CRM. Covers pmm-sales skills only. Trigger on: "weekly sales digest", "how is the
-  sales team using the research briefs", "which research briefs got ignored", "what are sellers
-  seeing at prospects this week". Not for the repo-wide weekly sweep (meta-synthesis), research on
-  one company (prospect-research) or one customer (customer-context).
+  Weekly plain-language report for the PMM on how sales used the pmm-sales research skills and
+  whether the advice held up. Trigger on: "weekly sales digest", "how is the sales team using
+  the research briefs", "which research briefs got ignored", "what are sellers seeing at
+  prospects this week". Not for the repo-wide weekly sweep (meta-synthesis), research on one
+  company (prospect-research) or one customer (customer-context).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Sales Research Digest
 
 The PMM cannot see what salespeople do with the research skills. This skill reads the logs those skills already write, checks your CRM for what happened next, and writes one report in plain words: what happened, what it means and what to do. It never writes the brain and never contacts anyone. Everything it suggests waits for your yes.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

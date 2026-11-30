@@ -1,6 +1,6 @@
 ---
 name: retro
-version: 1.4.0
+version: 1.5.0
 description: >
   Facilitates a structured GTM retrospective for cross-functional squads, anchored to OKRs
   and launch outcomes, that ends in root causes and decisions rather than venting. Use for
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-08-24
+last_updated: 2026-11-30
 ---
 
 # retro — GTM Retrospective Engine for PMMs
@@ -19,6 +19,8 @@ Runs a structured retrospective for cross-functional squads that produces OKR-li
 decisions. Not a feelings circle. A diagnostic system.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

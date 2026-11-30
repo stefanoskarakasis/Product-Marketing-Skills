@@ -1,24 +1,25 @@
 ---
 name: pipeline-digest
-version: 1.0.0
+version: 1.1.0
 description: >
-  Reads the open pipeline of one seller or a whole team from Salesforce, another CRM or a CSV and
-  returns what changed this week, the deals that are quiet, slow or past due, the CRM fields to fix
-  and five deals to act on, with a draft DM for each missing field; also prepares a forecast call.
-  Trigger on: "pipeline digest", "which deals need me this week", "which deals are stuck",
-  "pipeline health check", "prep my forecast call", "clean up my pipeline". Not for one deal or a
-  transcript (deal-review), a company with no opportunity (prospect-research), a customer
+  Reads a seller or team pipeline (CRM or CSV): what changed, quiet, slow and past-due deals,
+  CRM fields to fix and five deals to act on; also preps a forecast call. Trigger on: "pipeline
+  digest", "which deals need me this week", "which deals are stuck", "pipeline health check",
+  "prep my forecast call", "clean up my pipeline". Not for one deal or a transcript
+  (deal-review), a company with no opportunity (prospect-research), a customer
   (customer-context), the PMM's usage report (sales-research-digest) or how sellers perform.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-23
+last_updated: 2026-11-30
 ---
 
 # Pipeline Digest
 
 A digest answers three things: what changed in this pipeline, which deals need a move this week, and what the CRM is missing. It reads a person's or a team's open deals as deals, never as sellers. A field it needs and cannot find is a question, never a guess. It reads your brain and never writes it; what it learns goes to the PMM as proposals.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

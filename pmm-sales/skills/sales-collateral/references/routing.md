@@ -11,7 +11,7 @@ Read at Pre-flight when the ask is not plainly one of the five assets this skill
 5. **Two assets in one ask:** build yours; route the rest, one line each.
 6. **Unclear asset** ("something for the sales team", "enablement material"): one question with the three likeliest assets, no draft.
 
-Routing line shape: `That one belongs to objection-handling (/pmm-sales:objection-handling). I'll pass it the CFO's words and the Marlow stage so you don't retype them.`
+Routing line shape: `That one belongs to objection-handling (/pmm-sales:handle-objection). I'll pass it the CFO's words and the Marlow stage so you don't retype them.`
 
 ## Owners
 

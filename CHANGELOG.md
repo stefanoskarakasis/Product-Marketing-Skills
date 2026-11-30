@@ -1,5 +1,50 @@
 # Changelog
 
+## v1.23.0 — 2026-11-30
+
+**Already installed the Claude Code plugins?** Update to get the fix. Run `claude plugin marketplace update pmm-skills`, then `claude plugin update <plugin-name>@pmm-skills` for each plugin you have, and restart Claude Code.
+
+### Fixed: skills now load in Claude Code plugin installs
+
+- 44 of 53 skills had a command with the same name in the same plugin. In a Claude Code plugin install the command file loaded and `SKILL.md` never did. Commands now have verb names, so no command shares a skill name. Found and re-tested with Claude Code 2.1.332 against a local test server, not a live model.
+- Commands are hidden from the model (`disable-model-invocation: true`), so the skill list shows each job once. Typing a command still works. `pmm-positioning` commands stay visible because the plugin directory refuses the extra key.
+- The opening sentence of 29 skill descriptions is shorter, so a full 10-plugin install keeps every description on current models. Trigger phrases and "Not for" clauses are unchanged.
+
+### Changed: command names
+
+The old names no longer work.
+
+  - `pmm-competitive-intelligence`: `comparison-page-brief` → `build-comparison-page`, `competitive-battlecard` → `build-battlecard`, `competitive-briefing` → `write-leadership-brief`, `competitive-profile` → `set-up-competitor-tracking`, `competitor-deep-dive` → `deep-dive-competitor`, `competitor-refresh` → `refresh-competitor-profiles`, `competitor-roster` → `review-competitor-roster`, `industry-newsletter` → `write-industry-newsletter`, `media-monitoring` → `monitor-competitor-pages`, `profile-status` → `check-profile-freshness`, `weekly-competitive-updates` → `write-weekly-competitor-update`
+  - `pmm-execution`: `experiment` → `write-experiment-doc`, `interview-summary` → `summarize-interview`, `okrs` → `plan-okrs`, `prd` → `write-prd`, `pre-mortem` → `run-pre-mortem`, `prioritize` → `prioritize-initiatives`, `retro` → `run-retro`, `stakeholder-map` → `map-stakeholders`
+  - `pmm-go-to-market`: `beachhead-segment` → `pick-first-segment`, `go-to-market-strategy` → `plan-launch`, `gtm-motions` → `choose-gtm-motion`, `workflow-orchestrator` → `run-gtm-program`
+  - `pmm-growth`: `customer-stories` → `write-customer-story`, `experiment-ideas` → `brainstorm-growth-ideas`, `pmm-metrics` → `define-pmm-metrics`, `positioning-ideas` → `explore-positioning-angles`, `value-prop-statements` → `write-value-props`
+  - `pmm-intelligence`: `signal-monitor` → `find-weekly-opportunities`
+  - `pmm-meta`: `meta-learn` → `capture-learnings`, `meta-review` → `audit-skill`, `meta-synthesis` → `find-cross-skill-patterns`, `meta-verify` → `verify-output`
+  - `pmm-positioning`: `alternatives-map` → `map-alternatives`, `brand-voice` → `define-brand-voice`, `buyer-personas` → `build-buyer-personas`, `ideal-customer-profile` → `define-icp`, `market-context` → `write-why-now`, `message-house` → `build-message-house`, `positioning-messaging` → `write-positioning`, `product-messaging-playbook` → `build-messaging-playbook`, `proof-points` → `verify-proof-points`
+  - `pmm-sales`: `customer-context` → `catch-up-on-account`, `deal-review` → `review-deal`, `discovery-call-prep` → `prep-discovery-call`, `discovery-call-scoring` → `score-discovery-call`, `objection-handling` → `handle-objection`, `pipeline-digest` → `review-pipeline`, `prospect-research` → `research-prospect`, `sales-collateral` → `build-sales-asset`, `sales-research-digest` → `report-research-usage`
+  - `pmm-toolkit`: `brief` → `write-campaign-brief`, `marketing-content` → `write-marketing-content`, `privacy` → `draft-privacy-policy`, `resume` → `tailor-resume`, `write` → `sharpen-writing`
+  - `product-marketing-context`: `agents-map` → `connect-brain-to-agent`, `brain-gaps` → `fill-brain-gaps`, `my-context` → `set-my-preferences`
+
+### Every skill: never invent
+
+- All 53 skills now state, above their first section: every fact, number and quote needs a source you can name; with no source, mark it unverified or ask. Each skill's version moves up one minor step.
+
+### README and front page
+
+- New headline, "Product marketing your sales team can defend", with the line "Brief it once. Check the source. Hand it to sales."
+- Install section redesigned: a "pick your path" table, numbered steps, a "What you get" line, and a fix for dropped skill descriptions. Usage table shows the command for each request.
+- Search wording: competitive intelligence, sales enablement, go-to-market and "product marketing skills for Claude". New page `docs/objection-handling.md`.
+- Also since v1.22.1 (2026-11-29): README opening and install paths rewritten, "Why a brain?" moved into the README and the Quick start updated.
+
+### Repo: tidy
+
+- The front page goes from 34 entries to 25. Moved: `SKILL-SPEC.md`, `QUICK-START.md`, `CONNECTORS.md` and `examples/` to `docs/`; `CONTRIBUTING.md`, `SECURITY.md` and `CODE_OF_CONDUCT.md` to `.github/`; `evals/` to `tests/evals/`.
+- Removed: `context/` (an empty seed file that skills create when needed), `docs/why-a-brain.md` (nothing linked to it) and seven command files inside `writing-assistant` that did not exist after install.
+- Updated stale documents: connector guides (the brain plugin wires the whole catalog), job index (15 missing skills added), skill and prompt counts, eval run-sheet versions and the skill spec.
+- Fixed: two `pmm-sales` command headers that strict YAML readers could not parse.
+- New checks: `tests/test_command_names.py` and `tests/test_never_invent.py`. Description ceiling lowered to 20,100 characters.
+- `scripts/apply_staged.py` can apply a whole release from `staged/release.zip`, and changes nothing if a file moved on since the release was built.
+
 ## v1.22.1 — 2026-11-24
 
 ### Repo: positioning

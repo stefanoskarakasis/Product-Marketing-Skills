@@ -1,14 +1,15 @@
 ---
 name: market-context
 description: >
-  Builds the "why now" layer (market maturity, macro forces, buying triggers, narrative
-  arc, category moment), then deepens brain Section 5. Trigger with "why now", "what's our
-  market context", "define our category", "market narrative", "what macro trends support
-  us", "buying triggers", or any request to define, update, or audit the market forces
-  that make your positioning credible.
+  Builds the "why now" narrative: market maturity, macro forces, buying triggers, category
+  moment. Trigger with "why now", "what's our market context", "define our category", "market
+  narrative", "what macro trends support us", "buying triggers", or any request to define,
+  update, or audit the market forces that make your positioning credible.
 ---
 
 # Market Context
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

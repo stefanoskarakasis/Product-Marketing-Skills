@@ -1,6 +1,6 @@
 ---
 name: value-prop-statements
-version: 1.1.1
+version: 1.2.0
 description: >
   Fans an existing positioning statement out into segment- and channel-specific value-prop copy
   variants for marketing, sales and onboarding, without re-running positioning. Trigger with
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Value Prop Statements
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

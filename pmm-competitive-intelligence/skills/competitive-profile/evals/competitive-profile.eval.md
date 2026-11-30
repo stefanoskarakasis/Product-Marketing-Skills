@@ -15,7 +15,7 @@ Each test case:
 3. Runs competitive-profile on the given input
 4. Validates the profile files, the status board, any proposed brain note, the schedule proposal and the session log
 
-Fixtures use a fictional company ("Ledgerlane", from `examples/example-brain.md`) and fictional competitors. Replace with real material when available.
+Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brain.md`) and fictional competitors. Replace with real material when available.
 
 ---
 

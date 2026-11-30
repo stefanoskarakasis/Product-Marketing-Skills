@@ -1,23 +1,24 @@
 ---
 name: signal-monitor
-version: 1.2.0
+version: 1.3.0
 description: >
-  Turns the signals you name into at most five opportunities, each tied to a brain field and a
-  Section 7 priority, with evidence, a confidence label and one next move; it never edits your
-  brain. Trigger on: "what changed this week", "weekly opportunities", "signal monitor", "what
-  should we act on", "competitor moves this week", "scan these signals". Not for leadership brief
+  Turns signals you name into at most five sourced opportunities with one next move each.
+  Trigger on: "what changed this week", "weekly opportunities", "signal monitor", "what should
+  we act on", "competitor moves this week", "scan these signals". Not for leadership brief
   (competitive-briefing), industry newsletter (industry-newsletter), C-suite news update
   (weekly-competitive-updates) or page sweep (media-monitoring).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-12
+last_updated: 2026-11-30
 ---
 
 # Signal Monitor
 
 Most weekly "market scans" produce a long list and no decision. This skill does the opposite. It reads only the signals you name, throws away anything that touches nothing in your brain, and returns at most five opportunities, each tied to a brain field and to what you said matters this quarter.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

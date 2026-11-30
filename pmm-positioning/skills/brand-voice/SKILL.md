@@ -9,6 +9,8 @@ description: >
 
 # Brand Voice
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## How This Works
 
 Voice is who you are — it doesn't change. Tone is how you show up in a

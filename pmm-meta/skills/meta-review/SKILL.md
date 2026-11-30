@@ -1,6 +1,6 @@
 ---
 name: meta-review
-version: 4.0.0
+version: 4.1.0
 description: >
   Audits any SKILL.md against SKILL-SPEC.md, the repo's skill authoring standard, and
   returns a scored checklist with prioritized fixes. Trigger on: "review this skill",
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: context-agnostic
   quality_gate: true
-last_updated: 2026-11-01
+last_updated: 2026-11-30
 ---
 
 # meta-review
@@ -26,6 +26,8 @@ structure — is every required section present, does frontmatter have every
 required field, is the file under 500 lines — not whether the skill's actual
 domain logic is good. Judging domain logic requires domain expertise this
 skill doesn't have; a human or a domain-specific reviewer does that.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 
@@ -57,7 +59,7 @@ skill doesn't have; a human or a domain-specific reviewer does that.
 
 ## Pre-flight
 
-- Load `SKILL-SPEC.md` from the repo root. If it's missing, stop — there's
+- Load `docs/SKILL-SPEC.md` from this repo. If it's missing, stop — there's
   nothing to audit against.
 - Locate the named skill's `SKILL.md`. If the skill directory doesn't exist,
   say so and ask for the correct name rather than guessing.

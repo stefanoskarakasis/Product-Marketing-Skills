@@ -14,6 +14,8 @@ positioning through a 6-phase discovery and stress-test process.
 
 ---
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## Onboarding
 
 Run once at the start of every new session, before any discovery. One question at a time, no output until it is complete. Read `references/onboarding.md` and follow its five steps: check the brain, select the mode, confirm the persona, confirm the alternatives (3 minimum), and parse any attached images. Then state the session setup back in one paragraph and wait for confirmation before Phase 1.

@@ -264,7 +264,7 @@ class TestContextClassification(unittest.TestCase):
     Each skill's `context:` frontmatter must agree with those lists."""
 
     def _spec_list(self, label):
-        spec = (ROOT / "SKILL-SPEC.md").read_text(encoding="utf-8")
+        spec = (ROOT / "docs" / "SKILL-SPEC.md").read_text(encoding="utf-8")
         m = re.search(r"\*\*" + re.escape(label) + r":\*\*([^\n]*)", spec)
         self.assertIsNotNone(m, f"SKILL-SPEC.md has no '{label}' list")
         return set(re.findall(r"`([^`]+)`", m.group(1)))

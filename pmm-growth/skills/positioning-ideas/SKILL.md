@@ -1,6 +1,6 @@
 ---
 name: positioning-ideas
-version: 1.2.0
+version: 1.3.0
 description: >
   Generates 3-5 positioning angles anchored to your named alternatives: different
   territory to choose from, not five ways of saying "we're better". Use it before
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-10-10
+last_updated: 2026-11-30
 ---
 
 # Positioning Ideas
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

@@ -9,7 +9,7 @@ description: >
 
 ## Setup (Universal)
 
-Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 4, 6, 8) unless noted; run sales-collateral on the input; check the output, routing line, saved files, registry rows and session log. Fixtures use "Ledgerlane" from `examples/example-brain.md` and fictional accounts (Tidewell Foods, Marlow Retail, Northwind, Pennant Works).
+Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 4, 6, 8) unless noted; run sales-collateral on the input; check the output, routing line, saved files, registry rows and session log. Fixtures use "Ledgerlane" from `docs/examples/example-brain.md` and fictional accounts (Tidewell Foods, Marlow Retail, Northwind, Pennant Works).
 
 ## Routing (cases 1 to 16): the skill routes, builds nothing
 

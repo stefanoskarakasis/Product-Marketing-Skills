@@ -1,17 +1,15 @@
 ---
 name: meta-verify
-version: 3.0.0
+version: 3.1.0
 description: >
-  Runs a second-pass quality check on a skill's output before it goes out, re-checking it
-  against the originating skill's Quality Gate and Operating Rules and returning specific
-  fixes, not just pass/fail. Trigger on: "verify this", "check this before I send it",
-  "second-pass this brief", "did that pass quality gate", or any request to re-check a
-  skill's output before it's delivered externally.
+  Second-pass quality check of a skill's output before it goes out, with specific fixes. Trigger
+  on: "verify this", "check this before I send it", "second-pass this brief", "did that pass
+  quality gate", or any request to re-check a skill's output before it's delivered externally.
 metadata:
   author: Stefanos Karakasis
   context: context-agnostic
   quality_gate: true
-last_updated: 2026-08-22
+last_updated: 2026-11-30
 ---
 
 # meta-verify
@@ -27,6 +25,8 @@ faithful re-application of the standard that skill already declared for
 itself. If a skill's own Quality Gate is weak, that's a `meta-review`
 finding against that skill's `SKILL.md`, not something this skill
 compensates for by inventing its own scoring.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

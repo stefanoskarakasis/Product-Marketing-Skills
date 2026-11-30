@@ -4,11 +4,11 @@ Everyday PMM utilities: a writing assistant for internal and marketing content, 
 
 ## Start here
 
-- Rewriting a message or draft? → `/pmm-toolkit:write`
-- Drafting marketing content? → `/pmm-toolkit:marketing-content`
-- Building a campaign brief? → `/pmm-toolkit:brief`
-- Tailoring a resume to a job? → `/pmm-toolkit:resume`
-- Need a privacy policy? → `/pmm-toolkit:privacy`
+- Rewriting a message or draft? → `/pmm-toolkit:sharpen-writing`
+- Drafting marketing content? → `/pmm-toolkit:write-marketing-content`
+- Building a campaign brief? → `/pmm-toolkit:write-campaign-brief`
+- Tailoring a resume to a job? → `/pmm-toolkit:tailor-resume`
+- Need a privacy policy? → `/pmm-toolkit:draft-privacy-policy`
 
 > [!NOTE]
 > 💬 **Try it:** "Rewrite this message to my VP so the ask comes first: [paste]"
@@ -24,11 +24,11 @@ Everyday PMM utilities: a writing assistant for internal and marketing content, 
 
 ## Commands (5)
 
-- `/pmm-toolkit:brief` — Build a GACCS campaign brief.
-- `/pmm-toolkit:resume` — Review or tailor a PMM resume against a job description.
-- `/pmm-toolkit:privacy` — Draft a jurisdiction-aware privacy policy.
-- `/pmm-toolkit:write` — Rewrite or draft a communication in your voice.
-- `/pmm-toolkit:marketing-content` — Draft a blog post, landing page, press release, case study, newsletter or social post, or audit a draft for AI patterns.
+- `/pmm-toolkit:write-campaign-brief` — Build a GACCS campaign brief.
+- `/pmm-toolkit:tailor-resume` — Review or tailor a PMM resume against a job description.
+- `/pmm-toolkit:draft-privacy-policy` — Draft a jurisdiction-aware privacy policy.
+- `/pmm-toolkit:sharpen-writing` — Rewrite or draft a communication in your voice.
+- `/pmm-toolkit:write-marketing-content` — Draft a blog post, landing page, press release, case study, newsletter or social post, or audit a draft for AI patterns.
 
 ## Connectors (Optional)
 

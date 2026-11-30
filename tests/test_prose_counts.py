@@ -3,7 +3,7 @@
 test_consistency.py checks the "## Available Skills" table and each
 plugin README's section headers. This file checks the sentences around them:
 "47 skills", "47 workflows", "55 commands" and "Ten plugins" in README.md,
-QUICK-START.md and AGENTS.md. Standard library only.
+docs/QUICK-START.md and AGENTS.md. Standard library only.
 """
 import re
 import unittest
@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6,
          "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
-FILES = ["README.md", "QUICK-START.md", "AGENTS.md"]
+FILES = ["README.md", "docs/QUICK-START.md", "AGENTS.md"]
 
 
 def skills_on_disk():

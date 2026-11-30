@@ -11,8 +11,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HELD = json.loads((ROOT / "evals" / "triggers" / "heldout.json").read_text(encoding="utf-8"))
-MAIN = json.loads((ROOT / "evals" / "triggers" / "prompts.json").read_text(encoding="utf-8"))
+HELD = json.loads((ROOT / "tests" / "evals" / "triggers" / "heldout.json").read_text(encoding="utf-8"))
+MAIN = json.loads((ROOT / "tests" / "evals" / "triggers" / "prompts.json").read_text(encoding="utf-8"))
 KINDS = {"situation", "judgement"}
 
 
@@ -78,7 +78,7 @@ class TestHeldoutPrompts(unittest.TestCase):
     def test_run_sheet_is_in_sync(self):
         out = subprocess.run([sys.executable, str(ROOT / "scripts" / "routing_sheet.py"), "--stdout"],
                              capture_output=True, text=True, check=True).stdout
-        self.assertEqual((ROOT / "evals" / "triggers" / "run-sheet.md").read_text(encoding="utf-8"), out,
+        self.assertEqual((ROOT / "tests" / "evals" / "triggers" / "run-sheet.md").read_text(encoding="utf-8"), out,
                          "run: python3 scripts/routing_sheet.py --write")
 
 

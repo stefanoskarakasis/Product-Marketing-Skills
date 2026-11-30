@@ -5,7 +5,7 @@ Every connector this repo ships is listed in one file: [connectors.json](../conn
 - each plugin's `.mcp.json` and the root `.mcp.json` (every server, for people who load the repo root as one plugin)
 - the "Wired today" column of every `~~category` row in each `CONNECTORS.md` and plugin README
 - the "Servers in this plugin's `.mcp.json`" line in each plugin's `CONNECTORS.md`
-- the Google table in the root `CONNECTORS.md`
+- the Google table in `docs/CONNECTORS.md`
 - the plugin table in the root `README.md`
 - the Tools table and the "Connect your own" table in [connect-your-tools.md](connect-your-tools.md)
 
@@ -26,7 +26,7 @@ Never edit those by hand. The text between `<!-- generated:... begin -->` and `<
 |---|---|
 | `name` | Short lowercase id, no spaces. It becomes the key in `.mcp.json` |
 | `tool` | Name people recognise, for example `Mixpanel` |
-| `category` | A category that already exists in the root `CONNECTORS.md`, without the `~~`. A server can serve two: `"market data, SEO"` |
+| `category` | A category that already exists in `docs/CONNECTORS.md`, without the `~~`. A server can serve two: `"market data, SEO"` |
 | `type` | `http` |
 | `url` | The vendor's own server address, starting with `https://` |
 | `plugins` | The plugins besides the brain that should load it, for example `["pmm-growth"]`, or `[]` for none |
@@ -37,7 +37,7 @@ Never edit those by hand. The text between `<!-- generated:... begin -->` and `<
 4. Optional fields: `"label"` changes the name shown in the README (`""` hides it, used for regional twins such as `mixpanel-eu`), and `"docs": false` hides the row in the Tools table.
 5. Commit directly to `main`. Wait about a minute and open the Actions tab. "Connectors sync" should turn green, and a second commit by `github-actions[bot]` appears with the regenerated files.
 
-If the category is new, add its row to the root `CONNECTORS.md` first. Each plugin that loads the server also needs a row for that category in its own `CONNECTORS.md`. The sync fails with a plain message if either is missing.
+If the category is new, add its row to `docs/CONNECTORS.md` first. Each plugin that loads the server also needs a row for that category in its own `CONNECTORS.md`. The sync fails with a plain message if either is missing.
 
 ## Add a tool that has no public address
 
@@ -57,4 +57,4 @@ Delete its block, or change its `"plugins"` list. Commit. The bot does the rest.
 
 ## If the sync goes red
 
-Open the failed run, open the red step and read the one line that explains it. The usual causes are a missing comma or quote in `connectors.json`, a category that is not in the root `CONNECTORS.md`, or a plugin `CONNECTORS.md` that lacks the category row.
+Open the failed run, open the red step and read the one line that explains it. The usual causes are a missing comma or quote in `connectors.json`, a category that is not in `docs/CONNECTORS.md`, or a plugin `CONNECTORS.md` that lacks the category row.

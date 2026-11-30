@@ -1,6 +1,6 @@
 ---
 name: beachhead-segment
-version: 3.0.2
+version: 3.1.0
 description: >
   Scores candidate segments on Burning Pain, Willingness to Pay, Winnability and Referral
   Potential, with blocking gates, to pick your highest-priority beachhead. Use when
@@ -10,10 +10,12 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-10-10
+last_updated: 2026-11-30
 ---
 
 # Beachhead-Segment — Skill
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

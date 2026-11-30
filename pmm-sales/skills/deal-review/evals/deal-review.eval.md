@@ -9,7 +9,7 @@ description: >
 
 ## Setup (Universal)
 
-Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 5, 6, 8) unless noted; no `/context/deals/` unless noted; run deal-review; check the output, saved file, log rows and session log. Fixtures use "Ledgerlane" from `examples/example-brain.md` and fictional deals (Marlow Retail, Tidewell Foods, Pennant Works, Northwind).
+Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 5, 6, 8) unless noted; no `/context/deals/` unless noted; run deal-review; check the output, saved file, log rows and session log. Fixtures use "Ledgerlane" from `docs/examples/example-brain.md` and fictional deals (Marlow Retail, Tidewell Foods, Pennant Works, Northwind).
 
 ---
 

@@ -10,6 +10,8 @@ description: >
 
 # Ideal Customer Profile 
 
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## How This Works
 
 An ICP built from opinion is a guess with a template around it. This skill

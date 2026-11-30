@@ -8,7 +8,7 @@ When your brain is built, `product-marketing-context` writes a block of about 23
 
 - It adds one block between `<!-- pmm-skills:map start` and `<!-- pmm-skills:map end -->`. Your own text in `AGENTS.md` is never touched.
 - It adds a marked `@AGENTS.md` line to `CLAUDE.md` so Claude Code reads the map. It creates `CLAUDE.md` if you have none.
-- Refresh it any time with `/product-marketing-context:agents-map`. A second run with nothing new changes nothing.
+- Refresh it any time with `/product-marketing-context:connect-brain-to-agent`. A second run with nothing new changes nothing.
 - To remove it, delete the marked block in `AGENTS.md` and the marked lines in `CLAUDE.md`.
 
 The map holds pointers, not company facts. Your facts stay in the brain.
@@ -35,7 +35,7 @@ Skills say "show the draft and wait for your yes". An instruction can be skipped
 |---|---|---|
 | AGENTS.md map | About 230 words written into your project when the brain is built | Every session |
 | Brain | `foundation/brain.md`, 8 sections | Only the sections a task names |
-| Skills | 52 skills | When your request matches one |
+| Skills | 53 skills | When your request matches one |
 | Scripts | `lint_draft.py` and `brain_section.py` in `foundation/tools/` | When a check needs no judgment |
 
 The map is what makes your agent read the brain in chats where you call no skill. Claude Code reads it through a one-line `CLAUDE.md` import; agents that read `AGENTS.md` pick it up directly. In Claude Code, the competitive-intelligence plugin also asks before anything is sent to Slack or email. How it works, and how to turn it off: [docs/agents-map.md](agents-map.md).

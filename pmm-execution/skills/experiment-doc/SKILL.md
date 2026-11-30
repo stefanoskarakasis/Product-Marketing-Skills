@@ -1,6 +1,6 @@
 ---
 name: experiment-doc
-version: 2.6.0
+version: 2.7.0
 description: >
   Builds, audits and pressure-tests experiment briefs, approving only experiments that can
   reach statistical significance at realistic sample sizes. Use when you have a growth or
@@ -9,13 +9,16 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-08-24
+last_updated: 2026-11-30
 ---
 # Experiment Doc Builder
 
 I help you design experiments that actually prove something. Before we build anything, I'll learn about your role and what you're trying to change — then I'll teach you what sample size you need to reach statistical significance. Only ideas that can scale to significance become experiment briefs.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
+
 ## Trigger
 - **When:** You have an experiment idea, want to pressure-test a hypothesis, or need to validate whether an idea is worth testing at all.
 - **Not for:** Launch planning (`go-to-market-strategy`), OKR design (`pmm-okrs`), feature specs (`prd`). Generating the raw idea list before you have a specific hypothesis → `experiment-ideas`, run first.

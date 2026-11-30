@@ -4,14 +4,14 @@ Know what your competitors did this week and what to say about it. Profiles, bat
 
 ## Start here
 
-- Setting up your competitor roster? → `/pmm-competitive-intelligence:competitive-profile`
-- Watching your competitors every week? → `/pmm-competitive-intelligence:media-monitoring`
-- Need a vs or alternatives page? → `/pmm-competitive-intelligence:comparison-page-brief`
-- Selling against a rival in a live deal? → `/pmm-competitive-intelligence:competitive-battlecard`
-- Briefing leadership on competitors? → `/pmm-competitive-intelligence:competitive-briefing`
-- Need the C-suite update from public sources? → `/pmm-competitive-intelligence:weekly-competitive-updates`
-- Writing the weekly newsletter for GTM leaders? → `/pmm-competitive-intelligence:industry-newsletter`
-- Need a deep-dive on one competitor? → `/pmm-competitive-intelligence:competitor-deep-dive`
+- Setting up your competitor roster? → `/pmm-competitive-intelligence:set-up-competitor-tracking`
+- Watching your competitors every week? → `/pmm-competitive-intelligence:monitor-competitor-pages`
+- Need a vs or alternatives page? → `/pmm-competitive-intelligence:build-comparison-page`
+- Selling against a rival in a live deal? → `/pmm-competitive-intelligence:build-battlecard`
+- Briefing leadership on competitors? → `/pmm-competitive-intelligence:write-leadership-brief`
+- Need the C-suite update from public sources? → `/pmm-competitive-intelligence:write-weekly-competitor-update`
+- Writing the weekly newsletter for GTM leaders? → `/pmm-competitive-intelligence:write-industry-newsletter`
+- Need a deep-dive on one competitor? → `/pmm-competitive-intelligence:deep-dive-competitor`
 - Slack: tag Claude in a thread. Admin setup is in [`docs/slack-setup.md`](../docs/slack-setup.md).
 - Safety in Claude Code: a built-in guard asks you before anything is sent or posted to Slack or email. Details: [`docs/agents-map.md`](../docs/agents-map.md).
 
@@ -33,17 +33,17 @@ Know what your competitors did this week and what to say about it. Profiles, bat
 
 ## Commands (11)
 
-- `/pmm-competitive-intelligence:competitive-profile` — Set up your roster and profiles, or ask about one competitor.
-- `/pmm-competitive-intelligence:competitor-refresh` — Refresh the stale lines of one profile or the roster.
-- `/pmm-competitive-intelligence:competitor-roster` — Check who shows up in your deals and propose a swap.
-- `/pmm-competitive-intelligence:profile-status` — Show profile freshness.
-- `/pmm-competitive-intelligence:competitive-battlecard` — Build or refresh a battlecard.
-- `/pmm-competitive-intelligence:competitor-deep-dive` — Build or refresh a deep-dive.
-- `/pmm-competitive-intelligence:competitive-briefing` — Build the weekly leadership brief.
-- `/pmm-competitive-intelligence:media-monitoring` — Set up or run the competitor sweep, and act on its items.
-- `/pmm-competitive-intelligence:weekly-competitive-updates` — Build the weekly C-suite competitor update.
-- `/pmm-competitive-intelligence:comparison-page-brief` — Build or refresh a vs, alternatives or switch page.
-- `/pmm-competitive-intelligence:industry-newsletter` — Build the weekly industry newsletter.
+- `/pmm-competitive-intelligence:set-up-competitor-tracking` — Set up your roster and profiles, or ask about one competitor.
+- `/pmm-competitive-intelligence:refresh-competitor-profiles` — Refresh the stale lines of one profile or the roster.
+- `/pmm-competitive-intelligence:review-competitor-roster` — Check who shows up in your deals and propose a swap.
+- `/pmm-competitive-intelligence:check-profile-freshness` — Show profile freshness.
+- `/pmm-competitive-intelligence:build-battlecard` — Build or refresh a battlecard.
+- `/pmm-competitive-intelligence:deep-dive-competitor` — Build or refresh a deep-dive.
+- `/pmm-competitive-intelligence:write-leadership-brief` — Build the weekly leadership brief.
+- `/pmm-competitive-intelligence:monitor-competitor-pages` — Set up or run the competitor sweep, and act on its items.
+- `/pmm-competitive-intelligence:write-weekly-competitor-update` — Build the weekly C-suite competitor update.
+- `/pmm-competitive-intelligence:build-comparison-page` — Build or refresh a vs, alternatives or switch page.
+- `/pmm-competitive-intelligence:write-industry-newsletter` — Build the weekly industry newsletter.
 
 ## Which skill do I use?
 

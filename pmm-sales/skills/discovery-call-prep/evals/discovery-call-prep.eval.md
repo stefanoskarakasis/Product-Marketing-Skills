@@ -9,7 +9,7 @@ description: >
 
 ## Setup (Universal)
 
-Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 4, 6, 8) unless noted; no `/context/discovery/` unless noted; run discovery-call-prep; check the output, saved file, log rows and session log. Fixtures use "Ledgerlane" from `examples/example-brain.md` and fictional or public accounts (Tidewell Foods, Marlow Retail, Northwind, Pennant Works).
+Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 4, 6, 8) unless noted; no `/context/discovery/` unless noted; run discovery-call-prep; check the output, saved file, log rows and session log. Fixtures use "Ledgerlane" from `docs/examples/example-brain.md` and fictional or public accounts (Tidewell Foods, Marlow Retail, Northwind, Pennant Works).
 
 ---
 

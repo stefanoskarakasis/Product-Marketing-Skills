@@ -1,14 +1,14 @@
 ---
 name: alternatives-map
 description: >
-  Turns research (win/loss notes, call transcripts, G2/Capterra reviews, analyst reports) into a
-  named alternatives map across direct competitors, adjacent tools, DIY and status quo, each with
-  why-chosen, why-left and unclaimed territory, then deepens brain Section 3. Trigger with "map
-  our alternatives", "who do we actually compete with", "status quo analysis", "our alternatives
-  section is just a competitor list".
+  Turns win/loss notes, calls and reviews into a named alternatives map: competitors, adjacent
+  tools, DIY and status quo. Trigger with "map our alternatives", "who do we actually compete
+  with", "status quo analysis", "our alternatives section is just a competitor list".
 ---
 
 # Alternatives Map
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How This Works
 

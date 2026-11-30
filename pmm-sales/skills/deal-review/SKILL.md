@@ -1,24 +1,25 @@
 ---
 name: deal-review
-version: 1.1.0
+version: 1.2.0
 description: >
-  Reviews one open sales opportunity from calls, CRM, email and calendar, checks it against your
-  brain, and returns a verdict, the gaps that matter and three dated next steps; also debriefs.
-  Trigger on: "review this deal", "deal review for [deal]", "is [deal] real", "log: won
-  [deal]". Not for a company with no opportunity (prospect-research), a customer with none open
-  (customer-context), many deals at once or a weekly list (pipeline-digest), a competitor in the
-  deal (competitive-battlecard), the committee (buyer-personas, stakeholder-maps) or writing the
-  follow-up (writing-assistant).
+  Reviews one open sales opportunity from calls, CRM and email against your brain: verdict, gaps
+  and three dated next steps; also debriefs. Trigger on: "review this deal", "deal review for
+  [deal]", "is [deal] real", "log: won [deal]". Not for a company with no opportunity
+  (prospect-research), a customer with none open (customer-context), many deals at once or a
+  weekly list (pipeline-digest), a competitor in the deal (competitive-battlecard), the
+  committee (buyer-personas, stakeholder-maps) or writing the follow-up (writing-assistant).
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-23
+last_updated: 2026-11-30
 ---
 
 # Deal Review
 
 A review answers three things: is this deal real, what is missing, what changes in the next 14 days. Evidence beats opinion: a claim only the seller made is not proof. It commits to next steps every time, walking away included. It reads your brain and never writes it; what it learns goes to the PMM as proposals.
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## Trigger
 

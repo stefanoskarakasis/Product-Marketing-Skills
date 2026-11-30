@@ -15,7 +15,7 @@ Each test case:
 3. Runs media-monitoring on the given input
 4. Validates the brief, the saved records, the gate output and the session log
 
-Fixtures use a fictional company ("Ledgerlane", from `examples/example-brain.md`) and fictional competitors (Northgate AP at `roster_position` 1, Paystream at 2, Brightfold at 4). Executor Maya, backup Tom. Replace with real material when available.
+Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brain.md`) and fictional competitors (Northgate AP at `roster_position` 1, Paystream at 2, Brightfold at 4). Executor Maya, backup Tom. Replace with real material when available.
 
 ---
 

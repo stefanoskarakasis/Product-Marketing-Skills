@@ -1,6 +1,6 @@
 ---
 name: prd
-version: 2.7.0
+version: 2.8.0
 description: >
   Co-writes a full Product Requirements Document with an embedded Solution Story, anchored
   in your brain's positioning and ICP. Use when a PM or PMM needs a PRD, a standalone
@@ -9,7 +9,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-09-25
+last_updated: 2026-11-30
 ---
 
 # PRD — Skill
@@ -17,6 +17,8 @@ last_updated: 2026-09-25
 Guides Product Managers and Product Marketing Managers to co-create complete Product Requirements Documents with embedded Solution Stories. Reads your brain for strategic context.
 
 ---
+
+**Never invent.** Every fact, number and quote needs a source you can name. No source: mark it unverified or ask.
 
 ## How It Works
 

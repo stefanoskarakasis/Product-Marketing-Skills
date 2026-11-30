@@ -15,7 +15,7 @@ Each test case:
 3. Runs customer-context on the given input
 4. Validates the brief, any saved file, any proposal and the session log
 
-Fixtures use the fictional company "Ledgerlane" from `examples/example-brain.md` and fictional customers (Northwind, Harbor and Pine). Replace with real material when available.
+Fixtures use the fictional company "Ledgerlane" from `docs/examples/example-brain.md` and fictional customers (Northwind, Harbor and Pine). Replace with real material when available.
 
 ---
 

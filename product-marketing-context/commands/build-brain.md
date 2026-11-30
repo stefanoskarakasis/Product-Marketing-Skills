@@ -1,6 +1,7 @@
 ---
 description: Build or update your GTM brain — product context, ICP, positioning, voice, market context, and proof points
 argument-hint: "[optional: section name to jump to, e.g. 'ICP']"
+disable-model-invocation: true
 ---
 
 # /build-brain — Build Your GTM Brain

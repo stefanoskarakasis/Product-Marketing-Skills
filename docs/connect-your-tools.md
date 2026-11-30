@@ -9,7 +9,7 @@ Connect a tool when you want skills to pull candidate facts for you to confirm.
 2. The first time Claude uses a tool, it asks you to sign in. Approve it.
 3. Pulled facts arrive as drafts, tagged with category, tool and date. Nothing is saved to your brain until you confirm it.
 
-The `product-marketing-context` plugin wires only the nine connectors it reads from when it builds your brain. Other plugins wire only what their skills read. If you load the repo root as a single plugin instead, the root `.mcp.json` carries the whole catalog. Use one path, not both. If a tool does not show up, install the plugin that wires it on its own.
+The `product-marketing-context` plugin wires the whole catalog, so installing it alone gives you every connector. Other plugins wire only what their skills read. If you load the repo root as a single plugin instead, the root `.mcp.json` carries the same catalog. Use one path, not both. If a tool does not show up, install the plugin that wires it on its own.
 
 ## Personal setup: nothing is connected for you
 
@@ -28,7 +28,7 @@ that account can see. No keys, tokens or passwords live in this repo.
 3. **Skills read; they do not write to your tools.** The few that post, such as a reply in the Slack thread where you tagged Claude, say so in their Outputs section. Anything a skill wants to change in your brain is shown as exact text and waits for your yes.
 4. **Check what is connected** with `/mcp`. Remove a server there when you stop using it.
 
-**For your IT or security reviewer:** no credentials live in this repo, every person signs in with their own account, the servers are listed in `connectors.json`, and each plugin wires only what its skills read. See [SECURITY.md](../SECURITY.md).
+**For your IT or security reviewer:** no credentials live in this repo, every person signs in with their own account, the servers are listed in `connectors.json`, and each plugin wires only what its skills read. See [SECURITY.md](../.github/SECURITY.md).
 
 ## What each plugin wires
 
@@ -53,7 +53,7 @@ Some connectors need extra access: Semrush needs an API plan,
 Gong usually needs an admin to enable it, Crunchbase needs a workspace seat, and Wispr Flow needs
 Notetaker and MCP access on your account. Salesforce, GitHub, Zendesk,
 Snowflake, Zoom, Salesloft, Clay and other tools with no public endpoint are
-connect-your-own or paste-only. The brain plugin (`product-marketing-context`) wires the nine connectors it reads from. Every other plugin wires only the tools its skills read. Install each plugin on its own to load its connectors (see Installation). To add or change a connector, edit `connectors.json` ([how](add-a-connector.md)). Sign-in steps: [docs/connect-your-tools.md](connect-your-tools.md). Competitor answers in a Slack thread: [docs/slack-setup.md](slack-setup.md). Category registry: [CONNECTORS.md](../CONNECTORS.md).
+connect-your-own or paste-only. The brain plugin (`product-marketing-context`) wires the whole catalog. Every other plugin wires only the tools its skills read. Install each plugin on its own to load its connectors (see Installation). To add or change a connector, edit `connectors.json` ([how](add-a-connector.md)). Sign-in steps: [docs/connect-your-tools.md](connect-your-tools.md). Competitor answers in a Slack thread: [docs/slack-setup.md](slack-setup.md). Category registry: [CONNECTORS.md](CONNECTORS.md).
 
 ## Tools
 

@@ -2,11 +2,7 @@
 
 **Product marketing that compounds.**
 
-### Product marketing your sales team can defend.
-
-One company brain; unproven claims get flagged.
-
-**Brief it once. Check the source. Hand it to sales.**
+One company brain; unproven claims get flagged. Brief it once. Check the source. Hand it to sales.
 
 **[Install ↓](#installation)** · [Try the example](docs/examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
 

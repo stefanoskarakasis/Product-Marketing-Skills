@@ -1,14 +1,12 @@
 # Product Marketing Skills for AI Agents
 
-**Product marketing that compounds.**
-
-One company brain; unproven claims get flagged. Brief it once. Check the source. Hand it to sales.
+**Product marketing that compounds. Your best work shouldn't live in one person's chat. Build the company brain once. Every skill reads it. Nothing changes without your yes.**
 
 **[Install ↓](#installation)** · [Try the example](docs/examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
 
 Free **product marketing skills for Claude** and other AI agents, built for B2B SaaS PMMs and GTM operators: positioning, **competitive intelligence**, battlecards from your CRM, calls or notes, **sales enablement**, discovery call prep and **go-to-market** launch plans. Every skill **starts from your company brain, not a blank chat.** Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
-**Your best work shouldn't live in one person's chat.** Build the brain once. Every skill reads it. Nothing changes without your yes.
+
 
 Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
 

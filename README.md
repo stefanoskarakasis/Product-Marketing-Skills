@@ -1,6 +1,6 @@
 # Product Marketing Skills for AI Agents
 
-**Product marketing that compounds. Your best work shouldn't live in one person's chat. Build the company brain once. Every skill reads it. Nothing changes without your yes.**
+**Product marketing that compounds.** Your best work shouldn't live in one person's chat. Build the company brain once. Every skill reads it. Nothing changes without your yes.
 
 **[Install ↓](#installation)** · [Try the example](docs/examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
 

@@ -2,7 +2,7 @@ name: Connectors sync
 
 # When connectors.json changes on main, rewrite every generated connector file
 # from it (the .mcp.json files, connector lists and tables), run the repo
-# checks, and commit the result as github-actions[bot].
+# checks, and commit the result under the owner's name.
 # You only ever edit connectors.json. See docs/add-a-connector.md.
 
 on:

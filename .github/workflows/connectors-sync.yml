@@ -41,8 +41,8 @@ jobs:
             echo "Nothing to commit."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Stefanos Karakasis"
+          git config user.email "stefanoskarakasis@gmail.com"
           git add -A
           git commit -m "Sync connector files from connectors.json"
           git push

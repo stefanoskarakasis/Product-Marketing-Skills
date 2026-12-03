@@ -1,6 +1,6 @@
 ---
 name: media-monitoring
-version: 1.3.0
+version: 1.3.1
 description: >
   Scheduled sweep of your 3 to 5 core competitors' public pages: what needs you this week with
   the fix drafted, and what the sweep could not see. Trigger on: "run the media monitoring",
@@ -12,7 +12,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Media Monitoring
@@ -34,7 +34,7 @@ Competitor news is only useful if it ends in a changed asset or a sent message. 
 
 ## Inputs
 
-- **Args:** None required. Optional: a mode (`setup`, `sweep`, `act`, `miss`, `review`, `status`, `handover`), a competitor to add or swap, pasted pages or text. A mode that is not named is `sweep` when a watchlist exists and `setup` when not. A scheduled run is `sweep` then `status`.
+- **Args:** None required. Optional: a mode (`setup`, `sweep`, `act`, `miss`, `review`, `status`, `doctor`, `handover`), a competitor to add or swap, pasted pages or text. A mode that is not named is `sweep` when a watchlist exists and `setup` when not. A scheduled run is `sweep` then `status`.
 - **Notation:** `Section N` means a brain section. Findings are `M-001…`, actions `A-001…`. A tier mark `S1` to `S4` is the source tier (see `references/triage.md`).
 - **Defaults:** Reader view VP Product Marketing. Cadence weekly sweep plus a monthly review. Roster from brain Section 3, confirmed once. Cap: 5 competitors, your own company, 3 category themes, 8 channels per competitor. Delivery: chat, plus Slack and a Doc when connected. A skipped answer is stated as an assumption.
 - **Context keys:** the brain (`/foundation/brain.md`, `gaps.md` append only), this skill's records in `/context/monitoring/` (`references/records.md`), the CI records in `/context/` (read; `battlecards/` written only on a go, as a new dated file; `briefings/` read only), `meta-patterns.md`, `skill-sessions.md`, and the `~~` connectors in `references/connectors.md`, or pasted material.

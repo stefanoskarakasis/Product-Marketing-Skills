@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: skill audit. Positioning skills no longer redirect when the brain is missing; GTM and execution skills name the same brain sections throughout; wrong or missing skill references corrected; contradictions in quality gates and steps removed.
+
 ## v1.23.0 — 2026-11-30
 
 **Already installed the Claude Code plugins?** Update to get the fix. Run `claude plugin marketplace update pmm-skills`, then `claude plugin update <plugin-name>@pmm-skills` for each plugin you have, and restart Claude Code.

@@ -1,6 +1,6 @@
 ---
 name: experiment-doc
-version: 2.7.0
+version: 2.7.1
 description: >
   Builds, audits and pressure-tests experiment briefs, approving only experiments that can
   reach statistical significance at realistic sample sizes. Use when you have a growth or
@@ -9,7 +9,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 # Experiment Doc Builder
 
@@ -178,7 +178,7 @@ You want to test something. I'll calculate the sample size needed and timeline r
 | Role + hypothesis clarified | Q1–Q3 answered | Yes |
 | Statistical significance explained | User understands sample size required | Yes |
 | Pressure-test completed | All risk questions answered | Yes |
-| Score ≥70 | All 5 categories meet thresholds | Yes |
+| Score ≥70 | Weighted total of the 5 categories is 70 or more | Yes |
 | Metric baseline present | Current value known | Yes |
 | Hypothesis causal | If X then Y because Z explicit | Yes |
 | Confounders named | Every confounder has mitigation | Yes |

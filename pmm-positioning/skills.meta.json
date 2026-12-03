@@ -1,38 +1,38 @@
 {
   "alternatives-map": {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   "brand-voice": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   "buyer-personas": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   "ideal-customer-profile": {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   "market-context": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   "message-house": {
     "version": "1.5.0",
@@ -49,17 +49,17 @@
     "last_updated": "2026-11-30"
   },
   "product-messaging-playbook": {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   },
   "proof-points": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "author": "Stefanos Karakasis",
     "context": "brain-dependent",
     "quality_gate": true,
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-03"
   }
 }

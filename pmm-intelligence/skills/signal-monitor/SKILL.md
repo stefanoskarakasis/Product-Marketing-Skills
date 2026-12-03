@@ -1,6 +1,6 @@
 ---
 name: signal-monitor
-version: 1.3.0
+version: 1.3.1
 description: >
   Turns signals you name into at most five sourced opportunities with one next move each.
   Trigger on: "what changed this week", "weekly opportunities", "signal monitor", "what should
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Signal Monitor
@@ -78,7 +78,7 @@ Run the Quality Gate before showing the list. Fix what the evidence allows; drop
 
 ### Step 7: Save and hand off
 
-Write the list to `/context/signals/YYYY-MM-DD.md` (never overwrite a file). If files cannot be written, show the file and say it was not saved. Offer, never perform: `alternatives-map` for an alternatives change, `positioning-messaging` for a messaging change, `pmm-okrs` for a goal change, `product-marketing-context` for a brain update. Name only skills from `.claude-plugin/next-skill-map.md`.
+Write the list to `/context/signals/YYYY-MM-DD.md` (never overwrite a file). If files cannot be written, show the file and say it was not saved. Offer, never perform: `alternatives-map` for an alternatives change, `positioning-messaging` for a messaging change, `pmm-okrs` for a goal change, `product-marketing-context` for a brain update. Use "After signal-monitor" in `product-marketing-context/.claude-plugin/next-skill-map.md` if installed; otherwise name only these skills.
 
 ### Step 8: Learning Close
 

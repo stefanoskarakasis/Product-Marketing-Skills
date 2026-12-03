@@ -1,6 +1,6 @@
 ---
 name: pmm-metrics
-version: 1.1.0
+version: 1.1.1
 description: >
   Defines a North Star Metric and 3-5 Input Metrics, then builds a capped 8-16 metric
   scorecard across Financial, Customer, Product & GTM, and Process & Growth, flagging
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # PMM Metrics
@@ -31,7 +31,7 @@ Every target and current value comes from the user — this skill doesn't
 invent numbers. If brain Section 2 (ICP/Beachhead) is loaded, it uses
 that to check whether a metric is a real leading indicator for the
 confirmed segment or just generic. Output is chat-only, disposable —
-the brain has no Metrics section to write to (all 6 existing sections
+the brain has no Metrics section to write to (all 8 existing sections
 are claimed), same treatment `experiment-ideas` (pmm-growth) gives its
 output.
 

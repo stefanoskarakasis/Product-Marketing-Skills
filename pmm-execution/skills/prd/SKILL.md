@@ -1,6 +1,6 @@
 ---
 name: prd
-version: 2.8.0
+version: 2.8.1
 description: >
   Co-writes a full Product Requirements Document with an embedded Solution Story, anchored
   in your brain's positioning and ICP. Use when a PM or PMM needs a PRD, a standalone
@@ -9,7 +9,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # PRD — Skill
@@ -46,7 +46,7 @@ Guides Product Managers and Product Marketing Managers to co-create complete Pro
 ## Trigger
 
 - **When:** User mentions PRD, product requirements, solution story, feature spec, GTM brief, launch plan, product brief, user stories, feature rollout, announcement level, or asks for help structuring a product document.
-- **Not for:** Strategic planning (use `go-to-market-strategy`), OKR design (use `pmm-okrs`), competitive analysis (no dedicated skill yet).
+- **Not for:** Strategic planning (use `go-to-market-strategy`), OKR design (use `pmm-okrs`), competitive analysis (use `competitor-deep-dive`, pmm-competitive-intelligence).
 - **Example prompts:**
   - "Write a PRD for our new dashboard feature"
   - "Help me structure this product initiative"
@@ -420,7 +420,7 @@ session, still write the row with `pattern: none`.
 
 - **Strategic planning** — use `go-to-market-strategy`
 - **OKR design** — use `pmm-okrs`
-- **Competitive analysis** — no dedicated skill yet
+- **Competitive analysis** — use `competitor-deep-dive` (pmm-competitive-intelligence)
 - **Launch messaging** — use `gaccs-brief` after PRD is locked
 - **Positioning** — use `positioning-messaging` if core positioning undefined
 

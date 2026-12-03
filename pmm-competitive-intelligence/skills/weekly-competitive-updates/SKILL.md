@@ -1,6 +1,6 @@
 ---
 name: weekly-competitive-updates
-version: 1.2.0
+version: 1.2.1
 description: >
   Weekly C-suite competitor update from public sources only: last 7 days, dated and linked,
   threat board and 30-day watchlist. Triggers: "run the weekly competitive updates", "weekly
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Weekly Competitive Updates
@@ -171,7 +171,7 @@ Runs after the update is built, before delivery. Surface failures before deliver
 
 | Check | Pass = |
 |---|---|
-| Window held | Every item is dated `DD Mon` inside the 7-day window; undated items are ⚠️ or out |
+| Window held | Every item is dated `DD Mon` inside the window set in Defaults; undated items are ⚠️ or out |
 | No news, no report | No competitor without an item appears; none outside the setup list |
 | Sources inline | Every claim has a link retrieved this run; a carried watchlist item without one says ⚠️ "link pending" and still passes |
 | Fact and interpretation | Each takeaway has separate Fact and Interpretation lines; interpretation never sits in a Fact line |

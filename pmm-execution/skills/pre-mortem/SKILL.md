@@ -1,6 +1,6 @@
 ---
 name: pre-mortem
-version: 3.2.0
+version: 3.2.1
 description: >
   Runs a cross-functional pre-mortem on a strategic initiative (product launch, pricing
   change, GTM pivot, new market entry, feature rollout) and surfaces the Tigers, the
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Pre-Mortem — Skill
@@ -90,7 +90,7 @@ The skill runs in 7 steps:
 ### Step 0 — Pre-Flight: Load Context & Surface Guardrails
 
 Before intake, load:
-- **Brain context** (Sections 2, 3, 5): ICP, positioning, revenue levers — you'll reference these during risk generation
+- **Brain context** (Sections 2, 3, 8): ICP, positioning, approvals and prohibited claims — you'll reference these during risk generation
 - **Guardrails** from `/context/meta-patterns.md`, if that file exists in the user's workspace: if a pattern has actually fired 2+ times in prior pre-mortems logged there, surface it now
 
 **Surface guardrails like this:**

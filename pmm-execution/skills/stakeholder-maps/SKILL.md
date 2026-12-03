@@ -1,6 +1,6 @@
 ---
 name: stakeholder-maps
-version: 3.3.0
+version: 3.3.1
 description: >
   Builds a political map, not an org chart, showing who can kill your launch, who
   champions it and what to say to each stakeholder, with a Power × Interest grid, conflict
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Stakeholder-Maps — Skill
@@ -23,7 +23,7 @@ Stakeholder maps built in a vacuum are a waste of time. This skill builds a map 
 
 The skill runs in 7 steps:
 
-**Step 0** — Load brain context (ICP, positioning, GTM motion) and guardrails from `/context/meta-patterns.md` if it exists (e.g., "product launches without Sales Manage Closely engagement fail 80% of the time" — an example pattern shape, not a claim this skill has already observed).
+**Step 0** — Load brain context (ICP, positioning, stakeholders and approvals) and guardrails from `/context/meta-patterns.md` if it exists (e.g., "product launches without Sales Manage Closely engagement fail 80% of the time" — an example pattern shape, not a claim this skill has already observed).
 
 **Step 1** — Intake: Initiative description, success definition, timeline, and current champions/blockers.
 
@@ -93,7 +93,7 @@ The skill runs in 7 steps:
 ### Step 0 — Pre-Flight: Load Context & Surface Guardrails
 
 Before intake, load:
-- **Brain context** (Sections 2, 3, 5): ICP, positioning, GTM motion — these shape which stakeholders matter and what power they hold
+- **Brain context** (Sections 2, 3, 8): ICP, positioning, stakeholders and approvals — these shape which stakeholders matter and what power they hold
 - **Guardrails** from `/context/meta-patterns.md`, if that file exists in the user's workspace: if a pattern has actually fired 2+ times in prior sessions the user has logged there, surface it now
 
 **Surface guardrails like this:**
@@ -311,7 +311,7 @@ happened this session, still write the row with `pattern: none`.
 | Markdown diagnostic | Rendered with role analysis for Manage Closely stakeholders |
 | Sprint Cards | Five fields per stakeholder, no exceptions |
 | Watch For signals | Every Manage Closely card has behavioral signal + immediate action |
-| Brain context | Map cross-referenced with ICP, GTM motion, positioning |
+| Brain context | Map cross-referenced with ICP, positioning, stakeholders and approvals |
 | Learning Close ran | `/context/skill-sessions.md` has a new row for this session |
 
 ---

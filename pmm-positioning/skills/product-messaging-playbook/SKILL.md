@@ -316,7 +316,7 @@ approval.
 | Targets labeled correctly | Every forward-looking number carries `[TARGET — not yet measured]`, never presented as Section 6 evidence | Zero conflated targets/proof |
 | Comparative section gated | Section 3 built only when a competitor was explicitly named | Skipped when none named |
 | Proof filtered | No `[NEEDS PROOF]`/`[NEEDS APPROVAL]` Section 6 entry ships as clean proof | Zero flagged entries in Story/Sales Enablement |
-| Objection handling sourced | Traces to Section 6 Forbidden Claims or a pasted SALES-ENABLEMENT output | No freehand objection scripts |
+| Objection handling sourced | Traces to Section 3 `objections`, Section 6 Forbidden Claims or a pasted SALES-ENABLEMENT output | No freehand objection scripts |
 | Missing-field list complete | "Still needed / not yet measurable" accounts for every flagged field | Counts match |
 | Single deliverable | One document, four sections (or three if no competitor named) | Not fragmented |
 | Learning Close logged | `/context/skill-sessions.md` has a new `type: execution` row for this session | Yes |

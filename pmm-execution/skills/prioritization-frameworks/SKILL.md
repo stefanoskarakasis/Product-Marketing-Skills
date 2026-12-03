@@ -1,6 +1,6 @@
 ---
 name: prioritization-frameworks
-version: 3.2.0
+version: 3.2.1
 description: >
   Selects and applies one of 9 prioritization frameworks (Opportunity Score, ICE, RICE,
   Eisenhower, Impact vs Effort, Risk vs Reward, Kano, Weighted Decision Matrix, MoSCoW)
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Prioritization-Frameworks — Skill
@@ -123,7 +123,7 @@ Based on intake, recommend the right framework. Here's the selection logic:
 | Building a case for leadership | RICE | Separates Reach from Impact; forces addressable segment clarity |
 | New market entry or pricing risk | Risk vs Reward + Confidence | High uncertainty demands explicit Risk mapping |
 | Workshop with cross-functional group | Impact vs Effort first, then RICE | Rapid rough sort, then rigorous scoring |
-| Launch messaging hierarchy | Kano → feed to value-prop-statements | Must-be vs Attractive vs Delighter |
+| Launch messaging hierarchy | Kano → feed to positioning-messaging | Must-be vs Attractive vs Delighter |
 | Multi-criteria with competing stakeholders | Weighted Decision Matrix | Legitimizes competing priorities; outputs tier-adjacent |
 | Scoping deliverables within a tier | MoSCoW | Must-Have / Should-Have / Could-Have |
 | Personal launch sprint workload | Eisenhower | Urgency vs Importance; not a strategic framework |

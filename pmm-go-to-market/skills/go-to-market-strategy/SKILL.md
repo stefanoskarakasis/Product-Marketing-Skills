@@ -1,6 +1,6 @@
 ---
 name: go-to-market-strategy
-version: 3.3.0
+version: 3.3.1
 description: >
   Assigns a launch tier (T1–T4) using a four-signal framework and generates a complete GTM
   brief with positioning angles, channel strategy, success metrics and competitive
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Go-to-Market-Strategy
@@ -233,8 +233,6 @@ default every launch to the T1 playbook:
 `[NEEDS APPROVAL]`: flag, and route to `proof-points` (Add mode to source a new
 claim, Verify mode to check one already in hand) rather than shipping the brief with an unconfirmed claim.]
 
-⚠️ [If missing proof points: flag]
-
 ### Timeline
 | Week | Milestone | Owner |
 |---|---|---|
@@ -297,7 +295,7 @@ happened this session, still write the row with `pattern: none`.
 ## Verification
 
 - Guardrails checked at Step 0 if `/context/meta-patterns.md` exists.
-- Brain blocked and directed to `product-marketing-context` if ICP is missing — never generated on assumption alone.
+- Brain blocked and directed to `beachhead-segment` if ICP is missing — never generated on assumption alone.
 - All four tier signals reasoned through before a tier is assigned (Step 3).
 - Tier stated with a one-sentence, signal-grounded rationale — not "it feels big."
 - Full 7-section brief generated only after the tier is assigned.

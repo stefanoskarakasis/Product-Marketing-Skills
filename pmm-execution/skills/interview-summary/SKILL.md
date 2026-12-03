@@ -1,6 +1,6 @@
 ---
 name: interview-summary
-version: 2.6.0
+version: 2.6.1
 description: >
   Turns raw customer interview transcripts into structured discovery outputs anchored in JTBD
   theory, with signal-level pattern detection and confidence scoring. Trigger on: "summarize
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 # interview-summary — Customer Discovery Synthesis Engine
 
@@ -33,7 +33,7 @@ Built on JTBD theory. Sharpened for B2B product and GTM contexts.
   - **interview-summary** is not for analyzing *your own* positioning or messaging in isolation.
     If you need to check whether your messaging lands with buyers, route to `positioning-messaging` or `gaccs-brief`.
   - **interview-summary** is not for building buyer personas from scratch without interviews.
-    No dedicated persona-building skill exists yet; this skill synthesizes existing transcript data only.
+    Use `buyer-personas` (pmm-positioning); this skill synthesizes existing transcript data only.
 - **Example prompts:**
   - "Summarize this customer discovery call and flag which Jobs matter most"
   - "I have a win/loss interview — help me extract what we lost and why"
@@ -149,7 +149,7 @@ Write this row directly — do not ask the user for permission. This is a separa
 ---
 ## Do Not Use For
 - **Transcription** — use Otter.ai, Fireflies, or Rev. This skill synthesizes, not transcribes.
-- **Building personas from scratch** — no dedicated skill exists yet. This skill processes existing interviews.
+- **Building personas from scratch** — use `buyer-personas` (pmm-positioning). This skill processes existing interviews.
 - **Analyzing your own positioning in isolation** — use `positioning-messaging` or `gaccs-brief`.
   Route: `positioning-messaging` for positioning audit, `gaccs-brief` for campaign messaging.
 ---
@@ -187,7 +187,7 @@ Write this row directly — do not ask the user for permission. This is a separa
 ````markdown
 ---
 # Interview Summary
-interview-summary v2.3.0
+interview-summary
 ---
 ## 📋 Metadata
 **Date:** [Date and time]

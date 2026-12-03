@@ -1,6 +1,6 @@
 ---
 name: meta-synthesis
-version: 3.5.0
+version: 3.5.1
 description: >
   Finds patterns across skill sessions and proposes guardrails and brain updates; weekly mode
   shows adoption. Trigger on: "run meta-synthesis", "what patterns are emerging", "detect
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # meta-synthesis — Skill
@@ -39,7 +39,7 @@ The skill runs in 5 steps:
 ## Trigger
 
 - **When:** Detecting patterns across 2+ prior sessions logged by other skills, and turning confirmed patterns into guardrails or brain updates.
-- **Not for:** Real-time feedback during a session — execution skills already check `/context/meta-patterns.md` at their own Step 0. Auditing a single skill's output quality → use `meta-review`. One-off pattern lookups — this skill's value is in running it repeatedly.
+- **Not for:** Real-time feedback during a session — execution skills already check `/context/meta-patterns.md` at their own Step 0. Auditing a single skill's output quality → use `meta-verify`. One-off pattern lookups — this skill's value is in running it repeatedly.
 - **Example prompts:**
   - "run meta-synthesis"
   - "what patterns are emerging"
@@ -220,5 +220,5 @@ Close by telling the user plainly what changed: how many guardrails are now live
 ## Do Not Use For
 
 - **Real-time feedback during a session** — execution skills already check `/context/meta-patterns.md` at their own Step 0
-- **Auditing a single skill's output quality** — use `meta-review`
+- **Auditing a single skill's output quality** — use `meta-verify`
 - **One-off pattern lookups** — this skill's value is in running it repeatedly, not as a single query tool

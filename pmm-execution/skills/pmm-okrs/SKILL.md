@@ -1,6 +1,6 @@
 ---
 name: pmm-okrs
-version: 2.7.0
+version: 2.7.1
 description: >
   Builds an export-ready quarterly OKR set for PMM leaders and individual PMMs. Trigger on:
   "help me set our OKRs", "are my KRs measurable", "build a scorecard", "stress-test this KR",
@@ -9,7 +9,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # pmm-okrs
@@ -76,7 +76,7 @@ Before starting, check `/foundation/brain.md`.
 1. Run intake (or infer from pasted context).
 2. If the user has prior-quarter OKR results to share, ask for them to calibrate confidence.
 3. Generate three OKR options.
-4. Run independent evaluation pass (Block 3) on all three.
+4. Run independent evaluation pass (Block 2) on all three.
 5. Present with Quality Gate results inline.
 ### Step 2 — `/review`
 1. Accept pasted OKRs.
@@ -137,7 +137,7 @@ session, still write the row with `pattern: none`.
 - Guardrails checked before intake, if `/context/meta-patterns.md` exists.
 - All `/build` output contains three OKR options unless user explicitly requests fewer.
 - Every option includes Quality Gate results (five binary checks) before delivery.
-- No output delivered before the independent evaluation pass (Block 3) has run.
+- No output delivered before the independent evaluation pass (Block 2) has run.
 - Adversarial callouts surface inline before delivery, never post-delivery.
 - `/exec` output produced only from finalised OKRs, not from draft options.
 - Scorecard Weight confirmed at 100% before delivery.

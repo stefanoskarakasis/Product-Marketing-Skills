@@ -1,6 +1,6 @@
 ---
 name: competitive-profile
-version: 1.6.0
+version: 1.6.1
 description: >
   Keeps dated, sourced profiles of your five key competitors, refreshes stale lines and answers
   team competitor questions from your CI records. Trigger on: "who are my key competitors", "set
@@ -13,7 +13,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Competitive Profile
@@ -138,7 +138,7 @@ Propose a write only if the run produced something Section 3 lacks: the roster, 
 
 ### Step 12: Propose the Schedule
 
-Every completed interactive run except an `ask` ends here. Ask once: "Schedule this? Weekly refresh of stale lines, a quarterly roster check." Create the task if a scheduling tool exists, otherwise show the prompt in `references/profile-format.md`; it must name the brain folder and sources and state that the run saves records and never changes the brain. If declined, do not ask again this session.
+Offer this in every completed interactive run except an `ask`. Ask once: "Schedule this? Weekly refresh of stale lines, a quarterly roster check." Create the task if a scheduling tool exists, otherwise show the prompt in `references/profile-format.md`; it must name the brain folder and sources and state that the run saves records and never changes the brain. If declined, do not ask again this session.
 
 ### Step 13: Hand Off
 

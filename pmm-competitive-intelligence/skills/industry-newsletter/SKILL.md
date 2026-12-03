@@ -1,6 +1,6 @@
 ---
 name: industry-newsletter
-version: 1.3.0
+version: 1.3.1
 description: >
   Builds the weekly industry newsletter for GTM leaders: competitor and industry changes,
   pricing watch and role-owned actions, confirmed by public pages. Triggers: "write this week's
@@ -13,7 +13,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Industry Newsletter
@@ -47,7 +47,7 @@ The `~~` connectors this skill reads and what each feeds are in `references/conn
 
 ## Pre-flight
 
-- **Route check (first).** If the request names no category or audience and is generic ("newsletter", "market update", "competitive newsletter"), ask one question before loading anything: "Is this the weekly industry newsletter for GTM leaders, or the roster brief with a euro decision for the CEO or board?" If it is a single-competitor question, a seller card, a long write-up or a weekly opportunities list, name the matching skill from Do Not Use For in one line and ask whether to continue here. Never build an issue from a generic phrase.
+- **Route check (first).** If the request names no category or audience and is generic ("newsletter", "market update", "competitive newsletter"), ask one question before loading anything: "Is this the weekly industry newsletter for GTM leaders, or the roster brief with a euro decision for the CEO or board?" If it is a single-competitor question, a seller card, a long write-up or a weekly opportunities list, name the matching skill from Trigger "Not for" in one line and ask whether to continue here. Never build an issue from a generic phrase.
 - Load `/foundation/brain.md`: Sections 3, 6 and 8 first, then 1, 2, 4, 7. Meta-patterns, personal context, Quick-Brain when the brain is absent, freshness windows and gap capture (one question at most) are in `references/preflight-details.md`; read it now.
 - **Constraints first:** read Section 8 `prohibited` and `approvals`, and Section 6 `forbidden_claims`. If naming a competitor in a forwardable document is prohibited, stop and show the entry; do not build around it.
 

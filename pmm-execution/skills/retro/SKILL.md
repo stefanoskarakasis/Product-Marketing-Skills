@@ -1,6 +1,6 @@
 ---
 name: retro
-version: 1.5.0
+version: 1.5.1
 description: >
   Facilitates a structured GTM retrospective for cross-functional squads, anchored to OKRs
   and launch outcomes, that ends in root causes and decisions rather than venting. Use for
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # retro — GTM Retrospective Engine for PMMs
@@ -25,7 +25,7 @@ decisions. Not a feelings circle. A diagnostic system.
 ## Trigger
 
 - **When:** Post-launch review, GTM cycle debrief, sprint retrospective with a PMM lens, or any cross-functional session where decisions are needed, not just discussion.
-- **Not for:** Pre-launch risk analysis → use `pre-mortem`. OKR setting for the next quarter → use `pmm-okrs`. Campaign briefing after a retro surfaces a messaging gap → use `gaccs-brief`. Competitive root cause analysis → no dedicated skill yet.
+- **Not for:** Pre-launch risk analysis → use `pre-mortem`. OKR setting for the next quarter → use `pmm-okrs`. Campaign briefing after a retro surfaces a messaging gap → use `gaccs-brief`. Competitive root cause analysis → `competitor-deep-dive` (pmm-competitive-intelligence).
 - **Example prompts:**
   - "Run a retro on our Q2 product launch"
   - "We missed our pipeline KR — let's debrief"
@@ -40,7 +40,7 @@ decisions. Not a feelings circle. A diagnostic system.
 - **Args:** Cycle name or launch name (required). Free format — one sentence minimum.
 - **Defaults:** If no cycle named, run intake before proceeding. Never generate a retro output without a named cycle and at least one OKR to anchor to.
 - **Context keys:**
-  - `/foundation/brain.md` — optional but recommended. Load Section 2 (ICP), Section 3 (Alternatives & Positioning) and Section 7 (Strategy: priorities, launches with tier, quarterly goals) silently if present.
+  - `/foundation/brain.md` — optional but recommended. Load Sections 2 (ICP), 3 (Alternatives & Positioning), 5 (Market Context), 6 (Proof Points) and 7 (Strategy: priorities, launches with tier, quarterly goals) silently if present.
   - `/context/meta-patterns.md` — optional; recurring patterns the user has logged from all skills.
 
 ---
@@ -68,6 +68,7 @@ Before anything else, check `/foundation/brain.md`.
 - Section 3 (Alternatives & Positioning) → was the positioning coherent with this launch? Source of truth for diagnosis.
 - Section 5 (Market Context) → which market forces was this initiative riding on? Root causes shift by context.
 - Section 6 (Proof Points Registry) → what proof was this launch meant to generate or rely on?
+- Section 7 (Strategy) → which priorities, launch tier and quarterly goals applied
 
 **Confidence awareness:** If Section 3 (Alternatives & Positioning) or Section 2 (ICP Definition) is 🔴 Placeholder, flag before proceeding:
 > "⚠️ Positioning is marked Placeholder in your brain. This retro may surface

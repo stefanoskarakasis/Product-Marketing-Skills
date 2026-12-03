@@ -53,9 +53,8 @@ confirmation).
   inevitable rather than opportunistic.
 
 - **Not for:** Positioning statement or messaging hierarchy itself → use
-  `positioning-messaging`. Competitive alternatives mapping → that's
-  brain Section 3, handled within `product-marketing-context` or this
-  skill's own Step 0 load, not rebuilt here. Full ICP or buying-committee
+  `positioning-messaging`. Competitive alternatives mapping →
+  `alternatives-map`; this skill only reads brain Section 3. Full ICP or buying-committee
   work → `ideal-customer-profile` or `buyer-personas`.
 
 - **Example prompts:**

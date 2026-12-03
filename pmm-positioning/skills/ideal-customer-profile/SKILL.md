@@ -112,9 +112,7 @@ Needs.
 
 Load brain Section 2 as it exists and any fired guardrails.
 
-**Gate check:** brain absent → surface: *"Brain not found. Run
-`product-marketing-context` first — even a thin Section 2 gives this
-skill something real to build on."*
+**Gate check:** brain absent → continue. Do not redirect; follow Pre-flight.
 
 ### Step 1 — Gather and Segment by Value
 

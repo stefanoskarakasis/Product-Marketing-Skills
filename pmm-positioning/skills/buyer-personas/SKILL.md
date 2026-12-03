@@ -131,7 +131,7 @@ If nothing is provided, ask in one message — not one question at a time:
 > 5. Who else shows up during procurement or a security review?"
 
 Don't proceed until at least questions 1, 3, and 4 are answered — a
-committee map without knowing who kills and who champions deals is a org
+committee map without knowing who kills and who champions deals is an org
 chart, not a buying map.
 
 ### Step 2 — Map the Committee
@@ -239,7 +239,6 @@ Before handing off, state explicitly:
 
 ### Step 5 — Learning Close
 
-End every completed session by appending one row to
 End every completed session by appending one entry to
 `/context/skill-sessions.md`, in the format defined in
 `product-marketing-context/.claude-plugin/skill-sessions-format.md`

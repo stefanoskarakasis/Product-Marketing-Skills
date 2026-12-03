@@ -119,9 +119,7 @@ place, the same Proof Points Registry `message-house` and
 Load brain Section 6 as it currently exists, and Section 1 for product-name
 context only.
 
-**Gate check:** brain absent → surface: *"Brain not found. Run
-`product-marketing-context` first — even a thin Section 6 gives this skill
-something real to work from."*
+**Gate check:** brain absent → continue. Do not redirect; follow Pre-flight.
 
 ### Step 1 — Classify the Request
 

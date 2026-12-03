@@ -1,6 +1,6 @@
 ---
 name: writing-assistant
-version: 2.7.0
+version: 2.7.1
 description: >
   Rewrites, sharpens and drafts B2B writing in the writer's real voice: Slack messages, emails,
   memos, PRDs, decks, plus marketing content (blog, landing page, press release, case study,
@@ -11,7 +11,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: false
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 conversation_starters:
   - "Write a blog post about our new feature"
   - "Draft landing page copy for this offer"
@@ -361,6 +361,6 @@ surfaced a pattern worth keeping — never mid-task, only at natural close.
 
 ## Outputs
 
-- **Files written:** None. Shown in chat; saved only where the user says.
+- **Files written:** `knowledge/` notes only (Learning Mode). Work stays in chat.
 - **Chat output format:** Rewrite: a sendable rewrite plus only what blocks it. Draft: a complete Version 1 and a fill-in list. Behavioral review: where it falls flat, an approaches table, 2 or 3 "start here" fixes. Marketing content: the draft, notes on voice, assumptions and placeholders, one question. Audit: patterns quoted with short fixes, no rewrite.
 - **External side effects:** None.

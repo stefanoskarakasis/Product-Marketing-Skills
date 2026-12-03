@@ -49,10 +49,9 @@ then run the one-sentence voice test against both.
   or auditing copy that's drifted off-brand.
 
 - **Not for:** Positioning statement or messaging hierarchy itself → use
-  `positioning-messaging`. Writing the actual copy → no dedicated
-  drafting skill exists yet in this repo; produce copy within
-  `positioning-messaging`'s own output modes, using this skill's voice
-  guide as input. Buying-committee mapping → `buyer-personas`, run first
+  `positioning-messaging`. Writing the actual copy →
+  `writing-assistant` (pmm-toolkit), using this skill's voice guide as
+  input. Buying-committee mapping → `buyer-personas`, run first
   if tone-by-persona needs real committee data instead of guessed roles.
 
 - **Example prompts:**

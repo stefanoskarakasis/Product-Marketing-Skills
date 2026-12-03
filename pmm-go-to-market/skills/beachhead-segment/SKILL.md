@@ -1,6 +1,6 @@
 ---
 name: beachhead-segment
-version: 3.1.0
+version: 3.1.1
 description: >
   Scores candidate segments on Burning Pain, Willingness to Pay, Winnability and Referral
   Potential, with blocking gates, to pick your highest-priority beachhead. Use when
@@ -10,7 +10,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-03
 ---
 
 # Beachhead-Segment — Skill
@@ -71,7 +71,7 @@ numbering above now match the body exactly: 7 steps, numbered 0–6.
   - `/context/meta-patterns.md` — optional; recurring patterns the user has logged from prior beachhead decisions.
   - **Brain contract:** Reads Sections 2, 3, 6. Writes Section 2 — the confirmed beachhead, expansion pathway, and scores (Step 5), only after explicit user confirmation. Never writes to any other section. If Section 6 entries relevant to ROI evidence are still `[NEEDS PROOF]`, route to `proof-points` rather than treating them as usable.
 
----Cross-reference brain
+---
 
 ## Connectors (Optional)
 
@@ -99,7 +99,7 @@ numbering above now match the body exactly: 7 steps, numbered 0–6.
 ### Step 0 — Pre-Flight: Load Context & Surface Guardrails
 
 Before intake, load:
-- **Brain context** (Sections 2, 3, 4, 5): ICP, positioning, competitive landscape, proof points — these anchor all four-dimension scoring
+- **Brain context** (Sections 2, 3, 6): ICP, alternatives & positioning, proof points — these anchor all four-dimension scoring
 - **Guardrails** from `/context/meta-patterns.md`, if that file exists in the user's workspace: if a pattern has actually fired 2+ times in prior beachhead decisions logged there, surface it now
 
 **Surface guardrails like this:**

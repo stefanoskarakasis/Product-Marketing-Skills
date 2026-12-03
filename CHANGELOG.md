@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Fixed: skill audit. Positioning skills no longer redirect when the brain is missing; GTM and execution skills name the same brain sections throughout; wrong or missing skill references corrected; contradictions in quality gates and steps removed. Audit and fixes drafted with Claude.
+- Fixed: skill audit. Positioning skills no longer redirect when the brain is missing; GTM and execution skills name the same brain sections throughout; wrong or missing skill references corrected; contradictions in quality gates and steps removed. Audit and fixes made with Claude.
 
 ## v1.23.0 — 2026-11-30
 

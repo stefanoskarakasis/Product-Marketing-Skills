@@ -2,6 +2,18 @@
 
 **Product marketing that compounds.** Your best work shouldn't live in one person's chat. Build the company brain once. Every skill reads it. Nothing changes without your yes.
 
+Free **product marketing skills for Claude** and other AI agents, built for B2B SaaS PMMs and GTM operators: positioning, **competitive intelligence**, battlecards from your CRM, calls or notes, **sales enablement**, discovery call prep and **go-to-market** launch plans. Every skill **starts from your company brain, not a blank chat.** Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
+
+Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
+
+New to the terminal? Read the [Quick start](docs/QUICK-START.md).
+
+Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills ask before writing to any tool.
+
+**Contributions welcome!** Improved a skill or built a new one? [Open a PR](#contributing).
+
+Run into a problem or have a question? [Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues).
+
 ## Contents
 
 - [Installation](#installation)
@@ -13,20 +25,6 @@
 - [Connectors](#connectors-optional)
 - [Contributing](#contributing)
 - [Try the example](docs/examples/)
-
-Free **product marketing skills for Claude** and other AI agents, built for B2B SaaS PMMs and GTM operators: positioning, **competitive intelligence**, battlecards from your CRM, calls or notes, **sales enablement**, discovery call prep and **go-to-market** launch plans. Every skill **starts from your company brain, not a blank chat.** Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
-
-
-
-Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
-
-New to the terminal? Read the [Quick start](docs/QUICK-START.md).
-
-Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills ask before writing to any tool.
-
-**Contributions welcome!** Improved a skill or built a new one? [Open a PR](#contributing).
-
-Run into a problem or have a question? [Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues).
 
 ---
 

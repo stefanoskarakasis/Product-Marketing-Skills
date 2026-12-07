@@ -1,5 +1,5 @@
 ---
-description: Build or audit positioning statements, messaging, and related output
+description: Write or audit positioning and messaging
 ---
 
 # /pmm-positioning:write-positioning -- Positioning & Messaging

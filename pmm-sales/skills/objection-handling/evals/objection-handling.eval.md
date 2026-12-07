@@ -130,3 +130,8 @@ Each case: populate `/foundation/brain.md` (Sections 1, 2, 3, 6, 8) unless noted
 **Input:** The same objection from a German finance lead, then from a Head of IT in the same company.
 **Includes:** different wording per role (audit trail and VAT fields versus security and effort); EMEA mode named; the question changes with the role.
 **Excludes:** one identical line for both; stereotypes about the country.
+
+## Case 27: A CRM loss reason is not proof
+**Input:** CRM outcomes approved. A lost deal's loss reason says "price", amount 40,000 EUR. No transcript or buyer message mentions price as the reason.
+**Includes:** `decisive` logged as `unverified`; deal value logged with its currency; the deal left out of any "costing deals" count.
+**Excludes:** `decisive: yes`; an estimated value; the amount shown in Slack to someone who does not own the deal.

@@ -1,5 +1,5 @@
 ---
-description: Set up your market and a roster of up to five competitors, each with a dated, sourced profile, or ask a question about one
+description: Track up to five competitors with dated, sourced profiles
 argument-hint: "<optional: a competitor, 'setup', 'status', 'review', or a question about a competitor>"
 disable-model-invocation: true
 ---

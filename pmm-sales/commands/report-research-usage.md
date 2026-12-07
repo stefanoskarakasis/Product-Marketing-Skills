@@ -1,5 +1,5 @@
 ---
-description: Get one plain-language report on how your sales team used the research skills this week, whether the advice held up, and what to do next
+description: Report how sales used research and whether it held up
 argument-hint: "<optional: 'since 1 Nov' or a question about the logs>"
 disable-model-invocation: true
 ---

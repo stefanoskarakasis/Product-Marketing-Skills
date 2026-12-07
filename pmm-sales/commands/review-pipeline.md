@@ -1,5 +1,5 @@
 ---
-description: "Get the state of your open pipeline or your team's: what changed, the deals that need a move this week, the CRM fields to fix and a draft DM for each missing field, from your CRM or a CSV"
+description: See which open deals need a move this week
 argument-hint: "<optional: 'team', 'hygiene', 'forecast', 'since 16 Nov', or a question about the pipeline>"
 disable-model-invocation: true
 ---

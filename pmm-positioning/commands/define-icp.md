@@ -1,5 +1,5 @@
 ---
-description: Build, enrich, or audit your ICP — trigger events, buyer map, JTBD, disqualifiers
+description: Build or audit your ICP from research and deal evidence
 ---
 
 # /pmm-positioning:define-icp -- Ideal Customer Profile

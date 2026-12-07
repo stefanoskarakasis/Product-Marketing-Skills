@@ -1,5 +1,5 @@
 ---
-description: Assign a launch tier and generate a complete GTM strategy brief
+description: Tier a launch and draft the go-to-market brief
 argument-hint: "<launch, feature, or initiative name>"
 disable-model-invocation: true
 ---

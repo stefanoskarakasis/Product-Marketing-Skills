@@ -1,5 +1,5 @@
 ---
-description: Paste a discovery call you already ran and get it scored across the seven stages, replayed and coached, in Slack or anywhere else
+description: Score a call you ran and get your next moves
 argument-hint: "<a pasted transcript, a file, or 'my call with Tidewell'; optional buyer title and call number>"
 disable-model-invocation: true
 ---

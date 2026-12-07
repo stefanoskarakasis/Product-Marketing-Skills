@@ -1,5 +1,5 @@
 ---
-description: Build a "you vs a named rival" or "best alternatives to X" page from your brain and competitor records, with a sourced claims ledger behind every row
+description: Brief a versus or alternatives page with sourced claims
 argument-hint: "<page type and rival, e.g. vs Northgate AP, alternatives to Paystream, switch from Brightfold, or refresh>"
 disable-model-invocation: true
 ---

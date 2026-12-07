@@ -1,5 +1,5 @@
 ---
-description: Get the current state of one customer account from your connected tools, checked against your brain, in Slack or anywhere else
+description: Get the current state of one customer account
 argument-hint: "<customer name or domain, plus anything you want to know: 'before the renewal', 'what changed', 'is it at risk'>"
 disable-model-invocation: true
 ---

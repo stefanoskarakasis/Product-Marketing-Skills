@@ -1,5 +1,5 @@
 ---
-description: Build or update your GTM brain — product context, ICP, positioning, voice, market context, and proof points
+description: Build or update your company brain from your site, pricing page or notes
 argument-hint: "[optional: section name to jump to, e.g. 'ICP']"
 disable-model-invocation: true
 ---

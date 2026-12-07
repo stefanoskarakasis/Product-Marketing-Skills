@@ -1,5 +1,5 @@
 ---
-description: Tell your brain how you like to work (format, length, detail), kept apart from company facts
+description: Set how you like to work, kept apart from company facts
 disable-model-invocation: true
 ---
 

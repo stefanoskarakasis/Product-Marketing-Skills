@@ -1,5 +1,5 @@
 ---
-description: Review one open deal or debrief a transcript, from your calls, CRM and email, checked against your brain, in Slack or anywhere else
+description: Find what could kill a deal and the next step
 argument-hint: "<deal or account, plus what you want: 'is it real', 'what changed', or a pasted transcript>"
 disable-model-invocation: true
 ---

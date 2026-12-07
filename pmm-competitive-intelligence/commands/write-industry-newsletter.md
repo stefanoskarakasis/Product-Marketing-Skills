@@ -1,5 +1,5 @@
 ---
-description: Build the weekly industry newsletter on your competitors and industry for GTM leaders, formatted for Google Doc, email or Slack
+description: Write the weekly industry newsletter for GTM leaders
 argument-hint: "<category and regions, plus the platform, e.g. fintech EMEA, Slack>"
 disable-model-invocation: true
 ---

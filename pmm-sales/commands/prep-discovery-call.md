@@ -1,5 +1,5 @@
 ---
-description: "Get a point of view and a 7-stage call plan for a discovery call: give it the prospect company and the title of who you are meeting, in Slack or anywhere else"
+description: Plan a discovery call from the company and buyer title
 argument-hint: "<prospect company and buyer title, plus optional minutes or notes: 'VP Finance at Tidewell Foods, 30 min', 'next call with Tidewell', or a pasted transcript>"
 disable-model-invocation: true
 ---

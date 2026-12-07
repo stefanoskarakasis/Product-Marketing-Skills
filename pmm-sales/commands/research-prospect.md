@@ -1,5 +1,5 @@
 ---
-description: Get the reason, angle and first question for reaching out to one company, from web search, your CRM and any enrichment, checked against your brain, in Slack or anywhere else
+description: Get a reason, angle and first question for one company
 argument-hint: "<company name or domain, plus the role you will contact and anything you want to know: 'is there a reason now', 'what changed'>"
 disable-model-invocation: true
 ---

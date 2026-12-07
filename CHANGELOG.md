@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added: root README Contents, shared rules and Commands sections.
+- Changed: shorter command descriptions. Command names are unchanged.
+- Changed: `objection-handling` 1.2.0 logs deal value, and counts an objection as decisive only on the buyer's own words.
 - Fixed: skill audit. Positioning skills no longer redirect when the brain is missing; GTM and execution skills name the same brain sections throughout; wrong or missing skill references corrected; contradictions in quality gates and steps removed—audit and fixes made with Claude.
 
 ## v1.23.0 — 2026-11-30

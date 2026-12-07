@@ -1,6 +1,6 @@
 ---
 name: objection-handling
-version: 1.1.0
+version: 1.2.0
 description: >
   Gives the next line for a buyer objection, a call digest or an email reply, and logs it to a
   shared objection library. Trigger on: "they said it's too expensive", "how do I handle this
@@ -12,7 +12,7 @@ metadata:
   author: Stefanos Karakasis
   context: brain-dependent
   quality_gate: true
-last_updated: 2026-11-30
+last_updated: 2026-12-07
 ---
 
 # Objection Handling
@@ -61,7 +61,7 @@ Read `references/method.md` before `now`, `call`, `reply` or `prep`. `setup`, `i
 6. **Prove.** Use only `approved_metrics`, `quotes` and the buyer's own numbers. Gaps read "unverified" or become one question. A rival's price is never quoted.
 7. **Write.** Shape per surface in `references/formats.md` (`prep` ends with the readiness check: the seller writes their own words first): Slack about 100 words, bold labels; email as a paste-ready draft; call as a digest. Draft only; nothing is sent.
 8. **Gate check.** Run the Quality Gate; show only failures plus the five a seller can feel.
-9. **Log.** Getting help is the log. Append `_ledger.md` with the receipt line from `references/ledger.md`; one-line undo offered. Outcomes come read-only from the CRM once the owner has approved CRM outcomes; until then they stay "unknown" and no rates are shown.
+9. **Log.** Getting help is the log. Append `_ledger.md` with the receipt line from `references/ledger.md`; one-line undo offered. Outcomes and deal value come read-only from the CRM once the owner has approved CRM outcomes; until then they stay "unknown" and no rates are shown. `decisive` follows the buyer's own words, never a CRM loss reason alone.
 10. **Propose.** Count distinct deals in 180 days; at the n in `references/ledger.md`, propose exact text and the receiving skill to the owner. Never in a seller's thread, never unattended.
 11. **Owner nudge.** If an owner is confirmed and no weekly nudge exists, offer one. Create it only after a yes.
 12. **Learning Close.** Append one row to `/context/skill-sessions.md` without asking (`source: N/A` unattended; if unwritable, show it):

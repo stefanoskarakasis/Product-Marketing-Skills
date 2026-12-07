@@ -1,5 +1,5 @@
 ---
-description: Fan an existing positioning statement out into segment- and channel-specific value-prop copy
+description: Turn your positioning into value props by segment and channel
 argument-hint: "<segments or channels you need copy for — assumes a positioning statement already exists>"
 disable-model-invocation: true
 ---

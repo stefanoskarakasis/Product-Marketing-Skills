@@ -1,5 +1,5 @@
 ---
-description: Build a persona-adaptive voice guide — brand attributes, tone by buyer and channel, forbidden language
+description: Build a voice guide by buyer and channel
 ---
 
 # /pmm-positioning:define-brand-voice -- Brand Voice

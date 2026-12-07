@@ -1,5 +1,5 @@
 ---
-description: Build the weekly leadership brief on competitors from your saved profiles, cards, signals and outcome log
+description: Write the weekly leadership brief from your competitor records
 argument-hint: "<audience (CEO and board, CRO, product leadership, whole company) and the decision on the table, if any>"
 disable-model-invocation: true
 ---

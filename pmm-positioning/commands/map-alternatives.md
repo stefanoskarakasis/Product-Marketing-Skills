@@ -1,5 +1,5 @@
 ---
-description: Build your competitive alternatives map — direct competitors, adjacent tools, DIY, and status quo — from win/loss data
+description: Map competitors, DIY and status quo from win/loss data
 ---
 
 # /pmm-positioning:map-alternatives -- Alternatives Map

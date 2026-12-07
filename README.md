@@ -2,7 +2,17 @@
 
 **Product marketing that compounds.** Your best work shouldn't live in one person's chat. Build the company brain once. Every skill reads it. Nothing changes without your yes.
 
-**[Install ↓](#installation)** · [Try the example](docs/examples/) · [All 53 skills](#available-skills) · [Connect your tools](docs/connect-your-tools.md)
+## Contents
+
+- [Installation](#installation)
+- [Rules every skill follows](#rules-every-skill-follows)
+- [Why a brain?](#why-a-brain)
+- [Usage](#usage)
+- [Commands](#commands)
+- [All 53 skills](#available-skills)
+- [Connectors](#connectors-optional)
+- [Contributing](#contributing)
+- [Try the example](docs/examples/)
 
 Free **product marketing skills for Claude** and other AI agents, built for B2B SaaS PMMs and GTM operators: positioning, **competitive intelligence**, battlecards from your CRM, calls or notes, **sales enablement**, discovery call prep and **go-to-market** launch plans. Every skill **starts from your company brain, not a blank chat.** Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
@@ -242,6 +252,13 @@ For Codex, replace `.claude/skills` with `.agents/skills`. To update, run `git s
 
 ---
 
+## Rules every skill follows
+
+- **No invented facts.** No source means unverified, or a question.
+- **Your brain changes only with your yes.** You see the exact before and after first.
+- **Connectors are optional.** Paste your notes and start.
+- **Skills ask before writing to your tools.**
+
 ## Why a brain?
 
 Every new chat starts from zero. You paste the ICP. You re-explain the competitors. You fix the tone. Again.
@@ -279,29 +296,48 @@ Every new chat starts from zero. You paste the ICP. You re-explain the competito
 
 ## Usage
 
-Ask in plain words. The right skill picks itself. With a Claude Code plugin install you can also type the command.
+Ask in plain words. The right skill picks itself.
 
-| Say this | Or type | Skill that runs |
-|---|---|---|
-| "Build my brain from our website and pricing page" | `/product-marketing-context:build-brain` | `product-marketing-context` |
-| "Build my ICP from these customer interviews" | `/pmm-positioning:define-icp` | `ideal-customer-profile` |
-| "Write positioning for our new product" | `/pmm-positioning:write-positioning` | `positioning-messaging` |
-| "Build me a battlecard against Acme" | `/pmm-competitive-intelligence:build-battlecard` | `competitive-battlecard` |
-| "Prep my discovery call with the VP Finance at Tidewell Foods" | `/pmm-sales:prep-discovery-call` | `discovery-call-prep` |
-| "Score this discovery call and tell me what I missed" | `/pmm-sales:score-discovery-call` | `discovery-call-scoring` |
-| "A buyer says we are too expensive. What do I say?" | `/pmm-sales:handle-objection` | `objection-handling` |
-| "What launch tier is this feature, and what is the plan?" | `/pmm-go-to-market:plan-launch` | `go-to-market-strategy` |
-| "Give me positioning angles to choose between" | `/pmm-growth:explore-positioning-angles` | `positioning-ideas` |
-| "Run a pre-mortem on our Q1 launch" | `/pmm-execution:run-pre-mortem` | `pre-mortem` |
-| "What changed around us this week?" | `/pmm-intelligence:find-weekly-opportunities` | `signal-monitor` |
-| "Tighten this Slack message to our VP" | `/pmm-toolkit:sharpen-writing` | `writing-assistant` |
-| "Review this skill against the spec" | `/pmm-meta:audit-skill` | `meta-review` |
+| Say this | Skill that runs |
+|---|---|
+| "Build my brain from our website and pricing page" | `product-marketing-context` |
+| "Build my ICP from these customer interviews" | `ideal-customer-profile` |
+| "Write positioning for our new product" | `positioning-messaging` |
+| "Build me a battlecard against Acme" | `competitive-battlecard` |
+| "Prep my discovery call with the VP Finance at Tidewell Foods" | `discovery-call-prep` |
+| "Score this discovery call and tell me what I missed" | `discovery-call-scoring` |
+| "A buyer says we are too expensive. What do I say?" | `objection-handling` |
+| "What launch tier is this feature, and what is the plan?" | `go-to-market-strategy` |
+| "Give me positioning angles to choose between" | `positioning-ideas` |
+| "Run a pre-mortem on our Q1 launch" | `pre-mortem` |
+| "What changed around us this week?" | `signal-monitor` |
+| "Tighten this Slack message to our VP" | `writing-assistant` |
+| "Review this skill against the spec" | `meta-review` |
 
 ### On a sales call
 
 - **Discovery call prep:** a point of view and a 7-stage plan before the call ([how it works](docs/discovery-call-prep.md)).
 - **Discovery call scoring:** paste a call you ran and get the moves for the next one ([how it works](docs/discovery-call-scoring.md)).
 - **Objection handling:** paste the buyer's words and get the next line ([how it works](docs/objection-handling.md)).
+
+## Commands
+
+With a Claude Code plugin install you can also type a command. Ten to start with:
+
+| Command | What you get |
+|---|---|
+| `/product-marketing-context:build-brain` | Build or update your company brain from your site, pricing page or notes |
+| `/pmm-positioning:define-icp` | Build or audit your ICP from research and deal evidence |
+| `/pmm-positioning:write-positioning` | Write or audit positioning and messaging |
+| `/pmm-competitive-intelligence:build-battlecard` | Build a one-page battlecard for a live deal |
+| `/pmm-sales:prep-discovery-call` | Plan a discovery call from the company and buyer title |
+| `/pmm-sales:handle-objection` | Get the next line when a buyer pushes back |
+| `/pmm-sales:score-discovery-call` | Score a call you ran and get your next moves |
+| `/pmm-sales:review-deal` | Find what could kill a deal and the next step |
+| `/pmm-sales:review-pipeline` | See which open deals need a move this week |
+| `/pmm-go-to-market:plan-launch` | Tier a launch and draft the go-to-market brief |
+
+The rest are listed in each plugin folder's README.
 
 ## Available Skills
 

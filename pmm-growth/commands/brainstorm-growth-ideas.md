@@ -1,5 +1,5 @@
 ---
-description: Generate ranked, brain-grounded growth ideas — channel, message, rationale, and cost-efficiency
+description: Get ranked growth ideas with channel, message and rationale
 argument-hint: "<product/launch context, or just say 'give me growth ideas'>"
 disable-model-invocation: true
 ---

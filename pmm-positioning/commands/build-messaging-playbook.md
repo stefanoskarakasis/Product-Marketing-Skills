@@ -1,5 +1,5 @@
 ---
-description: Assemble a Sales/CS-ready messaging playbook — problem, story, competitive comparison, discovery questions, objections
+description: Build a messaging playbook for Sales and CS
 ---
 
 # /pmm-positioning:build-messaging-playbook -- Product Messaging Playbook

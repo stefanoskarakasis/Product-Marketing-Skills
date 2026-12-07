@@ -1,5 +1,5 @@
 ---
-description: Build the weekly C-suite competitor update from public sources, with this week's threat board compared to last week's
+description: Write the weekly C-suite competitor update from public sources
 argument-hint: "<the company, markets and who the update is for, or 'run it'>"
 disable-model-invocation: true
 ---

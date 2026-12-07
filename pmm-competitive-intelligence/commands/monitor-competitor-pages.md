@@ -1,5 +1,5 @@
 ---
-description: Sweep your core competitors' public pages and get a one-screen brief with the fix for each item already drafted
+description: Check competitor pages and get a one-screen brief with fixes drafted
 argument-hint: "<setup, run the sweep, do N, status, or a competitor to add or swap>"
 disable-model-invocation: true
 ---

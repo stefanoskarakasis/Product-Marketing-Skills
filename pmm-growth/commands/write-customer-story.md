@@ -1,5 +1,5 @@
 ---
-description: Run a B2B customer story from kickoff to approval — brief, interview questions, draft, review pack, audit
+description: Take a customer story from kickoff to approval
 argument-hint: "<customer name, interview notes, or a finished story to audit>"
 disable-model-invocation: true
 ---

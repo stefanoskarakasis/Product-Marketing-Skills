@@ -1,5 +1,5 @@
 ---
-description: Get the next line for a buyer objection, a call digest of every objection, a paste-ready email reply or an objection prep list, checked against your brain, in Slack or anywhere else
+description: Get the next line when a buyer pushes back
 argument-hint: "<the buyer's words, or a deal plus what you want: 'digest this call', 'draft a reply', 'prep me', 'build the library from our calls', 'review the library'>"
 disable-model-invocation: true
 ---

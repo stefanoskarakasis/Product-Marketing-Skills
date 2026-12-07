@@ -1,5 +1,5 @@
 ---
-description: Build a one-pager, demo script, proposal, ROI calculator, deck outline or win-loss analysis from your brain, or get sent to the skill that owns the asset you asked for
+description: Draft one-pagers, demo scripts, proposals, ROI calculators and more
 argument-hint: "<the asset and who it is for: 'one-pager for the CFO champion at Tidewell', 'demo script, 30 min, VP Finance', 'proposal for Marlow', 'why do we lose mid-market deals?'>"
 disable-model-invocation: true
 ---

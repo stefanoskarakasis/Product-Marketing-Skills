@@ -10,11 +10,14 @@
 
 ## Ledger row
 
-`date | deal slug | segment | stage | role | account_type (new/renewal) | card ID | buyer phrase (verbatim) | play used | capture (transcript, notes, slack, email, backfill) | outcome | decisive | source`
+`date | deal slug | segment | stage | role | account_type (new/renewal) | card ID | buyer phrase (verbatim) | play used | capture (transcript, notes, slack, email, backfill) | outcome | decisive | deal value | source`
 
 - Roles and slugs only; no names, no contact details.
 - **Exposure rows:** a call reviewed where no objection came up is logged as `none raised`. They feed the denominator.
-- `outcome` comes read-only from the CRM when connected and `data_access.crm_outcomes` is `approved` (won, lost, open, renewed, churned); otherwise it stays `unknown`. `decisive` is set only when the CRM loss reason or a transcript names this objection.
+- `outcome` comes read-only from the CRM when connected and `data_access.crm_outcomes` is `approved` (won, lost, open, renewed, churned); otherwise it stays `unknown`.
+- `decisive` is `yes`, `partly`, `no` or `unverified`. Set `yes`, `partly` or `no` only from the buyer's own words (transcript, email or buyer interview) about why they decided, and name that source. Raising an objection is not proof that it decided. A CRM loss reason alone stays `unverified`.
+- `deal value` is the amount and currency, read-only from the CRM, only when `data_access.crm_outcomes` is `approved`; otherwise `unknown`. Never estimate it. Never show it in Slack for a deal the asker does not own, and never put it in a proposal.
+- A proposal that says an objection is costing deals counts only rows with `decisive` `yes`. Rows written before these fields existed read as `unverified` and `unknown`.
 - Typing is never required. Getting help is the log. A one-line receipt follows every log: "Logged: price (premature), Marlow, call 2. Undo?" `log:` is only an optional correction.
 
 ## Feed-forward (propose-only)

@@ -1,5 +1,5 @@
 ---
-description: Turn this week's signals into at most five opportunities tied to your brain and your quarterly priorities
+description: Turn this week's signals into at most five opportunities
 argument-hint: "<signals you name: competitor pages, pasted news, win/loss notes, or 'use my connectors'>"
 disable-model-invocation: true
 ---

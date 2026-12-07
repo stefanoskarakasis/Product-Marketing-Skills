@@ -1,5 +1,5 @@
 ---
-description: Add, verify, or audit the sourced claims your messaging relies on — then deepen brain Section 6
+description: Add, verify or audit the sourced claims behind your messaging
 ---
 
 # /pmm-positioning:verify-proof-points -- Proof Points

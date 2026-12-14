@@ -34,7 +34,7 @@ have and the output has the same shape.
 | `~~company data` | Funding, headcount, hiring and leadership changes for a named company | Crunchbase | PitchBook, LinkedIn (no official server: paste exports) |
 | `~~SEO` | Keyword demand, competitor organic positioning | Semrush, Ahrefs | Moz |
 | `~~product analytics` | Usage, activation and adoption metrics | Amplitude (US and EU), Mixpanel (US and EU) | Heap, Google Analytics |
-| `~~marketing analytics` | Cross-channel campaign and spend performance | Supermetrics | Google Analytics, Funnel, Windsor |
+| `~~marketing analytics` | Cross-channel campaign and spend performance | Supermetrics, Preflight | Google Analytics, Funnel, Windsor |
 | `~~email marketing` | Lifecycle email and campaign performance | Klaviyo | Pardot (only third-party servers found: paste exports), Mailchimp, Customer.io |
 | `~~team chat` | Team threads, launch coordination, field feedback | Slack | Microsoft Teams |
 | `~~project tracker` | Launch tasks, roadmap items, ticket context | Linear, Asana, monday.com, Productboard | Jira, ClickUp, monday |

@@ -67,7 +67,7 @@ How campaigns and lifecycle email perform.
 
 | Placeholder | What it adds here | Wired today |
 |---|---|---|
-| `~~marketing analytics` | cross-channel campaign and spend performance | Supermetrics |
+| `~~marketing analytics` | cross-channel campaign and spend performance | Supermetrics, Preflight |
 | `~~email marketing` | lifecycle email performance | Klaviyo |
 
 ## Work and delivery
@@ -82,7 +82,7 @@ Where launch tasks and design files live.
 ## Servers
 
 <!-- generated:servers begin -->
-Servers in this plugin's `.mcp.json`: notion, atlassian, hubspot, gong, intercom, slack, google-drive, google-docs, google-sheets, google-slides, linear, figma, canva, gmail, google-calendar, klaviyo, supermetrics, amplitude, amplitude-eu, mixpanel, mixpanel-eu, asana, wispr-flow, semrush, crunchbase, exa, ahrefs, monday, productboard, granola, dovetail, zoom.
+Servers in this plugin's `.mcp.json`: notion, atlassian, hubspot, gong, intercom, slack, google-drive, google-docs, google-sheets, google-slides, linear, figma, canva, gmail, google-calendar, klaviyo, supermetrics, amplitude, amplitude-eu, mixpanel, mixpanel-eu, asana, wispr-flow, semrush, crunchbase, exa, ahrefs, monday, productboard, granola, dovetail, zoom, preflight.
 <!-- generated:servers end -->
 
 ## Rules

@@ -67,6 +67,10 @@
     "granola": {
       "type": "http",
       "url": "https://mcp.granola.ai/mcp"
+    },
+    "preflight": {
+      "type": "http",
+      "url": "https://preflight.tech/mcp"
     }
   }
 }

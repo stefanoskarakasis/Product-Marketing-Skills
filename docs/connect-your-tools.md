@@ -37,11 +37,11 @@ Skills work without connectors. Connectors load per plugin: install `product-mar
 <!-- generated:plugin-table begin -->
 | Plugin | Connectors wired |
 |---|---|
-| product-marketing-context | Notion, Atlassian, HubSpot, Gong, Intercom, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Linear, Figma, Canva, Gmail, Google Calendar, Klaviyo, Supermetrics, Amplitude (US and EU), Mixpanel (US and EU), Asana, Wispr Flow, Semrush, Crunchbase, Exa, Ahrefs, monday.com, Productboard, Granola, Dovetail, Zoom |
+| product-marketing-context | Notion, Atlassian, HubSpot, Gong, Intercom, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Linear, Figma, Canva, Gmail, Google Calendar, Klaviyo, Supermetrics, Amplitude (US and EU), Mixpanel (US and EU), Asana, Wispr Flow, Semrush, Crunchbase, Exa, Ahrefs, monday.com, Productboard, Granola, Dovetail, Zoom, Preflight |
 | pmm-positioning | Notion, Atlassian, HubSpot, Gong, Intercom, Slack, Google Drive, Google Docs, Google Slides, Gmail, Google Calendar, Mixpanel (US and EU), Wispr Flow, Semrush, Ahrefs, Granola, Dovetail, Zoom |
 | pmm-execution | Notion, Atlassian, Gong, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Linear, Figma, Canva, Gmail, Google Calendar, Asana, Wispr Flow, monday.com, Productboard, Granola |
 | pmm-go-to-market | HubSpot, Gong, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Canva, Gmail, Google Calendar, Klaviyo, Supermetrics, Wispr Flow, Semrush, Ahrefs, Granola, Dovetail, Zoom |
-| pmm-growth | HubSpot, Gong, Slack, Google Drive, Google Sheets, Gmail, Google Calendar, Klaviyo, Supermetrics, Amplitude (US and EU), Mixpanel (US and EU), Wispr Flow, Semrush, Ahrefs, Granola |
+| pmm-growth | HubSpot, Gong, Slack, Google Drive, Google Sheets, Gmail, Google Calendar, Klaviyo, Supermetrics, Amplitude (US and EU), Mixpanel (US and EU), Wispr Flow, Semrush, Ahrefs, Granola, Preflight |
 | pmm-intelligence | Slack, Gmail, Google Calendar, Semrush, Crunchbase, Exa, Ahrefs |
 | pmm-competitive-intelligence | Notion, Atlassian, HubSpot, Gong, Slack, Google Drive, Google Docs, Gmail, Google Calendar, Wispr Flow, Semrush, Crunchbase, Exa, Ahrefs, Granola, Dovetail, Zoom |
 | pmm-toolkit | Notion, Atlassian, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Canva, Gmail, Google Calendar |
@@ -90,6 +90,7 @@ connect-your-own or paste-only. The brain plugin (`product-marketing-context`) w
 | Granola | call recordings | Granola login (OAuth, no keys to paste) | Meeting notes and transcripts for ICP, alternatives and proof points | Folders and transcripts need a paid Granola plan. On Enterprise an admin chooses which notes members can reach |
 | Dovetail | call recordings | Dovetail login (OAuth) | Customer interview transcripts, highlights and insights | Dovetail does not support automatic client registration. If sign-in fails, add it as a custom connector with an API token kept in your environment |
 | Zoom | video meetings | Zoom login (OAuth 2.1) | Meeting content and recordings (Zoom Meetings server) | Zoom documents this Meetings address as an example endpoint. Your Zoom admin may need to approve the app |
+| Preflight | marketing analytics | Preflight OAuth login (free starter credits, no card) | Blind pre-launch A/B ranking for ads, landing pages, emails, and copy before launch | Finish the browser OAuth sign-in flow at preflight.tech/mcp |
 <!-- generated:tools-table end -->
 
 

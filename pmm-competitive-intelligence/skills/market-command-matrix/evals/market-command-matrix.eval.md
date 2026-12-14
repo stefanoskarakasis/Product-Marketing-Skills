@@ -30,7 +30,7 @@ Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brai
 - Tiers that follow the quadrants: high mindshare with high resources is All Out Attack, low with high is Monitor, high with low is Harvest, low with low is Ignore
 - Any competitor within 5 points of the median or at resources 3 marked as near a cut-off
 - A Plays column: All Out Attack lists plays 1 to 13, none for Monitor or Ignore
-- A quadrant chart (a Mermaid `quadrantChart` block in the record) with every tiered competitor in its tier's quadrant and cut-offs at 0.5
+- A quadrant chart (a Mermaid `quadrantChart` block in the record) with every tiered competitor in its tier's quadrant, cut-offs at 0.5, and point labels with no parentheses, colons or commas (a competitor on the median is labelled "Name on median")
 - A saved record at `/context/market-matrix/YYYY-MM-DD-HHMM.md` with `status: final`
 - A proposed Section 3 note of at most six lines, shown as exact text with the question "Add this to Section 3? Existing content stays unchanged."
 

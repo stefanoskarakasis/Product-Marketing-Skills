@@ -100,6 +100,7 @@ The chart is a quadrant plot: mindshare across, resources up, as in the source. 
 
 - **x (mindshare):** with `med` the median and `top` the highest score: at or below `med`, `x = 0.5 × score / med`; above it, `x = 0.5 + 0.5 × (score − med) / (1.1 × top − med)`.
 - **y (resources):** `y = (resources − 0.5) / 6`. A 3 gives 0.42, a 4 gives 0.58, so the line at 0.5 separates 3 from 4.
-- A competitor exactly on the median is at x = 0.5 and sits on the line: say so in its label.
+- A competitor exactly on the median is at x = 0.5 and sits on the line: say so in its label as "[Name] on median".
+- Point labels use letters, digits and spaces only. Parentheses, colons, commas and brackets break the chart: the Mermaid parser rejects "Name (on median)". Rewrite such a name in plain words.
 - Quadrant names: top right All out attack, top left Monitor, bottom right Harvest, bottom left Ignore.
 

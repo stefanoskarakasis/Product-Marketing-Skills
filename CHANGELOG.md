@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Added: `market-command-matrix` (pmm-competitive-intelligence) scores every competitor on buyer mindshare and resource strength from a survey you collect, and assigns the tier (All Out Attack, Monitor, Harvest, Ignore) that decides how much effort it earns. Commands `tier-competitors`, `draft-survey` and `review-tiers`. Records go to `/context/market-matrix/`. To make room in the shared description budget, the descriptions of six sales skills and `competitive-profile` are shorter; triggers and Not-for clauses are unchanged.
-- Changed: `market-command-matrix` now follows the source's playbooks section. Harvest earns a full plan (plays 1 to 10, not a light sweep), All Out Attack unlocks plays 1 to 13, and Monitor and Ignore earn no plays ("above the fray"). The record gains a Plays column and a quadrant chart (a Mermaid block).
+- Changed: `market-command-matrix` now follows the source's playbooks section. Harvest earns a full plan (plays 1 to 10, not a light sweep), All Out Attack unlocks plays 1 to 13, and Monitor and Ignore earn no plays ("above the fray"). The record gains a Plays column and a quadrant chart (a Mermaid block). Chart point labels are plain text, because Mermaid rejects parentheses.
 - Added: root README Contents, shared rules and Commands sections.
 - Changed: shorter command descriptions.
 - Changed: every command name is now two words at most (39 renamed across 10 plugins, for example `set-up-competitor-tracking` → `track-competitors`, `write-weekly-competitor-update` → `update-csuite`, `connect-brain-to-agent` → `connect-agent`). The old names no longer work. Run `claude plugin update <plugin-name>@pmm-skills` for each plugin you have and restart Claude Code. The full map is in the commit message.

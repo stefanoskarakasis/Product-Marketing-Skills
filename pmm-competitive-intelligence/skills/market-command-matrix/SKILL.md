@@ -134,5 +134,5 @@ Runs after the matrix is built and before it is shown. Surface failures before d
 | Edges flagged | Competitors near a cut-off are marked |
 | No personal data | No respondent-level rows, names or emails in any file |
 | Write-back honest | Brain note shown as exact text and confirmed, or "none proposed" |
-| Chart matches table | Every tiered competitor is on the chart in the quadrant its tier names; a competitor on the median is labelled as such |
+| Chart matches table | Every tiered competitor is on the chart in the quadrant its tier names; a competitor on the median is labelled as such; every point label is plain letters, digits and spaces |
 | Learning Close ran | `/context/skill-sessions.md` has a new block for this session |

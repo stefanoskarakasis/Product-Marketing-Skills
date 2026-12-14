@@ -18,7 +18,7 @@ Skills now point to files in their `references/` folder ("read it now"). On ever
 
 ## Not covered by any eval
 
-- `product-marketing-context` Step 10 (the agent map): run `/product-marketing-context:connect-brain-to-agent` in a folder with a brain, then ask for homepage copy in a fresh chat with no skill name. Claude should read the brain first.
+- `product-marketing-context` Step 10 (the agent map): run `/product-marketing-context:connect-agent` in a folder with a brain, then ask for homepage copy in a fresh chat with no skill name. Claude should read the brain first.
 - The send guard hook: ask Claude to post "test" to a private Slack channel. It must ask first.
 
 ## More cases

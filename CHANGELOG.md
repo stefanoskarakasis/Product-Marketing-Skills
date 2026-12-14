@@ -2,8 +2,10 @@
 
 ## Unreleased
 
+- Added: `market-command-matrix` (pmm-competitive-intelligence) scores every competitor on buyer mindshare and resource strength from a survey you collect, and assigns the tier (All Out Attack, Monitor, Harvest, Ignore) that decides how much effort it earns. Commands `tier-competitors`, `draft-survey` and `review-tiers`. Records go to `/context/market-matrix/`. To make room in the shared description budget, the descriptions of six sales skills and `competitive-profile` are shorter; triggers and Not-for clauses are unchanged.
 - Added: root README Contents, shared rules and Commands sections.
-- Changed: shorter command descriptions. Command names are unchanged.
+- Changed: shorter command descriptions.
+- Changed: every command name is now two words at most (39 renamed across 10 plugins, for example `set-up-competitor-tracking` → `track-competitors`, `write-weekly-competitor-update` → `update-csuite`, `connect-brain-to-agent` → `connect-agent`). The old names no longer work. Run `claude plugin update <plugin-name>@pmm-skills` for each plugin you have and restart Claude Code. The full map is in the commit message.
 - Changed: `objection-handling` 1.2.0 logs deal value, and counts an objection as decisive only on the buyer's own words.
 - Fixed: skill audit. Positioning skills no longer redirect when the brain is missing; GTM and execution skills name the same brain sections throughout; wrong or missing skill references corrected; contradictions in quality gates and steps removed—audit and fixes made with Claude.
 

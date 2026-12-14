@@ -4,7 +4,7 @@ Rules for AI agents and contributors working in this repository. Short on purpos
 
 ## What this repo is
 
-Product marketing skills for B2B SaaS PMMs and GTM operators: 53 skills in 10 plugins, with 61 commands, plus one shared brain (`foundation/brain.md`) that every skill reads. Skills are plain `SKILL.md` files that follow the [Agent Skills specification](https://agentskills.io/specification.md). The repo is also a Claude Code plugin marketplace through `.claude-plugin/marketplace.json`. Creator: Stefanos Karakasis. License: MIT.
+Product marketing skills for B2B SaaS PMMs and GTM operators: 54 skills in 10 plugins, with 64 commands, plus one shared brain (`foundation/brain.md`) that every skill reads. Skills are plain `SKILL.md` files that follow the [Agent Skills specification](https://agentskills.io/specification.md). The repo is also a Claude Code plugin marketplace through `.claude-plugin/marketplace.json`. Creator: Stefanos Karakasis. License: MIT.
 
 ## Where things live
 

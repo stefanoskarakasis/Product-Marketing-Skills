@@ -4,25 +4,27 @@ Know what your competitors did this week and what to say about it. Profiles, bat
 
 ## Start here
 
-- Setting up your competitor roster? → `/pmm-competitive-intelligence:set-up-competitor-tracking`
-- Watching your competitors every week? → `/pmm-competitive-intelligence:monitor-competitor-pages`
-- Need a vs or alternatives page? → `/pmm-competitive-intelligence:build-comparison-page`
+- Deciding which competitors deserve effort? → `/pmm-competitive-intelligence:tier-competitors` (survey first: `/pmm-competitive-intelligence:draft-survey`)
+- Setting up your competitor roster? → `/pmm-competitive-intelligence:track-competitors`
+- Watching your competitors every week? → `/pmm-competitive-intelligence:monitor-competitors`
+- Need a vs or alternatives page? → `/pmm-competitive-intelligence:build-comparison`
 - Selling against a rival in a live deal? → `/pmm-competitive-intelligence:build-battlecard`
-- Briefing leadership on competitors? → `/pmm-competitive-intelligence:write-leadership-brief`
-- Need the C-suite update from public sources? → `/pmm-competitive-intelligence:write-weekly-competitor-update`
-- Writing the weekly newsletter for GTM leaders? → `/pmm-competitive-intelligence:write-industry-newsletter`
-- Need a deep-dive on one competitor? → `/pmm-competitive-intelligence:deep-dive-competitor`
+- Briefing leadership on competitors? → `/pmm-competitive-intelligence:brief-leadership`
+- Need the C-suite update from public sources? → `/pmm-competitive-intelligence:update-csuite`
+- Writing the weekly newsletter for GTM leaders? → `/pmm-competitive-intelligence:write-newsletter`
+- Need a deep-dive on one competitor? → `/pmm-competitive-intelligence:analyze-competitor`
 - Slack: tag Claude in a thread. Admin setup is in [`docs/slack-setup.md`](../docs/slack-setup.md).
 - Safety in Claude Code: a built-in guard asks you before anything is sent or posted to Slack or email. Details: [`docs/agents-map.md`](../docs/agents-map.md).
 
 > [!NOTE]
 > 💬 **Try it:** "@Claude what do we say against [competitor] on pricing?"
 >
-> 🧠 **Brain:** all 8 skills read your brain (`product-marketing-context`); without one they still run.
+> 🧠 **Brain:** all 9 skills read your brain (`product-marketing-context`); without one they still run.
 
-## Skills (8)
+## Skills (9)
 
 - **competitive-profile** — Set up a roster of five key competitors with dated, sourced profiles, refresh only what is stale, and answer team questions in Slack.
+- **market-command-matrix** — Score every competitor on buyer mindshare and resource strength, from a survey you collect, and assign the tier that decides how much effort it earns.
 - **competitive-battlecard** — Build a one-page battlecard a seller can skim in 60 seconds before a live deal, tailored to role, buyer and stage, with deal outcomes logged.
 - **competitor-deep-dive** — Build a long-form, sourced deep-dive on one competitor for a named decision such as a pricing change, an RFP or a roadmap bet.
 - **competitive-briefing** — Build the weekly leadership brief on competitors: a verdict, one recommended decision, what moved ranked by exposure and last week's call graded.
@@ -31,19 +33,22 @@ Know what your competitors did this week and what to say about it. Profiles, bat
 - **media-monitoring** — Sweep your 3 to 5 core competitors' public pages on a schedule for a one-screen brief with each fix drafted, then act on items, log misses and hand over to a named backup.
 - **comparison-page-brief** — Build a you-vs-rival or best-alternatives page from your brain and fresh public sources, with a sourced claims ledger for SEO or sales.
 
-## Commands (11)
+## Commands (14)
 
-- `/pmm-competitive-intelligence:set-up-competitor-tracking` — Set up your roster and profiles, or ask about one competitor.
-- `/pmm-competitive-intelligence:refresh-competitor-profiles` — Refresh the stale lines of one profile or the roster.
-- `/pmm-competitive-intelligence:review-competitor-roster` — Check who shows up in your deals and propose a swap.
-- `/pmm-competitive-intelligence:check-profile-freshness` — Show profile freshness.
+- `/pmm-competitive-intelligence:track-competitors` — Set up your roster and profiles, or ask about one competitor.
+- `/pmm-competitive-intelligence:refresh-profiles` — Refresh the stale lines of one profile or the roster.
+- `/pmm-competitive-intelligence:review-roster` — Check who shows up in your deals and propose a swap.
+- `/pmm-competitive-intelligence:check-freshness` — Show profile freshness.
+- `/pmm-competitive-intelligence:tier-competitors` — Score and tier your competitors from survey results.
+- `/pmm-competitive-intelligence:draft-survey` — Draft the buyer survey behind the matrix.
+- `/pmm-competitive-intelligence:review-tiers` — Show which competitors changed tier.
 - `/pmm-competitive-intelligence:build-battlecard` — Build or refresh a battlecard.
-- `/pmm-competitive-intelligence:deep-dive-competitor` — Build or refresh a deep-dive.
-- `/pmm-competitive-intelligence:write-leadership-brief` — Build the weekly leadership brief.
-- `/pmm-competitive-intelligence:monitor-competitor-pages` — Set up or run the competitor sweep, and act on its items.
-- `/pmm-competitive-intelligence:write-weekly-competitor-update` — Build the weekly C-suite competitor update.
-- `/pmm-competitive-intelligence:build-comparison-page` — Build or refresh a vs, alternatives or switch page.
-- `/pmm-competitive-intelligence:write-industry-newsletter` — Build the weekly industry newsletter.
+- `/pmm-competitive-intelligence:analyze-competitor` — Build or refresh a deep-dive.
+- `/pmm-competitive-intelligence:brief-leadership` — Build the weekly leadership brief.
+- `/pmm-competitive-intelligence:monitor-competitors` — Set up or run the competitor sweep, and act on its items.
+- `/pmm-competitive-intelligence:update-csuite` — Build the weekly C-suite competitor update.
+- `/pmm-competitive-intelligence:build-comparison` — Build or refresh a vs, alternatives or switch page.
+- `/pmm-competitive-intelligence:write-newsletter` — Build the weekly industry newsletter.
 
 ## Which skill do I use?
 
@@ -52,6 +57,7 @@ Know what your competitors did this week and what to say about it. Profiles, bat
 | "Brief the CEO on competitors" | `competitive-briefing` |
 | "Run the weekly competitive updates" | `weekly-competitive-updates` |
 | "Write this week's industry newsletter" | `industry-newsletter` |
+| "Which competitors deserve our effort" | `market-command-matrix` |
 | "Battlecard for [competitor]" | `competitive-battlecard` |
 | "What do we say against [competitor] on pricing" | `competitive-profile` |
 | "Deep-dive on [competitor]" | `competitor-deep-dive` |

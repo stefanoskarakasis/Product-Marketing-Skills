@@ -2,8 +2,8 @@
 name: prospect-research
 version: 1.1.0
 description: >
-  Dated brief on one company you do not sell to yet: pain hypothesis, angle and first question
-  from web, CRM and enrichment; EMEA-aware. Trigger on: "research [company] before I reach out",
+  Dated brief on one company you do not sell to yet: pain, angle and first question from web,
+  CRM and enrichment; EMEA-aware. Trigger on: "research [company] before I reach out",
   "is there a reason to contact [company] now", "prospect brief for [company]", "what's the
   angle for [company]", "log: meeting booked at [company]". Not for a customer
   (customer-context), a live deal (deal-review), a competitor (competitive-profile), a

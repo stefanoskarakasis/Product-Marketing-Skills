@@ -4,10 +4,10 @@ Pick the first segment, tier the launch, plan the motion. Beachhead scoring, lau
 
 ## Start here
 
-- Choosing your first segment? → `/pmm-go-to-market:pick-first-segment`
+- Choosing your first segment? → `/pmm-go-to-market:pick-segment`
 - Planning a launch? → `/pmm-go-to-market:plan-launch`
-- Picking acquisition channels? → `/pmm-go-to-market:choose-gtm-motion`
-- Running a multi-skill PMM program? → `/pmm-go-to-market:run-gtm-program`
+- Picking acquisition channels? → `/pmm-go-to-market:choose-motion`
+- Running a multi-skill PMM program? → `/pmm-go-to-market:run-program`
 
 > [!NOTE]
 > 💬 **Try it:** "Which segment should we win first? Candidates: [list]"
@@ -23,10 +23,10 @@ Pick the first segment, tier the launch, plan the motion. Beachhead scoring, lau
 
 ## Commands (4)
 
-- `/pmm-go-to-market:pick-first-segment` — Score candidate segments and identify the first wedge to dominate.
+- `/pmm-go-to-market:pick-segment` — Score candidate segments and identify the first wedge to dominate.
 - `/pmm-go-to-market:plan-launch` — Assign a launch tier and generate a full GTM strategy brief.
-- `/pmm-go-to-market:run-gtm-program` — Orchestrate a multi-skill PMM program end to end.
-- `/pmm-go-to-market:choose-gtm-motion` — Score and select a GTM motion stack.
+- `/pmm-go-to-market:run-program` — Orchestrate a multi-skill PMM program end to end.
+- `/pmm-go-to-market:choose-motion` — Score and select a GTM motion stack.
 
 ## Connectors (Optional)
 

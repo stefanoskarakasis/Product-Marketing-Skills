@@ -5,10 +5,10 @@ Run the PMM week. PRDs, OKRs, pre-mortems, retros, stakeholder maps, interview s
 ## Start here
 
 - Interview transcript to synthesize? → `/pmm-execution:summarize-interview`
-- Test idea to pressure-test? → `/pmm-execution:write-experiment-doc`
+- Test idea to pressure-test? → `/pmm-execution:write-experiment`
 - Quarterly OKRs to build? → `/pmm-execution:plan-okrs`
 - Feature or launch that needs a PRD? → `/pmm-execution:write-prd`
-- Launch about to ship? → `/pmm-execution:run-pre-mortem`
+- Launch about to ship? → `/pmm-execution:run-premortem`
 - Initiatives to rank? → `/pmm-execution:prioritize-initiatives`
 - Launch just finished? → `/pmm-execution:run-retro`
 - Launch that needs alignment? → `/pmm-execution:map-stakeholders`
@@ -31,11 +31,11 @@ Run the PMM week. PRDs, OKRs, pre-mortems, retros, stakeholder maps, interview s
 
 ## Commands (8)
 
-- `/pmm-execution:write-experiment-doc` — Build, audit or score a growth experiment document.
+- `/pmm-execution:write-experiment` — Build, audit or score a growth experiment document.
 - `/pmm-execution:summarize-interview` — Summarize a customer interview transcript.
 - `/pmm-execution:plan-okrs` — Build a quarterly PMM OKR set.
 - `/pmm-execution:write-prd` — Create a PRD with an embedded Solution Story.
-- `/pmm-execution:run-pre-mortem` — Run a pre-mortem on a strategic project.
+- `/pmm-execution:run-premortem` — Run a pre-mortem on a strategic project.
 - `/pmm-execution:prioritize-initiatives` — Score and tier initiatives with a prioritization framework.
 - `/pmm-execution:run-retro` — Facilitate a post-launch or sprint retrospective.
 - `/pmm-execution:map-stakeholders` — Build a stakeholder map for a launch or initiative.

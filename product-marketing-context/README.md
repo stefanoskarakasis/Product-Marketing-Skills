@@ -6,9 +6,9 @@ The PMM brain. Build your company context once, in about 15 minutes. Every other
 
 - No brain yet? → `/product-marketing-context:build-brain`
 - Brain gone stale? → `/product-marketing-context:refresh-brain`
-- Questions waiting in the gaps queue? → `/product-marketing-context:fill-brain-gaps`
-- Agent not reading the brain in every chat? → `/product-marketing-context:connect-brain-to-agent`
-- Want it to work your way? → `/product-marketing-context:set-my-preferences`
+- Questions waiting in the gaps queue? → `/product-marketing-context:fill-gaps`
+- Agent not reading the brain in every chat? → `/product-marketing-context:connect-agent`
+- Want it to work your way? → `/product-marketing-context:set-preferences`
 - Want to see one first? Open the [example brain](../docs/examples/example-brain.md), a finished brain for a fictional company.
 
 > [!NOTE]
@@ -24,9 +24,9 @@ The PMM brain. Build your company context once, in about 15 minutes. Every other
 
 - `/product-marketing-context:build-brain` — Build or audit your PMM brain.
 - `/product-marketing-context:refresh-brain` — Find the fields that have gone stale and re-confirm only those.
-- `/product-marketing-context:fill-brain-gaps` — Answer the open questions other skills left in your gaps queue.
-- `/product-marketing-context:connect-brain-to-agent` — Write or refresh the short map in your project's `AGENTS.md` so your agent reads the brain in every chat. It runs by itself when the brain is built. Details: [`docs/agents-map.md`](../docs/agents-map.md).
-- `/product-marketing-context:set-my-preferences` — Tell the brain how you like to work (length, detail, tone of feedback). Saved to `/foundation/me.md`, kept apart from company facts.
+- `/product-marketing-context:fill-gaps` — Answer the open questions other skills left in your gaps queue.
+- `/product-marketing-context:connect-agent` — Write or refresh the short map in your project's `AGENTS.md` so your agent reads the brain in every chat. It runs by itself when the brain is built. Details: [`docs/agents-map.md`](../docs/agents-map.md).
+- `/product-marketing-context:set-preferences` — Tell the brain how you like to work (length, detail, tone of feedback). Saved to `/foundation/me.md`, kept apart from company facts.
 
 ## How a brain gets built
 

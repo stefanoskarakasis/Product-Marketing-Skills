@@ -2,8 +2,8 @@
 name: deal-review
 version: 1.2.0
 description: >
-  Reviews one open sales opportunity from calls, CRM and email against your brain: verdict, gaps
-  and three dated next steps; also debriefs. Trigger on: "review this deal", "deal review for
+  Reviews one open opportunity from calls, CRM and email: verdict, gaps and three dated next
+  steps; also debriefs. Trigger on: "review this deal", "deal review for
   [deal]", "is [deal] real", "log: won [deal]". Not for a company with no opportunity
   (prospect-research), a customer with none open (customer-context), many deals at once or a
   weekly list (pipeline-digest), a competitor in the deal (competitive-battlecard), the

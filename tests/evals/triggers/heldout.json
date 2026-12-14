@@ -849,6 +849,22 @@
       "expect": [
         "pipeline-digest"
       ]
+    },
+    {
+      "skill": "market-command-matrix",
+      "kind": "situation",
+      "prompt": "Our CEO asks why we built a comparison page for Umbrella when Acme and Globex show up in most deals. I have a buyer survey with unaided recall, familiarity and current use for nine rivals and a rough sense of how much each invests in our category. Where should effort go?",
+      "expect": [
+        "market-command-matrix"
+      ]
+    },
+    {
+      "skill": "market-command-matrix",
+      "kind": "judgement",
+      "prompt": "Last quarter we put Hale in the 'just watch' group. They raised a round and hired a head of product for our category this month. Does that change how much attention they get, and what evidence would we want before moving them?",
+      "expect": [
+        "market-command-matrix"
+      ]
     }
   ],
   "non_pmm": [

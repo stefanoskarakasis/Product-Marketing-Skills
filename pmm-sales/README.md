@@ -5,14 +5,14 @@ Sales skills for sellers and CSMs, built for Slack first. Tag Claude in a thread
 ## Start here
 
 - Researching a company you do not sell to yet? → `/pmm-sales:research-prospect`
-- Catching up on a customer before a renewal? → `/pmm-sales:catch-up-on-account`
+- Catching up on a customer before a renewal? → `/pmm-sales:recap-account`
 - Live deal that might stall? → `/pmm-sales:review-deal`
 - Which deals need you this week, or a clean-up list for your CRM? → `/pmm-sales:review-pipeline`
-- Discovery call coming up? → `/pmm-sales:prep-discovery-call`
-- Discovery call just ended? → `/pmm-sales:score-discovery-call`
+- Discovery call coming up? → `/pmm-sales:prep-discovery`
+- Discovery call just ended? → `/pmm-sales:score-discovery`
 - Buyer just pushed back? → `/pmm-sales:handle-objection`
-- Need a one-pager, demo script, proposal or win-loss read? → `/pmm-sales:build-sales-asset`
-- Weekly report for the PMM? → `/pmm-sales:report-research-usage`
+- Need a one-pager, demo script, proposal or win-loss read? → `/pmm-sales:build-asset`
+- Weekly report for the PMM? → `/pmm-sales:report-usage`
 
 > [!NOTE]
 > 💬 **Try it:** "@Claude catch me up on Northwind before Thursday's renewal call"
@@ -33,15 +33,15 @@ Sales skills for sellers and CSMs, built for Slack first. Tag Claude in a thread
 
 ## Commands (9)
 
-- `/pmm-sales:catch-up-on-account` — Get the current state of one customer.
+- `/pmm-sales:recap-account` — Get the current state of one customer.
 - `/pmm-sales:research-prospect` — Get the reason, angle and first question for one prospect.
 - `/pmm-sales:review-deal` — Review one live deal and get the next step.
-- `/pmm-sales:prep-discovery-call` — Get the plan for a discovery call.
-- `/pmm-sales:score-discovery-call` — Get your discovery call scored and coached.
+- `/pmm-sales:prep-discovery` — Get the plan for a discovery call.
+- `/pmm-sales:score-discovery` — Get your discovery call scored and coached.
 - `/pmm-sales:handle-objection` — Get the next line for a buyer objection.
-- `/pmm-sales:build-sales-asset` — Build a sales asset or a win-loss read.
+- `/pmm-sales:build-asset` — Build a sales asset or a win-loss read.
 - `/pmm-sales:review-pipeline` — Get your pipeline digest and the deals to act on.
-- `/pmm-sales:report-research-usage` — Get the weekly report on how the sales research skills are used.
+- `/pmm-sales:report-usage` — Get the weekly report on how the sales research skills are used.
 
 ## Connectors (Optional)
 

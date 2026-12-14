@@ -2,8 +2,8 @@
 name: discovery-call-prep
 version: 1.1.0
 description: >
-  Researches a prospect and returns a point of view and a 7-stage discovery call plan from the
-  company and the buyer title; also preps follow-up calls and learns from outcomes. Trigger on:
+  Plans a 7-stage discovery call from the company and the buyer title; also preps follow-up
+  calls and learns from outcomes. Trigger on:
   "prep my discovery call", "prep my call with [account]", "first call with [title] at
   [company]", "what should I ask [role]", "next discovery call", "log: confirmed". Not for
   research before first touch (prospect-research), a verdict (deal-review), a customer

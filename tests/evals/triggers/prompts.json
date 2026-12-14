@@ -1273,6 +1273,30 @@
       "expect": [
         "deal-review"
       ]
+    },
+    {
+      "skill": "market-command-matrix",
+      "kind": "direct",
+      "prompt": "Tier my competitors. We sell invoicing software to EU mid-market companies and I have survey results from 110 buyers: Acme was named first by 31, Globex by 22, Initech by 6, Umbrella by 2.",
+      "expect": [
+        "market-command-matrix"
+      ]
+    },
+    {
+      "skill": "market-command-matrix",
+      "kind": "indirect",
+      "prompt": "We keep spreading effort evenly over eleven rivals. Which ones should get a battlecard and which should we only watch? I can survey about 150 buyers if you tell me what to ask.",
+      "expect": [
+        "market-command-matrix"
+      ]
+    },
+    {
+      "skill": "market-command-matrix",
+      "kind": "near-miss",
+      "prompt": "Refresh the Acme profile: their pricing page changed on Monday and the entry plan is now 49 euro per seat.",
+      "expect": [
+        "competitive-profile"
+      ]
     }
   ],
   "non_pmm": [

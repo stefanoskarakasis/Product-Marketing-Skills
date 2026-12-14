@@ -4,11 +4,11 @@ Find the next angle and prove it worked. North Star Metric and scorecard, positi
 
 ## Start here
 
-- Telling a customer story? → `/pmm-growth:write-customer-story`
-- Need campaign ideas? → `/pmm-growth:brainstorm-growth-ideas`
-- Building a metrics scorecard? → `/pmm-growth:define-pmm-metrics`
-- Choosing a positioning angle? → `/pmm-growth:explore-positioning-angles`
-- Writing copy for a segment or channel? → `/pmm-growth:write-value-props`
+- Telling a customer story? → `/pmm-growth:write-story`
+- Need campaign ideas? → `/pmm-growth:brainstorm-growth`
+- Building a metrics scorecard? → `/pmm-growth:define-metrics`
+- Choosing a positioning angle? → `/pmm-growth:explore-angles`
+- Writing copy for a segment or channel? → `/pmm-growth:write-valueprops`
 
 > [!NOTE]
 > 💬 **Try it:** "I have a call with [customer] on Thursday. What do I ask?"
@@ -25,11 +25,11 @@ Find the next angle and prove it worked. North Star Metric and scorecard, positi
 
 ## Commands (5)
 
-- `/pmm-growth:explore-positioning-angles` — Brainstorm positioning angles anchored to your named alternatives.
-- `/pmm-growth:brainstorm-growth-ideas` — Brainstorm ranked growth ideas grounded in your brain.
-- `/pmm-growth:write-value-props` — Generate segment-specific value-prop variants from your positioning.
-- `/pmm-growth:define-pmm-metrics` — Build or audit a North Star Metric and scorecard.
-- `/pmm-growth:write-customer-story` — Kick off, draft, review or audit a customer story.
+- `/pmm-growth:explore-angles` — Brainstorm positioning angles anchored to your named alternatives.
+- `/pmm-growth:brainstorm-growth` — Brainstorm ranked growth ideas grounded in your brain.
+- `/pmm-growth:write-valueprops` — Generate segment-specific value-prop variants from your positioning.
+- `/pmm-growth:define-metrics` — Build or audit a North Star Metric and scorecard.
+- `/pmm-growth:write-story` — Kick off, draft, review or audit a customer story.
 
 ## Connectors (Optional)
 

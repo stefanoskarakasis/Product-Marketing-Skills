@@ -6,13 +6,13 @@ Know who you sell to, who else they consider and why you win. Positioning and me
 
 - Mapping who you really compete with? → `/pmm-positioning:map-alternatives`
 - Defining your ideal customer? → `/pmm-positioning:define-icp`
-- Mapping the buying committee? → `/pmm-positioning:build-buyer-personas`
-- Building the why-now story? → `/pmm-positioning:write-why-now`
-- Defining how you sound? → `/pmm-positioning:define-brand-voice`
+- Mapping the buying committee? → `/pmm-positioning:build-personas`
+- Building the why-now story? → `/pmm-positioning:write-whynow`
+- Defining how you sound? → `/pmm-positioning:define-voice`
 - Writing or auditing positioning? → `/pmm-positioning:write-positioning`
-- Putting positioning on one page? → `/pmm-positioning:build-message-house`
-- Handing sales a playbook for a feature? → `/pmm-positioning:build-messaging-playbook`
-- Checking a claim is safe to use? → `/pmm-positioning:verify-proof-points`
+- Putting positioning on one page? → `/pmm-positioning:build-messagehouse`
+- Handing sales a playbook for a feature? → `/pmm-positioning:build-playbook`
+- Checking a claim is safe to use? → `/pmm-positioning:verify-proof`
 
 > [!NOTE]
 > 💬 **Try it:** "Map our alternatives from these win/loss notes: [paste]"
@@ -35,13 +35,13 @@ Know who you sell to, who else they consider and why you win. Positioning and me
 
 - `/pmm-positioning:define-icp` — Build your ICP from research data.
 - `/pmm-positioning:map-alternatives` — Build or deepen your competitive alternatives map — direct competitors, adjacent tools, DIY, and status   quo — from win/loss notes, call transcripts, or reviews.
-- `/pmm-positioning:build-buyer-personas` — Map the buying committee and build personas.
-- `/pmm-positioning:write-why-now` — Build the market narrative and "why now" arc.
-- `/pmm-positioning:define-brand-voice` — Build or audit the voice and tone guide.
+- `/pmm-positioning:build-personas` — Map the buying committee and build personas.
+- `/pmm-positioning:write-whynow` — Build the market narrative and "why now" arc.
+- `/pmm-positioning:define-voice` — Build or audit the voice and tone guide.
 - `/pmm-positioning:write-positioning` — Build or audit positioning and messaging. Supports five modes (build, audit, fletch, sales-enablement, homepage) — the right one runs based on what you ask for.
-- `/pmm-positioning:verify-proof-points` — Add, verify, or audit the sourced claims registry your messaging draws from.
-- `/pmm-positioning:build-message-house` — Format existing positioning into a Roof + Value Pillars table.
-- `/pmm-positioning:build-messaging-playbook` — Assemble a Sales/CS-ready playbook: problem, story, named competitive comparison, and a discovery/objection script.
+- `/pmm-positioning:verify-proof` — Add, verify, or audit the sourced claims registry your messaging draws from.
+- `/pmm-positioning:build-messagehouse` — Format existing positioning into a Roof + Value Pillars table.
+- `/pmm-positioning:build-playbook` — Assemble a Sales/CS-ready playbook: problem, story, named competitive comparison, and a discovery/objection script.
 
 ## Connectors (Optional)
 

@@ -7,7 +7,7 @@ Keep the skills honest. Skill review, session learning, cross-skill synthesis an
 - Checking an output before it ships? → `/pmm-meta:verify-output`
 - Auditing a skill against the standard? → `/pmm-meta:audit-skill`
 - Logging what a session taught you? → `/pmm-meta:capture-learnings`
-- Looking for patterns across sessions? → `/pmm-meta:find-cross-skill-patterns`
+- Looking for patterns across sessions? → `/pmm-meta:find-patterns`
 
 > [!NOTE]
 > 💬 **Try it:** "Verify this output against the skill that produced it: [paste]"
@@ -25,7 +25,7 @@ Keep the skills honest. Skill review, session learning, cross-skill synthesis an
 
 - `/pmm-meta:capture-learnings` — Run post-session learning extraction for any skill.
 - `/pmm-meta:audit-skill` — Audit a skill's SKILL.md against the authoring spec.
-- `/pmm-meta:find-cross-skill-patterns` — Detect cross-skill patterns and propose brain updates.
+- `/pmm-meta:find-patterns` — Detect cross-skill patterns and propose brain updates.
 - `/pmm-meta:verify-output` — Run a second-pass quality check on skill output.
 
 ## Connectors

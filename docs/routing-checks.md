@@ -97,12 +97,12 @@ If you also run another set of competitive skills in the same project (for examp
 
 | You want | Use |
 |---|---|
-| The weekly leadership brief | `/pmm-competitive-intelligence:write-leadership-brief` |
-| The weekly C-suite update from public sources | `/pmm-competitive-intelligence:write-weekly-competitor-update` |
-| The weekly industry newsletter | `/pmm-competitive-intelligence:write-industry-newsletter` |
+| The weekly leadership brief | `/pmm-competitive-intelligence:brief-leadership` |
+| The weekly C-suite update from public sources | `/pmm-competitive-intelligence:update-csuite` |
+| The weekly industry newsletter | `/pmm-competitive-intelligence:write-newsletter` |
 | A battlecard for a live deal | `/pmm-competitive-intelligence:build-battlecard` |
-| A deep-dive on one competitor | `/pmm-competitive-intelligence:deep-dive-competitor` |
-| Profiles, roster, a competitor question | `/pmm-competitive-intelligence:set-up-competitor-tracking` |
+| A deep-dive on one competitor | `/pmm-competitive-intelligence:analyze-competitor` |
+| Profiles, roster, a competitor question | `/pmm-competitive-intelligence:track-competitors` |
 
 Better still, keep one set of competitive skills per project.
 

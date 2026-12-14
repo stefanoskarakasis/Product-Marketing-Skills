@@ -165,6 +165,15 @@ named competitor (competitive-battlecard)?"
 - media-monitoring — if you want these competitors' public pages swept weekly and the fixes drafted
 **Prompt to surface:** "Next, pick one: build a seller card for a live deal (competitive-battlecard), rework the map (alternatives-map), register the claims the profiles could not use (proof-points), track the market weekly (signal-monitor), brief leadership (competitive-briefing), send GTM leaders the weekly newsletter (industry-newsletter), or sweep these competitors weekly (media-monitoring)?"
 
+## After market-command-matrix (matrix saved, tiers shown)
+**Next options (not a single path — ask which applies):**
+- competitive-profile — if All Out Attack competitors need profiles or a roster seat (it holds five)
+- competitive-battlecard — if an All Out Attack or Harvest competitor is in a live deal
+- media-monitoring — if you want each competitor's public pages swept at the depth its tier earns
+- alternatives-map — if a competitor surveyed as relevant is missing from Section 3
+- signal-monitor — if you want the market read weekly between matrices
+**Prompt to surface:** "Next, pick one: give the top competitors a profile (competitive-profile), build a seller card for a live deal (competitive-battlecard), sweep their pages weekly (media-monitoring), fix the alternatives map (alternatives-map), or track the market weekly (signal-monitor)?"
+
 ## After competitor-deep-dive (document delivered, record saved)
 **Next options (not a single path — ask which applies):**
 - competitive-battlecard — if a live deal needs the one-page card; it reads this deep-dive's Card feed block

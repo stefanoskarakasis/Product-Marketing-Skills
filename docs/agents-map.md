@@ -8,7 +8,7 @@ When your brain is built, `product-marketing-context` writes a block of about 23
 
 - It adds one block between `<!-- pmm-skills:map start` and `<!-- pmm-skills:map end -->`. Your own text in `AGENTS.md` is never touched.
 - It adds a marked `@AGENTS.md` line to `CLAUDE.md` so Claude Code reads the map. It creates `CLAUDE.md` if you have none.
-- Refresh it any time with `/product-marketing-context:connect-brain-to-agent`. A second run with nothing new changes nothing.
+- Refresh it any time with `/product-marketing-context:connect-agent`. A second run with nothing new changes nothing.
 - To remove it, delete the marked block in `AGENTS.md` and the marked lines in `CLAUDE.md`.
 
 The map holds pointers, not company facts. Your facts stay in the brain.

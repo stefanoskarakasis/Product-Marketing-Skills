@@ -3,12 +3,12 @@ name: competitive-profile
 version: 1.6.1
 description: >
   Keeps dated, sourced profiles of your five key competitors, refreshes stale lines and answers
-  team competitor questions from your CI records. Trigger on: "who are my key competitors", "set
+  team competitor questions. Trigger on: "who are my key competitors", "set
   up my competitive profiles", "refresh my competitor profiles", "what's stale in my competitor
   profiles", "what do we say against [competitor] on pricing", "is [competitor] cheaper than
   us", "[competitor] just launched". Not for competitive-briefing, competitive-battlecard,
   competitor-deep-dive, signal-monitor, industry-newsletter, media-monitoring,
-  weekly-competitive-updates or comparison-page-brief.
+  market-command-matrix, weekly-competitive-updates or comparison-page-brief.
 metadata:
   author: Stefanos Karakasis
   context: brain-dependent

@@ -2,8 +2,8 @@
 name: pipeline-digest
 version: 1.1.0
 description: >
-  Reads a seller or team pipeline (CRM or CSV): what changed, quiet, slow and past-due deals,
-  CRM fields to fix and five deals to act on; also preps a forecast call. Trigger on: "pipeline
+  Reads a pipeline (CRM or CSV): what changed, quiet, slow and past-due deals, fields to fix
+  and five deals to act on; also preps a forecast call. Trigger on: "pipeline
   digest", "which deals need me this week", "which deals are stuck", "pipeline health check",
   "prep my forecast call", "clean up my pipeline". Not for one deal or a transcript
   (deal-review), a company with no opportunity (prospect-research), a customer

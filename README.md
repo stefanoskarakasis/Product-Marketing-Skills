@@ -21,7 +21,7 @@ Run into a problem or have a question? [Open an issue](https://github.com/stefan
 - [Why a brain?](#why-a-brain)
 - [Usage](#usage)
 - [Commands](#commands)
-- [All 53 skills](#available-skills)
+- [All 54 skills](#available-skills)
 - [Connectors](#connectors-optional)
 - [Contributing](#contributing)
 - [Try the example](docs/examples/)
@@ -123,7 +123,7 @@ claude plugin install pmm-meta@pmm-skills
 
 </details>
 
-**What you get:** skills that run when you ask in plain words, slash commands such as `/pmm-sales:prep-discovery-call`, and the connectors each plugin uses. The competitive plugin also asks you before a connector sends or posts a message.
+**What you get:** skills that run when you ask in plain words, slash commands such as `/pmm-sales:prep-discovery`, and the connectors each plugin uses. The competitive plugin also asks you before a connector sends or posts a message.
 
 <details>
 <summary><b>Already inside Claude Code?</b> Use the slash commands, one line at a time</summary>
@@ -328,9 +328,9 @@ With a Claude Code plugin install you can also type a command. Ten to start with
 | `/pmm-positioning:define-icp` | Build or audit your ICP from research and deal evidence |
 | `/pmm-positioning:write-positioning` | Write or audit positioning and messaging |
 | `/pmm-competitive-intelligence:build-battlecard` | Build a one-page battlecard for a live deal |
-| `/pmm-sales:prep-discovery-call` | Plan a discovery call from the company and buyer title |
+| `/pmm-sales:prep-discovery` | Plan a discovery call from the company and buyer title |
 | `/pmm-sales:handle-objection` | Get the next line when a buyer pushes back |
-| `/pmm-sales:score-discovery-call` | Score a call you ran and get your next moves |
+| `/pmm-sales:score-discovery` | Score a call you ran and get your next moves |
 | `/pmm-sales:review-deal` | Find what could kill a deal and the next step |
 | `/pmm-sales:review-pipeline` | See which open deals need a move this week |
 | `/pmm-go-to-market:plan-launch` | Tier a launch and draft the go-to-market brief |
@@ -353,6 +353,7 @@ The rest are listed in each plugin folder's README.
 | [product-messaging-playbook](pmm-positioning/skills/product-messaging-playbook/) | pmm-positioning | Sales/CS-ready messaging playbook: problem, story, one named competitive comparison, discovery/objection script |
 | [signal-monitor](pmm-intelligence/skills/signal-monitor/) | pmm-intelligence | Weekly read: at most five opportunities from signals you name |
 | [competitive-profile](pmm-competitive-intelligence/skills/competitive-profile/) | pmm-competitive-intelligence | Roster of five key competitors with dated, sourced profiles, refreshed only where stale; answers team questions in Slack |
+| [market-command-matrix](pmm-competitive-intelligence/skills/market-command-matrix/) | pmm-competitive-intelligence | Scores every competitor on buyer mindshare and resource strength and assigns the tier that decides how much effort it earns |
 | [competitive-battlecard](pmm-competitive-intelligence/skills/competitive-battlecard/) | pmm-competitive-intelligence | One-page competitor battlecard for a live deal from your CRM, calls or notes, tailored to role, motion, persona and stage |
 | [competitor-deep-dive](pmm-competitive-intelligence/skills/competitor-deep-dive/) | pmm-competitive-intelligence | Long-form, sourced deep-dive on one competitor for a named decision |
 | [competitive-briefing](pmm-competitive-intelligence/skills/competitive-briefing/) | pmm-competitive-intelligence | Weekly leadership brief: verdict with the risk in euro, one recommended decision, what moved, the last call graded and the decisions still open |

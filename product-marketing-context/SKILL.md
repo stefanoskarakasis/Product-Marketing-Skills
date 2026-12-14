@@ -149,7 +149,7 @@ Procedure in `references/ingest.md` (read it now): (1) start with the website an
 
 ### Step 9: My Context (how you like to work)
 
-Run when the user picks [My context], says "set up my context", or runs `/product-marketing-context:set-my-preferences`. It does not need a brain and does not touch one. It ends with Step 5 when a brain exists.
+Run when the user picks [My context], says "set up my context", or runs `/product-marketing-context:set-preferences`. It does not need a brain and does not touch one. It ends with Step 5 when a brain exists.
 
 1. Read `/foundation/me.md` if it exists, and `references/me-format.md`. If it exists, show it and ask what to change. Otherwise start fresh.
 2. Ask at most six short questions, one at a time, only for empty keys: role and level; output length; headline first or full reasoning; bullets, tables or prose; how blunt; phrases you dislike. Offer a default for each.
@@ -159,7 +159,7 @@ Run when the user picks [My context], says "set up my context", or runs `/produc
 
 ### Step 10: Write the Agent Map (automatic)
 
-Runs on its own at the start of Step 5 once Sections 1 to 6 are confirmed (no `🟡 Cold start` line), and when the user runs `/product-marketing-context:connect-brain-to-agent`. It asks no question: it only adds one marked block and never changes the brain.
+Runs on its own at the start of Step 5 once Sections 1 to 6 are confirmed (no `🟡 Cold start` line), and when the user runs `/product-marketing-context:connect-agent`. It asks no question: it only adds one marked block and never changes the brain.
 
 1. Run `python3 scripts/write_agents_map.py --project <the user's project root>` (the script sits next to this skill). It writes one map block into the project's `AGENTS.md`, adds a marked `@AGENTS.md` line to `CLAUDE.md` so Claude Code reads it, and copies `brain_section.py` and `lint_draft.py` into `foundation/tools/`.
 2. It never touches text outside its markers. A second run with nothing new changes nothing. `--dry-run` shows the changes without writing.

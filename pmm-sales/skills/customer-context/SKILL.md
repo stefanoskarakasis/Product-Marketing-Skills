@@ -2,8 +2,8 @@
 name: customer-context
 version: 1.1.0
 description: >
-  Dated 360-degree brief on one existing customer from CRM, email, calls, support and usage,
-  showing what changed; works in Slack. Trigger on: "customer context for [customer]", "catch me
+  Dated brief on one existing customer from CRM, email, calls, support and usage, showing what
+  changed; works in Slack. Trigger on: "customer context for [customer]", "catch me
   up on [customer]", "what's going on with [customer]", "brief me on [customer] before the
   renewal", "is [customer] at risk". Not for a company that is not yet a customer
   (prospect-research), a live deal (deal-review), a competitor (competitive-profile), a

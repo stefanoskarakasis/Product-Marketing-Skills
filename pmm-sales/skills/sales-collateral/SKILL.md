@@ -2,7 +2,7 @@
 name: sales-collateral
 version: 1.1.0
 description: >
-  Builds the sales assets a rep sends or uses in a deal, claims sourced from your brain:
+  Builds the sales assets a rep sends or uses in a deal:
   one-pager, leave-behind, demo script, proposal, ROI calculator, deck outline, win-loss.
   Trigger on: "build a one-pager for [persona]", "leave-behind for [account]", "write a demo
   script for [persona]", "proposal for [deal]", "ROI calculator for [use case]", "why do we win
@@ -47,16 +47,16 @@ Reads `~~CRM`, `~~call recordings`, `~~win/loss`, `~~calendar`, `~~team chat`, `
 |---|---|
 | A buyer objection, an objection library or reply | `objection-handling` · `/pmm-sales:handle-objection` |
 | A battlecard, "how do we beat X", a rival in a live deal | `competitive-battlecard` · `/pmm-competitive-intelligence:build-battlecard` |
-| A rival's price, features or current profile | `competitive-profile` · `/pmm-competitive-intelligence:set-up-competitor-tracking` |
-| A public you-vs-X or alternatives page | `comparison-page-brief` · `/pmm-competitive-intelligence:build-comparison-page` |
-| Persona cards, the buying committee | `buyer-personas` · `/pmm-positioning:build-buyer-personas` |
-| A sales or CS playbook, a launch handoff, an "enablement kit" | `product-messaging-playbook` · `/pmm-positioning:build-messaging-playbook` |
-| Positioning, pillars, value-prop copy | `positioning-messaging`, `message-house`, `value-prop-statements` · `/pmm-positioning:write-positioning`, `/pmm-positioning:build-message-house`, `/pmm-growth:write-value-props` |
-| A customer story or case study | `customer-stories` · `/pmm-growth:write-customer-story` |
-| The proof behind a claim | `proof-points` · `/pmm-positioning:verify-proof-points` |
-| A call plan, or scoring a call | `discovery-call-prep`, `discovery-call-scoring` · `/pmm-sales:prep-discovery-call`, `/pmm-sales:score-discovery-call` |
+| A rival's price, features or current profile | `competitive-profile` · `/pmm-competitive-intelligence:track-competitors` |
+| A public you-vs-X or alternatives page | `comparison-page-brief` · `/pmm-competitive-intelligence:build-comparison` |
+| Persona cards, the buying committee | `buyer-personas` · `/pmm-positioning:build-personas` |
+| A sales or CS playbook, a launch handoff, an "enablement kit" | `product-messaging-playbook` · `/pmm-positioning:build-playbook` |
+| Positioning, pillars, value-prop copy | `positioning-messaging`, `message-house`, `value-prop-statements` · `/pmm-positioning:write-positioning`, `/pmm-positioning:build-messagehouse`, `/pmm-growth:write-valueprops` |
+| A customer story or case study | `customer-stories` · `/pmm-growth:write-story` |
+| The proof behind a claim | `proof-points` · `/pmm-positioning:verify-proof` |
+| A call plan, or scoring a call | `discovery-call-prep`, `discovery-call-scoring` · `/pmm-sales:prep-discovery`, `/pmm-sales:score-discovery` |
 | A deal verdict, which deals need attention | `deal-review` · `/pmm-sales:review-deal` |
-| A prospect brief, an existing customer | `prospect-research`, `customer-context` · `/pmm-sales:research-prospect`, `/pmm-sales:catch-up-on-account` |
+| A prospect brief, an existing customer | `prospect-research`, `customer-context` · `/pmm-sales:research-prospect`, `/pmm-sales:recap-account` |
 | A cold email, follow-up, LinkedIn message or call script | `writing-assistant` · `/pmm-toolkit:sharpen-writing` |
 | Stakeholders who can block | `stakeholder-maps` · `/pmm-execution:map-stakeholders` |
 | Summarising customer or lost-deal interviews | `interview-summary` · `/pmm-execution:summarize-interview` |

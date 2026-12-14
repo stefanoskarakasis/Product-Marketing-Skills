@@ -25,8 +25,22 @@ brain: [confirmed | declined | none proposed]
 # Market Command Matrix: [category]
 
 ## Tiers
-| Competitor | Mindshare | Resources | Evidence | Tier | Survey tier | Flag |
-| [name] | [0-100] | [1-5] | [sources or [A]] | [tier] | [tier] | [near cut-off] |
+| Competitor | Mindshare | Resources | Evidence | Tier | Survey tier | Plays | Flag |
+| [name] | [0-100] | [1-5] | [sources or [A]] | [tier] | [tier] | [numbers, or none] | [near cut-off] |
+
+## Chart
+```mermaid
+quadrantChart
+    title Market Command Matrix: [category]
+    x-axis Lower mindshare --> Higher mindshare
+    y-axis Lower resources --> Higher resources
+    quadrant-1 All out attack
+    quadrant-2 Monitor
+    quadrant-3 Ignore
+    quadrant-4 Harvest
+    [name]: [x, y]
+```
+Coordinates per `references/scoring.md` section 6.
 
 ## Your product
 Mindshare [score] (reference only, not tiered).
@@ -47,7 +61,7 @@ Mindshare [score] (reference only, not tiered).
 - [source, retrieved date, what it supports]
 ```
 
-A `held` record has the front matter, the Held section and the evidence log only: no tiers.
+A `held` record has the front matter, the Held section and the evidence log only: no tiers and no chart.
 
 ## 2. Section 3 note
 
@@ -70,6 +84,7 @@ At most six lines, each with its date. Shown as exact text and appended only on 
 | `competitive-profile` (roster mode) | Tier and rank of All Out Attack competitors | Proposing who takes the five seats |
 | `media-monitoring` | Tier | How deep to sweep each competitor |
 | `competitive-battlecard` | Tier | Showing it beside the roster position |
+| A playbook-picking skill (future) | Tier and the Plays column | Choosing among the plays a tier unlocks |
 | `competitive-briefing` | Changes since the last matrix | A "what moved" item |
 
 Each of those reads is optional: with no matrix, they behave as before. They are wired in by their own changes, not by this skill.

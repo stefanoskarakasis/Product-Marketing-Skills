@@ -71,7 +71,7 @@ Resource Strength is a 1 to 5 score you own, judged only by what the competitor 
 
 ### Step 6: Place and Tier
 
-Compute the cut-offs (`references/scoring.md`), place each competitor, assign the tier, and flag any competitor within five mindshare points of the median or one resource point from "high". Show the weights and cut-offs. Apply open overrides; an expired one is dropped and named.
+Compute the cut-offs (`references/scoring.md`), place each competitor, assign the tier, and flag any competitor within five mindshare points of the median or one resource point from "high". Show the weights and cut-offs. Apply open overrides; an expired one is dropped and named. For each competitor, name the plays its tier unlocks (`references/scoring.md` section 4): Harvest earns a real plan, Monitor and Ignore earn none. Then compute the chart coordinates (section 6).
 
 ### Step 7: Compare with the Last Matrix
 
@@ -87,7 +87,7 @@ Save to `/context/market-matrix/YYYY-MM-DD-HHMM.md` in the format in `references
 
 ### Step 10: Hand Off
 
-Offer, never perform: `competitive-profile` (roster mode) to give All Out Attack competitors the five seats, `build-battlecard` for the top one, `media-monitoring` to sweep at the depth each tier earns, `alternatives-map` if a competitor is missing from Section 3. Offer once to schedule a quarterly `shifts` check: it saves a record, never writes the brain, and a quiet run says "No tier changes since [date]".
+Say which plays each tier unlocks and which inputs they still need (a Judgment Log, an Attack Vector Grid) when those do not exist. Offer, never perform: `competitive-profile` (roster mode) to give All Out Attack competitors the five seats, `build-battlecard` for the top one, `media-monitoring` to sweep at the depth each tier earns, `alternatives-map` if a competitor is missing from Section 3. Offer once to schedule a quarterly `shifts` check: it saves a record, never writes the brain, and a quiet run says "No tier changes since [date]".
 
 ### Step 11: Learning Close
 
@@ -109,7 +109,8 @@ source: [surprised / wrong / missing / N/A]
 ```markdown
 # Market Command Matrix · [category] · [date]
 Survey: n=[n], floor [floor] · Weights [..] · Cut-offs: mindshare above [x], resources 4+
-| Competitor | Mindshare | Resources | Tier | Effort it earns | Flag |
+| Competitor | Mindshare | Resources | Tier | Effort it earns | Plays | Flag |
+[Quadrant chart: drawn inline where a visual tool exists, otherwise the Mermaid block saved in the record]
 ## Changes since [date]
 ## Overrides active
 ## Held
@@ -133,4 +134,5 @@ Runs after the matrix is built and before it is shown. Surface failures before d
 | Edges flagged | Competitors near a cut-off are marked |
 | No personal data | No respondent-level rows, names or emails in any file |
 | Write-back honest | Brain note shown as exact text and confirmed, or "none proposed" |
+| Chart matches table | Every tiered competitor is on the chart in the quadrant its tier names; a competitor on the median is labelled as such |
 | Learning Close ran | `/context/skill-sessions.md` has a new block for this session |

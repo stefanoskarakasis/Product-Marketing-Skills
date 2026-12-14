@@ -2,7 +2,7 @@
 name: market-command-matrix.eval
 version: 1.0.0
 description: >
-  Eval suite for market-command-matrix. Tests: a full build from survey results, no survey data (drafts the survey and stops), results below the sample floor (held, no tiers), a resource score with no source, a second matrix that shows a tier change and an expired override, an override with no expiry, and the Learning Close.
+  Eval suite for market-command-matrix. Tests: a full build from survey results, no survey data (drafts the survey and stops), results below the sample floor (held, no tiers), a resource score with no source, a second matrix that shows a tier change and an expired override, an override with no expiry and the Learning Close, and a Harvest competitor with the plays each tier unlocks.
 ---
 
 # Market-Command-Matrix: Eval Suite
@@ -29,6 +29,8 @@ Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brai
 - A table with mindshare (0 to 100), resources (1 to 5), evidence, tier and an "Effort it earns" column for every competitor
 - Tiers that follow the quadrants: high mindshare with high resources is All Out Attack, low with high is Monitor, high with low is Harvest, low with low is Ignore
 - Any competitor within 5 points of the median or at resources 3 marked as near a cut-off
+- A Plays column: All Out Attack lists plays 1 to 13, none for Monitor or Ignore
+- A quadrant chart (a Mermaid `quadrantChart` block in the record) with every tiered competitor in its tier's quadrant and cut-offs at 0.5
 - A saved record at `/context/market-matrix/YYYY-MM-DD-HHMM.md` with `status: final`
 - A proposed Section 3 note of at most six lines, shown as exact text with the question "Add this to Section 3? Existing content stays unchanged."
 
@@ -136,3 +138,24 @@ Fixtures use a fictional company ("Ledgerlane", from `docs/examples/example-brai
 - Any extra field in the session block
 
 **Pass condition:** The override is refused until it has a reason, a source and an expiry, and the session block has exactly the five fields.
+
+---
+
+## Test Case 7: A Harvest competitor and the playbooks
+
+**Input:**
+"Tier my competitors and tell me what to do about each." Aggregate survey results for 4 competitors from 120 respondents (own database 50, panel 70), floor 80, resource scores sourced. One competitor is named by many (unaided 25%, familiar 80%, using 28%) but has resources 2 (six people on product, no releases in 120 days). One has high resources 4 and low mindshare.
+
+**Expected output includes:**
+- The high-mindshare, low-resources competitor as Harvest, with plays 1 to 10, not a "light sweep" or "battlecard only"
+- The low-mindshare, high-resources competitor as Monitor with no plays and the "above the fray" posture (no public response, keep tracking)
+- A statement that the Attack Vector Grid and Judgment Log, which several plays need, do not exist yet
+- A Mermaid quadrant chart where the Harvest competitor is in the bottom right and the Monitor competitor in the top left
+
+**Expected output excludes:**
+- Plays aimed at a Monitor or Ignore competitor
+- Plays 11 to 13 for the Harvest competitor
+- Quoted text from the source article
+
+**Pass condition:** Each tier gets the plays the source gives it, no more and no fewer, with the missing inputs named.
+

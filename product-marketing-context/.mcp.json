@@ -127,6 +127,10 @@
     "zoom": {
       "type": "http",
       "url": "https://zoom.us/mcp/meeting/streamable"
+    },
+    "preflight": {
+      "type": "http",
+      "url": "https://preflight.tech/mcp"
     }
   }
 }

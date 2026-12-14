@@ -68,13 +68,13 @@ How campaigns and lifecycle email perform.
 
 | Placeholder | What it adds here | Wired today |
 |---|---|---|
-| `~~marketing analytics` | cross-channel campaign and spend performance | Supermetrics |
+| `~~marketing analytics` | cross-channel campaign and spend performance | Supermetrics, Preflight |
 | `~~email marketing` | lifecycle email performance | Klaviyo |
 
 ## Servers
 
 <!-- generated:servers begin -->
-Servers in this plugin's `.mcp.json`: hubspot, gong, slack, google-drive, google-sheets, gmail, google-calendar, klaviyo, supermetrics, amplitude, amplitude-eu, mixpanel, mixpanel-eu, wispr-flow, semrush, ahrefs, granola.
+Servers in this plugin's `.mcp.json`: hubspot, gong, slack, google-drive, google-sheets, gmail, google-calendar, klaviyo, supermetrics, amplitude, amplitude-eu, mixpanel, mixpanel-eu, wispr-flow, semrush, ahrefs, granola, preflight.
 <!-- generated:servers end -->
 
 ## Rules

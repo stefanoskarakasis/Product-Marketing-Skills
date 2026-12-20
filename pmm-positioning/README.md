@@ -43,18 +43,38 @@ Know who you sell to, who else they consider and why you win. Positioning and me
 - `/pmm-positioning:build-messagehouse` — Format existing positioning into a Roof + Value Pillars table.
 - `/pmm-positioning:build-playbook` — Assemble a Sales/CS-ready playbook: problem, story, named competitive comparison, and a discovery/objection script.
 
-## Connectors (Optional)
+## Connectors (optional)
 
 > [!TIP]
-> 🔌 **Every skill works without connectors.**
->
-> 📋 **Paste what you have and the output keeps its shape.**
+> 🔌 **Every skill works without connectors.** Paste what you have and the output keeps its shape.
 >
 > ⚙️ Install this plugin on its own to load its `.mcp.json`.
 >
-> 🔑 Sign-in steps are in [`docs/connect-your-tools.md`](../docs/connect-your-tools.md).
->
-> 📖 Every category, its tools and which skill reads it: [`CONNECTORS.md`](CONNECTORS.md).
+> 🔑 Sign-in steps are in [`docs/connect-your-tools.md`](../docs/connect-your-tools.md). Which skill reads what is in [`CONNECTORS.md`](CONNECTORS.md).
+
+### What these connectors can do in your name
+
+Connecting a service lets Claude use that service's tools as you. You connect each one yourself and can disconnect it at any time. This plugin's `.mcp.json` defines eleven:
+
+| Connector | What Claude can read | What it can also send, create, change, publish or delete |
+|---|---|---|
+| Gmail | Search and open email threads and labels | Create drafts and label messages. It can also send, reply to and forward email. |
+| Slack | Search messages and files, read channels and threads | Send and schedule messages. Create and update canvases. |
+| Google Calendar | Your calendars, events and free time | Create, change and delete events. Respond to invitations. Changes to events with guests can notify them. |
+| HubSpot | Contacts, companies, deals, tickets, notes and calls | Create and update those records and notes. Create campaigns. Publish landing pages, website pages and blog posts. |
+| Intercom | Conversations, contacts, companies and Help Center articles | Create and update Help Center articles. |
+| Notion | Pages and databases | Create, edit, move and delete pages and databases. Add comments. |
+| Google Drive | Search for and open files | Create, edit, trash and share files, including changing who can open them. |
+| Granola | Meeting notes and transcripts | Move notes in and out of folders and edit note details. Granola has a "Make changes over MCP" switch: turn it off and the connector is read-only. |
+| Gong | Insights about your calls, accounts and deals | Nothing. It is read-only. |
+| Semrush | Keyword, traffic and competitor data | Nothing. It is read-only. |
+| Ahrefs | Backlink, keyword and traffic data | Nothing. It is read-only. |
+
+Each vendor decides which tools its server offers, and the list changes over time. What you get also depends on your permissions in that service. Open the connector's tool list in Claude's settings to see exactly what yours offers.
+
+**How the skills use them.** The skills are written to read only, and to ask before anything is sent, created, changed or deleted. That is a rule the skills follow, not a limit the servers enforce. The servers can make every change in the table whatever the skills say.
+
+**To stay in control.** Connect only the services you use. Turn individual tools off in Claude's connector settings. Sign in with an account whose permissions you are happy for Claude to have.
 
 ## Author
 

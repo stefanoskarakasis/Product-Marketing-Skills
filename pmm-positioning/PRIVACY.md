@@ -1,6 +1,6 @@
 # Privacy Policy: pmm-positioning
 
-Last updated: 7 November 2026
+Last updated: 20 December 2026
 
 `pmm-positioning` is a Claude plugin made of skill instructions and slash commands. It is
 published by Stefanos Karakasis ("the author").
@@ -21,11 +21,21 @@ information or outputs.
 
 ## Third-party connectors
 
-The plugin includes an `.mcp.json` that lists optional connector servers for tools such as
-Notion, Slack, HubSpot, Gong and Google Workspace. Each connector is off until you connect it
-and sign in yourself. When you connect one, data moves between Claude and that vendor under the
-vendor's own terms and privacy policy. The author does not receive that data and does not
-operate those servers.
+The plugin includes an `.mcp.json` that lists eleven optional connector servers: Gmail, Slack,
+Google Calendar, HubSpot, Intercom, Notion, Google Drive, Granola, Gong, Semrush and Ahrefs.
+Each connector is off until you connect it and sign in yourself. When you connect one, data moves
+between Claude and that vendor under the vendor's own terms and privacy policy. The author does
+not receive that data and does not operate those servers.
+
+Some of these servers can act in your accounts, not only read from them. Gmail can create drafts
+and can send, reply to and forward email. Slack can send and schedule messages. Google Calendar can
+create, change and delete events. HubSpot can create and update records and publish pages and
+campaigns. Intercom can create and update Help Center articles. Notion can create, edit and delete
+pages and databases. Google Drive can create, edit, trash and share files. Granola can reorganise
+notes unless you turn its "Make changes over MCP" setting off. Gong, Semrush and Ahrefs are
+read-only. The plugin's skills are written to ask before any such action, but only the vendor's
+permissions and your Claude connector settings limit what a server can do. The plugin README lists
+what each connector can do.
 
 ## Your choices
 

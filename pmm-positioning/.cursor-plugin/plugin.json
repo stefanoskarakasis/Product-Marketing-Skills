@@ -1,6 +1,6 @@
 {
   "name": "pmm-positioning",
-  "description": "Know who you sell to, who else they consider and why you win. ICP, alternatives map, buyer personas, market context, brand voice, positioning statements, message house, proof points and messaging playbooks.",
+  "description": "Know who you sell to, who else they consider and why you win. ICP, alternatives map, buyer personas, market context, brand voice, positioning statements, message house, proof points and messaging playbooks. Optional connectors can send email and Slack messages, change calendar events, and create, publish or delete data in your accounts when you approve.",
   "author": {
     "name": "Stefanos Karakasis"
   },

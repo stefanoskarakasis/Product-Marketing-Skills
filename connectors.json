@@ -22,7 +22,7 @@
       "category": "knowledge base",
       "type": "http",
       "url": "https://mcp.atlassian.com/v1/mcp",
-      "plugins": ["pmm-positioning", "pmm-execution", "pmm-competitive-intelligence", "pmm-toolkit", "pmm-sales"],
+      "plugins": ["pmm-execution", "pmm-competitive-intelligence", "pmm-toolkit", "pmm-sales"],
       "signin": "Atlassian login",
       "unlocks": "Confluence docs",
       "if_fails": "Confirm site access"
@@ -88,7 +88,7 @@
       "category": "cloud storage",
       "type": "http",
       "url": "https://docsmcp.googleapis.com/mcp/v1",
-      "plugins": ["pmm-positioning", "pmm-execution", "pmm-go-to-market", "pmm-competitive-intelligence", "pmm-toolkit", "pmm-sales"],
+      "plugins": ["pmm-execution", "pmm-go-to-market", "pmm-competitive-intelligence", "pmm-toolkit", "pmm-sales"],
       "signin": "Google login",
       "unlocks": "Read and draft documents",
       "if_fails": "Google lists this server as Developer Preview. If sign-in fails, use Drive or paste the text"
@@ -110,7 +110,7 @@
       "category": "cloud storage",
       "type": "http",
       "url": "https://slidesmcp.googleapis.com/mcp/v1",
-      "plugins": ["pmm-positioning", "pmm-execution", "pmm-go-to-market", "pmm-toolkit"],
+      "plugins": ["pmm-execution", "pmm-go-to-market", "pmm-toolkit"],
       "signin": "Google login",
       "unlocks": "Read existing decks",
       "if_fails": "Same Developer Preview note. If sign-in fails, use Drive or paste the text"
@@ -224,7 +224,7 @@
       "category": "product analytics",
       "type": "http",
       "url": "https://mcp.mixpanel.com/mcp",
-      "plugins": ["pmm-positioning", "pmm-growth", "pmm-sales"],
+      "plugins": ["pmm-growth", "pmm-sales"],
       "signin": "Mixpanel login",
       "unlocks": "Usage and funnel metrics",
       "if_fails": "US and EU workspaces use separate servers (`mixpanel`, `mixpanel-eu`). Ignore the one that does not match your region. India workspaces: add `https://mcp-in.mixpanel.com/mcp` as a custom connector"
@@ -237,7 +237,7 @@
       "category": "product analytics",
       "type": "http",
       "url": "https://mcp-eu.mixpanel.com/mcp",
-      "plugins": ["pmm-positioning", "pmm-growth", "pmm-sales"],
+      "plugins": ["pmm-growth", "pmm-sales"],
       "signin": "Mixpanel login",
       "unlocks": "Usage and funnel metrics",
       "if_fails": "US and EU workspaces use separate servers (`mixpanel`, `mixpanel-eu`). Ignore the one that does not match your region. India workspaces: add `https://mcp-in.mixpanel.com/mcp` as a custom connector"
@@ -259,7 +259,7 @@
       "category": "call recordings",
       "type": "http",
       "url": "https://api.wisprflow.ai/connect/mcp",
-      "plugins": ["pmm-positioning", "pmm-execution", "pmm-go-to-market", "pmm-growth", "pmm-competitive-intelligence", "pmm-sales"],
+      "plugins": ["pmm-execution", "pmm-go-to-market", "pmm-growth", "pmm-competitive-intelligence", "pmm-sales"],
       "signin": "Wispr Flow account, browser sign-in",
       "unlocks": "Meeting transcripts, summaries and notes from Wispr Flow Notetaker",
       "if_fails": "Needs Notetaker and MCP access on your account, and an active HIPAA agreement blocks it. Wispr's docs do not cover Claude Code: if sign-in fails, add it as a connector in Claude settings, or paste transcripts"
@@ -347,7 +347,7 @@
       "category": "call recordings",
       "type": "http",
       "url": "https://dovetail.com/api/mcp",
-      "plugins": ["pmm-positioning", "pmm-go-to-market", "pmm-competitive-intelligence"],
+      "plugins": ["pmm-go-to-market", "pmm-competitive-intelligence"],
       "signin": "Dovetail login (OAuth)",
       "unlocks": "Customer interview transcripts, highlights and insights",
       "if_fails": "Dovetail does not support automatic client registration. If sign-in fails, add it as a custom connector with an API token kept in your environment"
@@ -358,7 +358,7 @@
       "category": "video meetings",
       "type": "http",
       "url": "https://zoom.us/mcp/meeting/streamable",
-      "plugins": ["pmm-positioning", "pmm-go-to-market", "pmm-competitive-intelligence"],
+      "plugins": ["pmm-go-to-market", "pmm-competitive-intelligence"],
       "signin": "Zoom login (OAuth 2.1)",
       "unlocks": "Meeting content and recordings (Zoom Meetings server)",
       "if_fails": "Zoom documents this Meetings address as an example endpoint. Your Zoom admin may need to approve the app"

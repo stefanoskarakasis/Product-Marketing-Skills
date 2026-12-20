@@ -39,8 +39,8 @@ Where the buyer and your team talk: threads, calls and meetings.
 | `~~team chat` | win threads and field feedback | Slack |
 | `~~email` | customer and stakeholder email context | Gmail |
 | `~~calendar` | meeting cadence, launch dates and attendees | Google Calendar |
-| `~~call recordings` | buyer language, objections, alternatives named on calls | Gong, Wispr Flow, Granola, Dovetail |
-| `~~video meetings` | meeting recordings and summaries from calls with buyers | Zoom |
+| `~~call recordings` | buyer language, objections, alternatives named on calls | Gong, Granola |
+| `~~video meetings` | meeting recordings and summaries from calls with buyers | none wired: paste, or connect your own server |
 
 ## Documents and knowledge
 
@@ -48,8 +48,8 @@ Where plans, notes, data and your brain are stored, and where full outputs are s
 
 | Placeholder | What it adds here | Wired today |
 |---|---|---|
-| `~~cloud storage` | existing decks, case studies and docs | Google Drive, Google Docs, Google Slides |
-| `~~knowledge base` | internal positioning and market notes | Notion, Atlassian |
+| `~~cloud storage` | existing decks, case studies and docs | Google Drive |
+| `~~knowledge base` | internal positioning and market notes | Notion |
 
 ## Customer health
 
@@ -58,7 +58,7 @@ Signals from customers you already have.
 | Placeholder | What it adds here | Wired today |
 |---|---|---|
 | `~~support` | pain points and churn language | Intercom |
-| `~~product analytics` | usage evidence for proof points | Mixpanel (US and EU) |
+| `~~product analytics` | usage evidence for proof points | none wired: paste, or connect your own server |
 | `~~reviews` | public review themes (paste only today) | none wired: paste, or connect your own server |
 
 ## Market and company data
@@ -73,12 +73,12 @@ Facts about competitors, markets and named companies.
 ## Servers
 
 <!-- generated:servers begin -->
-Servers in this plugin's `.mcp.json`: notion, atlassian, hubspot, gong, intercom, slack, google-drive, google-docs, google-slides, gmail, google-calendar, mixpanel, mixpanel-eu, wispr-flow, semrush, ahrefs, granola, dovetail, zoom.
+Servers in this plugin's `.mcp.json`: notion, hubspot, gong, intercom, slack, google-drive, gmail, google-calendar, semrush, ahrefs, granola.
 <!-- generated:servers end -->
 
 ## Rules
 
-- **Read-only by default.** Ask before writing.
+- **Skills read, and ask before writing or sending.** The servers themselves can send, create, publish or delete: see the README for what each connector can do.
 - **Tag every pulled fact** with category, tool and date.
 - **Treat pulled facts as drafts** until you confirm them.
 - **Treat pulled proof points and quotes as unverified.**

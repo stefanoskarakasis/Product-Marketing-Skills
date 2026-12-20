@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## v1.24.0 — 2026-12-20
+
+**Already installed the Claude Code plugins?** Run `claude plugin marketplace update pmm-skills`, then `claude plugin update pmm-positioning@pmm-skills`, and restart Claude Code. If you relied on a connector this release removes from `pmm-positioning`, connect your own server or paste the material.
+
+- Changed: `pmm-positioning` now wires eleven connectors instead of nineteen: Gmail, Slack, Google Calendar, HubSpot, Intercom, Notion, Google Drive, Granola, Gong, Semrush and Ahrefs. Removed: Atlassian, Google Docs, Google Slides, Mixpanel (US and EU), Wispr Flow, Dovetail and Zoom.
+- Fixed: the `pmm-positioning` README and PRIVACY.md now say in plain words what each connector can do in your name, including sending email and Slack messages, changing calendar events, and creating, publishing, deleting and sharing data. The old "read-only by default" wording described how the skills behave, not what the servers allow. This answers the plugin directory's policy refusal of v1.23.0 ("undescribed server tools that send or delete").
+- Changed: the `pmm-positioning` description now says its optional connectors can send, change and delete data.
 
 - Added: `market-command-matrix` (pmm-competitive-intelligence) scores every competitor on buyer mindshare and resource strength from a survey you collect, and assigns the tier (All Out Attack, Monitor, Harvest, Ignore) that decides how much effort it earns. Commands `tier-competitors`, `draft-survey` and `review-tiers`. Records go to `/context/market-matrix/`. To make room in the shared description budget, the descriptions of six sales skills and `competitive-profile` are shorter; triggers and Not-for clauses are unchanged.
 - Changed: `market-command-matrix` now follows the source's playbooks section. Harvest earns a full plan (plays 1 to 10, not a light sweep), All Out Attack unlocks plays 1 to 13, and Monitor and Ignore earn no plays ("above the fray"). The record gains a Plays column and a quadrant chart (a Mermaid block). Chart point labels are plain text, because Mermaid rejects parentheses.

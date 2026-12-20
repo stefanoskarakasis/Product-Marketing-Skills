@@ -38,7 +38,7 @@ Skills work without connectors. Connectors load per plugin: install `product-mar
 | Plugin | Connectors wired |
 |---|---|
 | product-marketing-context | Notion, Atlassian, HubSpot, Gong, Intercom, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Linear, Figma, Canva, Gmail, Google Calendar, Klaviyo, Supermetrics, Amplitude (US and EU), Mixpanel (US and EU), Asana, Wispr Flow, Semrush, Crunchbase, Exa, Ahrefs, monday.com, Productboard, Granola, Dovetail, Zoom |
-| pmm-positioning | Notion, Atlassian, HubSpot, Gong, Intercom, Slack, Google Drive, Google Docs, Google Slides, Gmail, Google Calendar, Mixpanel (US and EU), Wispr Flow, Semrush, Ahrefs, Granola, Dovetail, Zoom |
+| pmm-positioning | Notion, HubSpot, Gong, Intercom, Slack, Google Drive, Gmail, Google Calendar, Semrush, Ahrefs, Granola |
 | pmm-execution | Notion, Atlassian, Gong, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Linear, Figma, Canva, Gmail, Google Calendar, Asana, Wispr Flow, monday.com, Productboard, Granola |
 | pmm-go-to-market | HubSpot, Gong, Slack, Google Drive, Google Docs, Google Sheets, Google Slides, Canva, Gmail, Google Calendar, Klaviyo, Supermetrics, Wispr Flow, Semrush, Ahrefs, Granola, Dovetail, Zoom |
 | pmm-growth | HubSpot, Gong, Slack, Google Drive, Google Sheets, Gmail, Google Calendar, Klaviyo, Supermetrics, Amplitude (US and EU), Mixpanel (US and EU), Wispr Flow, Semrush, Ahrefs, Granola |
@@ -122,7 +122,7 @@ Pulled facts from any of these are drafts like any other connector output.
 
 ## Privacy
 
-Connectors are read-only by default. Skills ask before writing to any external tool. Gmail in particular: skills only read threads you point them at. The brain plugin loads every Google server. Other plugins load only the Google servers their skills use (see the Google table in `CONNECTORS.md`).
+Skills read from your tools and ask before writing to or sending from any of them. That is how the skills behave, not a limit on the servers: several can send, create, publish or delete when you approve it. Each plugin's README says what its connectors can do. Gmail in particular: skills only read threads you point them at. The brain plugin loads every Google server. Other plugins load only the Google servers their skills use (see the Google table in `CONNECTORS.md`).
 
 ## Adding or changing a connector
 

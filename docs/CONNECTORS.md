@@ -60,7 +60,7 @@ The brain plugin (`product-marketing-context`) wires only Google Drive and Googl
 | Plugin | Gmail | Calendar | Drive | Docs | Sheets | Slides |
 |---|---|---|---|---|---|---|
 | product-marketing-context | yes | yes | yes | yes | yes | yes |
-| pmm-positioning | yes | yes | yes | yes |  | yes |
+| pmm-positioning | yes | yes | yes |  |  |  |
 | pmm-execution | yes | yes | yes | yes | yes | yes |
 | pmm-go-to-market | yes | yes | yes | yes | yes | yes |
 | pmm-growth | yes | yes | yes |  | yes |  |

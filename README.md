@@ -353,44 +353,31 @@ For Codex, replace `.claude/skills` with `.agents/skills`. To update, run `git s
 
 Ask in plain words. The right skill picks itself.
 
-| Say this | Skill that runs |
-|---|---|
-| "Build my brain from our website and pricing page" | `product-marketing-context` |
-| "Build my ICP from these customer interviews" | `ideal-customer-profile` |
-| "Write positioning for our new product" | `positioning-messaging` |
-| "Build me a battlecard against Acme" | `competitive-battlecard` |
-| "Prep my discovery call with the VP Finance at Tidewell Foods" | `discovery-call-prep` |
-| "Score this discovery call and tell me what I missed" | `discovery-call-scoring` |
-| "A buyer says we are too expensive. What do I say?" | `objection-handling` |
-| "What launch tier is this feature, and what is the plan?" | `go-to-market-strategy` |
-| "Give me positioning angles to choose between" | `positioning-ideas` |
-| "Run a pre-mortem on our Q1 launch" | `pre-mortem` |
-| "What changed around us this week?" | `signal-monitor` |
-| "Tighten this Slack message to our VP" | `writing-assistant` |
-| "Review this skill against the spec" | `meta-review` |
+```text
+"Build my brain from our website and pricing page"
+→ product-marketing-context
 
-### On a sales call
+"Build me a battlecard against Acme"
+→ competitive-battlecard
 
-- **Discovery call prep:** a point of view and a 7-stage plan before the call ([how it works](docs/discovery-call-prep.md)).
-- **Discovery call scoring:** paste a call you ran and get the moves for the next one ([how it works](docs/discovery-call-scoring.md)).
-- **Objection handling:** paste the buyer's words and get the next line ([how it works](docs/objection-handling.md)).
+"Prep my discovery call with the VP Finance at Tidewell Foods"
+→ discovery-call-prep
+
+"A buyer says we are too expensive. What do I say?"
+→ objection-handling
+```
+
+**On a sales call:** [prep](docs/discovery-call-prep.md) a point of view and a 7-stage plan before it, [score](docs/discovery-call-scoring.md) a call you ran to get the moves for the next one, and paste the buyer's words into [objection handling](docs/objection-handling.md) to get the next line.
 
 ## Commands
 
-With a Claude Code plugin install you can also type a command. Ten to start with:
+With a Claude Code plugin install you can also invoke a workflow directly by typing its command:
 
-| Command | What you get |
-|---|---|
-| `/product-marketing-context:build-brain` | Build or update your company brain from your site, pricing page or notes |
-| `/pmm-positioning:define-icp` | Build or audit your ICP from research and deal evidence |
-| `/pmm-positioning:write-positioning` | Write or audit positioning and messaging |
-| `/pmm-competitive-intelligence:build-battlecard` | Build a one-page battlecard for a live deal |
-| `/pmm-sales:prep-discovery` | Plan a discovery call from the company and buyer title |
-| `/pmm-sales:handle-objection` | Get the next line when a buyer pushes back |
-| `/pmm-sales:score-discovery` | Score a call you ran and get your next moves |
-| `/pmm-sales:review-deal` | Find what could kill a deal and the next step |
-| `/pmm-sales:review-pipeline` | See which open deals need a move this week |
-| `/pmm-go-to-market:plan-launch` | Tier a launch and draft the go-to-market brief |
+```text
+/product-marketing-context:build-brain
+/pmm-competitive-intelligence:build-battlecard
+/pmm-sales:prep-discovery
+```
 
 The rest are listed in each plugin folder's README.
 

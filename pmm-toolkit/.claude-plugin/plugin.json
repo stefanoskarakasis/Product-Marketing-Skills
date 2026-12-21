@@ -2,7 +2,7 @@
   "name": "pmm-toolkit",
   "displayName": "PMM Toolkit",
   "description": "Everyday PMM utilities: a writing assistant for internal and marketing content, resume review, a privacy policy generator and GACCS campaign briefs.",
-  "version": "1.24.0",
+  "version": "1.25.0",
   "author": {
     "name": "Stefanos Karakasis",
     "url": "https://stefanoskarakasis.substack.com"
@@ -10,6 +10,7 @@
   "homepage": "https://github.com/stefanoskarakasis/Product-Marketing-Skills/tree/main/pmm-toolkit",
   "repository": "https://github.com/stefanoskarakasis/Product-Marketing-Skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/stefanoskarakasis/Product-Marketing-Skills/blob/main/PRIVACY.md",
   "skills": "./skills",
   "keywords": [
     "writing",

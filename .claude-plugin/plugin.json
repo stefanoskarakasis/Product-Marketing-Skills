@@ -1,7 +1,7 @@
 {
   "name": "pmm-skills",
   "description": "Product marketing that compounds. Product marketing skills for Claude: positioning, ICP, competitive intelligence, battlecards, sales enablement, discovery call prep and go-to-market plans for B2B SaaS PMMs and GTM operators, all starting from one shared company brain.",
-  "version": "1.24.0",
+  "version": "1.25.0",
   "author": {
     "name": "Stefanos Karakasis",
     "url": "https://stefanoskarakasis.substack.com"
@@ -9,6 +9,7 @@
   "homepage": "https://github.com/stefanoskarakasis/Product-Marketing-Skills",
   "repository": "https://github.com/stefanoskarakasis/Product-Marketing-Skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/stefanoskarakasis/Product-Marketing-Skills/blob/main/PRIVACY.md",
   "skills": [
     "./pmm-go-to-market/skills",
     "./pmm-positioning/skills",

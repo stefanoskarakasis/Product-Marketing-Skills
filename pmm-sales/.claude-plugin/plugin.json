@@ -2,7 +2,7 @@
   "name": "pmm-sales",
   "displayName": "PMM Sales",
   "description": "Help sellers win the deal in front of them. Slack first: review a live deal, prep and score discovery calls, handle an objection, catch up on a customer, research a prospect and see which deals need you, all checked against your brain and sourced to your CRM, calls and email.",
-  "version": "1.24.0",
+  "version": "1.25.0",
   "author": {
     "name": "Stefanos Karakasis",
     "url": "https://stefanoskarakasis.substack.com"
@@ -10,6 +10,7 @@
   "homepage": "https://github.com/stefanoskarakasis/Product-Marketing-Skills/tree/main/pmm-sales",
   "repository": "https://github.com/stefanoskarakasis/Product-Marketing-Skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/stefanoskarakasis/Product-Marketing-Skills/blob/main/PRIVACY.md",
   "skills": "./skills",
   "keywords": [
     "deal review",

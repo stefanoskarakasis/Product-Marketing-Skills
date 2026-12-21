@@ -1,6 +1,6 @@
 # Privacy Policy: pmm-positioning
 
-Last updated: 20 December 2026
+Last updated: 21 December 2026
 
 `pmm-positioning` is a Claude plugin made of skill instructions and slash commands. It is
 published by Stefanos Karakasis ("the author").
@@ -18,6 +18,9 @@ information or outputs.
   terms and privacy policy of your Claude plan.
 - Output the skills create (for example an ICP, an alternatives map or a messaging playbook) is
   saved only where you or your Claude session save it.
+- Many skills end a session by adding one line to `/context/skill-sessions.md` in your own project,
+  noting what the session taught. Some do this without asking. The file stays with your files. You can
+  read, edit or delete it.
 
 ## Third-party connectors
 

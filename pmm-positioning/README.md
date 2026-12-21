@@ -15,7 +15,13 @@ Know who you sell to, who else they consider and why you win. Positioning and me
 - Checking a claim is safe to use? → `/pmm-positioning:verify-proof`
 
 > [!NOTE]
-> 💬 **Try it:** "Map our alternatives from these win/loss notes: [paste]"
+> 💬 **Try these three:**
+>
+> 1. "Map our alternatives from these win/loss notes: [paste]"
+> 2. "Build my ICP from our last ten closed-won deals: [paste]"
+> 3. "Put this positioning on one page as a message house: [paste]"
+>
+> No brain yet? [See a finished example](../docs/examples/example-brain.md).
 >
 > 🧠 **Brain:** all 9 skills read your brain (`product-marketing-context`); without one they still run.
 
@@ -79,6 +85,8 @@ Each vendor decides which tools its server offers, and the list changes over tim
 ## Author
 
 Stefanos Karakasis — [Stefanos's Stack on Substack](https://stefanoskarakasis.substack.com/)
+
+Support: [open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues) or message the author through Substack. Privacy: [PRIVACY.md](PRIVACY.md).
 
 ## License
 

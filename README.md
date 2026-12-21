@@ -1,14 +1,20 @@
 # Product Marketing Skills for AI Agents
 
-**Product marketing that compounds.** Your best work shouldn't live in one person's chat. Build the company brain once. Every skill reads it. Nothing changes without your yes.
+**54 free product marketing skills for Claude and other AI agents.** Positioning, competitive intelligence, sales enablement and go-to-market planning for B2B SaaS PMMs and GTM operators. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
-Free **product marketing skills for Claude** and other AI agents, built for B2B SaaS PMMs and GTM operators: positioning, **competitive intelligence**, battlecards from your CRM, calls or notes, **sales enablement**, discovery call prep and **go-to-market** launch plans. Every skill **starts from your company brain, not a blank chat.** Installs tested on Claude Code and Codex. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
+**How it works:** you build a short company "brain" once, a file with your product, buyers, competitors and proof. It takes about 15 minutes. Every skill reads it before it writes, so you stop re-explaining your company in each chat. Your brain changes only with your yes.
+
+**What it touches:** the files you give it, and any tools you choose to connect. Connecting tools is optional.
+
+**Start here:** [pick a skill by job](docs/pick-by-job.md), or go to the [Quick start](#quick-start).
+
+Install paths are tested on Claude Code and Codex. The written evals for the skills' output have not been run yet: see [eval results](docs/eval-results.md).
 
 Built by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Subscribe to [Stefanos's Stack](https://stefanoskarakasis.substack.com/) for more.
 
-New to the terminal? Read the [Quick start](docs/QUICK-START.md).
+New to the terminal? Follow the [step-by-step guide](docs/QUICK-START.md).
 
-Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills ask before writing to any tool.
+Want your skills to read your CRM, calls, email and Slack? Follow the [connectors guide](docs/connect-your-tools.md). Skills are written to ask before writing to a tool; see [what connectors can do](#connectors-optional).
 
 **Contributions welcome!** Improved a skill or built a new one? [Open a PR](#contributing).
 
@@ -16,19 +22,94 @@ Run into a problem or have a question? [Open an issue](https://github.com/stefan
 
 ## Contents
 
-- [Installation](#installation)
-- [Rules every skill follows](#rules-every-skill-follows)
 - [Why a brain?](#why-a-brain)
+- [Rules every skill follows](#rules-every-skill-follows)
+- [Quick start](#quick-start)
+- [Installation](#installation)
 - [Usage](#usage)
 - [Commands](#commands)
 - [All 54 skills](#available-skills)
 - [Connectors](#connectors-optional)
 - [Contributing](#contributing)
+- [Author](#author)
 - [Try the example](docs/examples/)
 
 ---
 
+## Why a brain?
+
+Every new chat starts from zero. You paste the ICP. You re-explain the competitors. You fix the tone. Again.
+
+`product-marketing-context` ends that. It builds one document, `/foundation/brain.md`, in about 15 minutes, and every other skill reads it before it writes a word.
+
+| Without a brain | With the brain |
+|---|---|
+| Every chat starts from zero | Every skill starts from your company |
+| You re-paste the ICP and the competitors | The skill reads them from the brain |
+| Your best prompt lives in one person's chat | Your best work lives in one file the whole stack reads |
+| Output sounds like any B2B SaaS company | Output sounds like yours |
+
+| The brain holds | |
+|---|---|
+| **Your company** | Product, ICP, alternatives |
+| **How you sound** | Positioning, voice |
+| **What you can claim** | Market context, proof points |
+
+---
+
+## Rules every skill follows
+
+- **No invented facts.** No source means unverified, or a question.
+- **Your brain changes only with your yes.** You see the exact before and after first.
+- **Connectors are optional.** Paste your notes and start.
+- **Skills are written to ask before writing to your tools.** That is an instruction in each skill, not a lock. In Claude Code, the competitive plugin adds a guard that stops a connector from sending or posting until you approve it.
+- **Many skills keep a one-line session log in your own files.** At the end of a session they add a line to `/context/skill-sessions.md` in your project, noting what the session taught. Some do this without asking. It stays in your files and this repo never sends it anywhere. You can read it, edit it or delete it.
+
+---
+
+## Quick start
+
+**Before you start:** have an AI coding agent installed and signed in. Claude Code is the best-tested path.
+
+Install every skill:
+
+```bash
+npx skills add stefanoskarakasis/Product-Marketing-Skills -a claude-code
+```
+
+Install only some:
+
+```bash
+npx skills add stefanoskarakasis/Product-Marketing-Skills --skill product-marketing-context message-house
+```
+
+Then say this in your agent:
+
+```text
+Build my brain from our website and pricing page.
+```
+
+Once the brain exists, try `Map our alternatives from these win/loss notes: [paste]` or `Build me a battlecard against Acme`.
+
+### Works with any AI coding agent
+
+The skills are plain markdown folders, each with a `SKILL.md`, so any agent that reads markdown instructions can use them.
+
+| Agent | Where the skills go | Status |
+|---|---|---|
+| Claude Code | `.claude/skills/` in a project, or `~/.claude/skills/` for you | Tested |
+| Codex | `.agents/skills/` in a project, or `~/.agents/skills/` for you | Tested |
+| Cursor | `.cursor/skills/` or `.agents/skills/`. It also reads `.claude/skills/` | Folders as documented by Cursor |
+| Gemini CLI, Grok CLI, Windsurf | Paste the `SKILL.md` you need into the tool's custom instructions or rules | Not tested here |
+| Any other agent | Point it at the `SKILL.md` file, or paste it | Not tested here |
+
+Slash commands come only with the Claude Code plugin ([option 2](#option-2-claude-code-plugin)). The full copy commands are in [option 4](#option-4-clone-and-copy).
+
+---
+
 ## Installation
+
+Not sure? Use option 1 for skills only, or option 2 if you also want slash commands and connectors.
 
 | Pick your path | Best for | What you get |
 |---|---|---|
@@ -84,6 +165,8 @@ claude plugin marketplace add stefanoskarakasis/Product-Marketing-Skills
 claude plugin install product-marketing-context@pmm-skills
 ```
 
+This also adds the brain's connector list: 32 optional servers. None is used until you sign in to it. See [what connectors can do](#connectors-optional).
+
 #### Step 3: Add what your job needs
 
 **Competitive intelligence** (battlecards, competitor tracking, leadership briefs)
@@ -123,7 +206,7 @@ claude plugin install pmm-meta@pmm-skills
 
 </details>
 
-**What you get:** skills that run when you ask in plain words, slash commands such as `/pmm-sales:prep-discovery`, and the connectors each plugin uses. The competitive plugin also asks you before a connector sends or posts a message.
+**What you get:** skills that run when you ask in plain words, slash commands such as `/pmm-sales:prep-discovery`, and the connectors each plugin uses. Only the competitive plugin adds a guard that stops a connector from sending or posting until you approve it. In the other plugins the skills ask first, but nothing enforces it.
 
 <details>
 <summary><b>Already inside Claude Code?</b> Use the slash commands, one line at a time</summary>
@@ -250,32 +333,6 @@ For Codex, replace `.claude/skills` with `.agents/skills`. To update, run `git s
 
 ---
 
-## Rules every skill follows
-
-- **No invented facts.** No source means unverified, or a question.
-- **Your brain changes only with your yes.** You see the exact before and after first.
-- **Connectors are optional.** Paste your notes and start.
-- **Skills ask before writing to your tools.**
-
-## Why a brain?
-
-Every new chat starts from zero. You paste the ICP. You re-explain the competitors. You fix the tone. Again.
-
-`product-marketing-context` ends that. It builds one document, `/foundation/brain.md`, in about 15 minutes, and every other skill reads it before it writes a word.
-
-| Without a brain | With the brain |
-|---|---|
-| Every chat starts from zero | Every skill starts from your company |
-| You re-paste the ICP and the competitors | The skill reads them from the brain |
-| Your best prompt lives in one person's chat | Your best work lives in one file the whole stack reads |
-| Output sounds like any B2B SaaS company | Output sounds like yours |
-
-| The brain holds | |
-|---|---|
-| **Your company** | Product, ICP, alternatives |
-| **How you sound** | Positioning, voice |
-| **What you can claim** | Market context, proof points |
-
 ## How it fits together
 
 ```
@@ -398,6 +455,8 @@ The rest are listed in each plugin folder's README.
 
 ## Connectors (optional)
 
+A connector lets a skill use a service as you. Depending on the service, that can include sending email, posting to Slack, changing calendar events, updating CRM records, publishing pages, and deleting or sharing files. You connect each one yourself and approve what it gets on the vendor's own sign-in screen. You can disconnect at any time, and no skill needs one. `pmm-positioning` lists what each of its eleven connectors can do in [its README](pmm-positioning/README.md#connectors-optional).
+
 Skills work without connectors. Connect tools and they pull candidate facts for you to confirm instead of asking you to type them.
 
 | I want to… | Read |
@@ -418,9 +477,14 @@ The skills use `~~category` placeholders (like `~~CRM`) instead of vendor names,
 
 Contributions are welcome: new skills, better frameworks, fixes and connector ideas.
 
-1. Read [the contributing guide](.github/CONTRIBUTING.md) and [the skill spec](docs/SKILL-SPEC.md) first.
-2. Connector rules are in [AGENTS.md](AGENTS.md).
-3. A structure check runs on every change. Locally: `python3 .github/scripts/check_structure.py`.
+1. Fork the repo.
+2. Add your skill under `<plugin>/skills/<skill-name>/`, in the plugin it belongs to.
+3. Write a `SKILL.md` with YAML frontmatter (`name` and `description`) and the instructions. Put the **Never invent** line above the first section.
+4. Run `python3 .github/scripts/check_structure.py`, then open a pull request.
+
+New skills and larger changes: open an issue first, so we can agree the approach. The rules are in [the contributing guide](.github/CONTRIBUTING.md) and [the skill spec](docs/SKILL-SPEC.md). Connector rules are in [AGENTS.md](AGENTS.md).
+
+**Good first issues:** see the [open issues labeled "good first issue"](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 Found a bug or have an idea? [Open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues).
 
@@ -438,10 +502,18 @@ Selected skills based on the work of:
 - Rick Mans: [Already Ready](https://alreadyready.me/)
 - Corey Haines: [Marketing Skills](https://github.com/coreyhaines31/marketingskills)
 - Kyle Asay: [Sales Introverts](https://salesintroverts.com/)
+- Emily Kramer: [MKT1](https://newsletter.mkt1.co/)
 - Pawel Huryn: [Product Compass](https://www.productcompass.pm/)
 - Shane Parrish: [Farnam Street](https://fs.blog/)
+- OpenClaudia: [openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills), the layout of the quick start, agent list, contributing and author sections
 
-Curated by Stefanos Karakasis from [Stefanos's Stack](https://stefanoskarakasis.substack.com/).
+## Author
+
+Created and maintained by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/), who writes [Stefanos's Stack](https://stefanoskarakasis.substack.com/).
+
+Questions or problems: [open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues) or message the author through Substack. Privacy: [PRIVACY.md](PRIVACY.md).
+
+Not affiliated with or endorsed by Anthropic.
 
 ## License
 

@@ -1,6 +1,20 @@
 # Changelog
 
+## v1.25.0 — 2026-12-21
+
+**Already installed the Claude Code plugins?** Run `claude plugin marketplace update pmm-skills`, then `claude plugin update <plugin-name>@pmm-skills` for each plugin you have, and restart Claude Code. No command names changed.
+
+- Added: a root `PRIVACY.md`, and a `privacyPolicyUrl` in every plugin manifest. Only `pmm-positioning` had one before.
+- Changed: the README no longer says skills "ask before writing" as if it were enforced. It now says the skills are written to ask, and that only the competitive plugin adds a guard that stops a connector from sending or posting.
+- Added: the README now says what connectors can do in your name, and that installing the brain loads its 32-server connector list.
+- Added: the README and both PRIVACY files now say that many skills append a one-line note to `/context/skill-sessions.md` in your own project, and that some do it without asking.
+- Changed: new README opening, a Quick start, an agent table (Claude Code, Codex, Cursor, others), Contributing in four steps, and an Author section. "Why a brain?" and "Rules every skill follows" now come before the install options. The README links `docs/pick-by-job.md`.
+- Changed: "Installs tested" now says it covers the install paths, and that the written evals have not been run.
+- Added: three example prompts and a support line in the `pmm-positioning` README. Credit to Emily Kramer (MKT1) in the README.
+
 ## v1.24.0 — 2026-12-20
+
+**Breaking:** 39 command names changed. Type `/pmm-` and press Tab in Claude Code to see the current names. The old and new names are listed under v1.23.0.
 
 **Already installed the Claude Code plugins?** Run `claude plugin marketplace update pmm-skills`, then `claude plugin update pmm-positioning@pmm-skills`, and restart Claude Code. If you relied on a connector this release removes from `pmm-positioning`, connect your own server or paste the material.
 

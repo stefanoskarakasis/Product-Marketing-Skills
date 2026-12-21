@@ -513,8 +513,6 @@ Created and maintained by [Stefanos Karakasis](https://stefanoskarakasis.substac
 
 Questions or problems: [open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues) or message the author through Substack. Privacy: [PRIVACY.md](PRIVACY.md).
 
-Not affiliated with or endorsed by Anthropic.
-
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) - Use these however you want.

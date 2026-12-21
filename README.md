@@ -1,6 +1,6 @@
 # Product Marketing Skills for AI Agents
 
-**54 free product marketing skills for Claude and other AI agents.** Positioning, competitive intelligence, sales enablement and go-to-market planning for B2B SaaS PMMs and GTM operators. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
+**A collection of Product Marketing skills for Claude and other AI agents.** Positioning, competitive intelligence, sales enablement and go-to-market planning for B2B SaaS PMMs and GTM operators. Built on the [Agent Skills spec](https://agentskills.io/specification.md).
 
 **How it works:** you build a short company "brain" once, a file with your product, buyers, competitors and proof. It takes about 15 minutes. Every skill reads it before it writes, so you stop re-explaining your company in each chat. Your brain changes only with your yes.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Changed: `comparison-page-brief` 1.3.0 adds a quick-fit block that says who should pick the rival, a fairness check in the quality gate, ship-today-only claims, a visible byline and correction contact, and a sourced "What strong pages do" section in its page templates. Two evals added; they have not been run.
+
 ## v1.25.0 — 2026-12-21
 
 **Already installed the Claude Code plugins?** Run `claude plugin marketplace update pmm-skills`, then `claude plugin update <plugin-name>@pmm-skills` for each plugin you have, and restart Claude Code. No command names changed.

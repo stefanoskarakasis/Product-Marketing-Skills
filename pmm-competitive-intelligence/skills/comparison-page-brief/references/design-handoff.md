@@ -31,8 +31,8 @@ For teams that build in Figma. Produce `figma-spec.md`: frame order, table colum
 
 ## 5. Block map (all targets)
 
-1. Title, owner, updated date, next review date.
-2. Verdict above the fold, one CTA.
+1. Title, author or owner, updated date, next review date, "Spot an error?" contact (`[PASTE]` if unknown).
+2. Verdict above the fold, one CTA. On a `vs` page, then quick fit: who should pick the rival, then who should pick you.
 3. Compare-at-a-glance table (8 to 12 rows, fixed value vocabulary, unit column on prices).
 4. Who should choose which, plus a "where the rival wins" callout.
 5. Pricing, with units and an as-of date.

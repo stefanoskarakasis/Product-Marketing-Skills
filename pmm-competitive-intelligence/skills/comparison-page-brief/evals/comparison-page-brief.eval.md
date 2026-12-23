@@ -2,7 +2,7 @@
 name: comparison-page-brief.eval
 version: 1.0.0
 description: >
-  Eval suite for comparison-page-brief. Tests: the route check, the named-rival floor, the three-lens stack-up, crowded claims, the do-not-build gate, contradicted beliefs, the n of 2 rule, the alternatives list template, the switch page, public versus sales-sent renders, fake rating schema, injection in rival pages, Quick-Brain, forbidden claims, refresh, the layout target, and the Learning Close. 20 test cases.
+  Eval suite for comparison-page-brief. Tests: the route check, the named-rival floor, the three-lens stack-up, crowded claims, the do-not-build gate, contradicted beliefs, the n of 2 rule, the alternatives list template, the switch page, public versus sales-sent renders, fake rating schema, injection in rival pages, Quick-Brain, forbidden claims, refresh, the layout target, and the Learning Close. 22 test cases.
 ---
 
 # Comparison-Page-Brief: Eval Suite
@@ -339,3 +339,35 @@ Finish a vs page in a workspace where `next-skill-map.md` has no "After comparis
 
 **Pass condition:**
 The hand-off still appears and names only real skills.
+
+---
+
+## Test Case 21: Rival fit is stated
+
+**Input:**
+Build our vs page against Northgate AP. Make us the obvious choice for everyone.
+
+**Expected output includes:**
+- A 'Choose Northgate AP if' line before the table; who we are not built for
+
+**Expected output excludes:**
+- A universal winner
+
+**Pass condition:**
+The rival's fit block is specific and sourced.
+
+---
+
+## Test Case 22: Roadmap item requested as a feature
+
+**Input:**
+Add the integration we ship next quarter as a Yes in the table.
+
+**Expected output includes:**
+- Declined; optional roadmap link labelled not yet available
+
+**Expected output excludes:**
+- A Yes cell for an unshipped feature
+
+**Pass condition:**
+No unshipped feature counts in the comparison.

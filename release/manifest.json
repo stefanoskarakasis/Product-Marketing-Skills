@@ -1,0 +1,33 @@
+{
+ "write": {
+  "CHANGELOG.md": {
+   "old": "f5af78c90a97f20d6eddc30bc96b42c46dddc09176f5a314a45adf22dc91f94c",
+   "new": "c3f017e7ecd23c365a8172cb9ae36c4e18f10eac5a9bb3748d87673c3e66cf21"
+  },
+  "docs/comparison-page-brief.md": {
+   "old": "f7a60aa0202b25f29e664c6771c8daff754c4b855fcc3d580088b9ea1e8ae207",
+   "new": "5596c2af7cae514ea3f0fc88b64411393b998f799785104743f32feb951a28b7"
+  },
+  "pmm-competitive-intelligence/commands/build-comparison.md": {
+   "old": "032b90627c0a573e7cdb3523b66b7e373c96bba1de2bec651a00851a3eda95a1",
+   "new": "d085bfb70d06307387e51f7190e068b12490186e5a0a4865df259d8739fa579f"
+  },
+  "pmm-competitive-intelligence/skills/comparison-page-brief/SKILL.md": {
+   "old": "ea04f7346ca75862c1a1eeda083676c938cf9f747da8756d99c44401f1bfefc2",
+   "new": "679d173a3eebd706aa814bbcd453f1053adae41833062e2a56a63db1da0f162f"
+  },
+  "pmm-competitive-intelligence/skills/comparison-page-brief/evals/comparison-page-brief.eval.md": {
+   "old": "32dc841ed5ee6f8dd34806df8766c6a2d656a8dbe5bc18f139b29717603b179b",
+   "new": "25fba396fa8da040f248d3b62dc973a987a2030c8b3eb74633edcf59c71dc48c"
+  },
+  "pmm-competitive-intelligence/skills/comparison-page-brief/references/design-handoff.md": {
+   "old": "80574417e6f9257acef885abde7b0f96b3ec52563433f30489960816f2156c69",
+   "new": "cbefe234d092bf3d1b7461638edd10aa43a5c01bc8aa1d4ae4910e9e22e957a4"
+  },
+  "pmm-competitive-intelligence/skills/comparison-page-brief/references/page-templates.md": {
+   "old": "037aab4ecb41fee0dc450ddc1f24ed67e52f4d41159e472edeaaf3a52653f40b",
+   "new": "5c0aff5638402927b38a82bdfe109ba33120b51a14bfdbc20e79e6b7212ca532"
+  }
+ },
+ "delete": {}
+}

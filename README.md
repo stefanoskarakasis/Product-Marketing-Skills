@@ -465,11 +465,6 @@ Selected skills based on the work of:
 - Emily Kramer: [MKT1](https://newsletter.mkt1.co/)
 - Pawel Huryn: [Product Compass](https://www.productcompass.pm/)
 - Shane Parrish: [Farnam Street](https://fs.blog/)
-- OpenClaudia: [openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills), the layout of the quick start, agent list, contributing and author sections
-
-## Author
-
-Created and maintained by [Stefanos Karakasis](https://stefanoskarakasis.substack.com/). Questions or problems: [open an issue](https://github.com/stefanoskarakasis/Product-Marketing-Skills/issues) or message me on Substack. Privacy: [PRIVACY.md](PRIVACY.md).
 
 ## License
 
